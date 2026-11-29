@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 厉娜商业转化登顶
+# 三明市市长陈岳峰当选福建省委常委
 
-> 来源：微博热搜 · 排名：第 15 位 · 热度：298113 · 分类：艺人 · 更新：2026-11-29T17:19:58+08:00
+> 来源：今日头条热榜 · 排名：第 15 位 · 热度：3375180 · 更新：2026-11-30T01:59:14+08:00
 
 ## 热点正文
 
-根据微博热搜当前公开榜单，“厉娜商业转化登顶”位列第 15 位，公开热度指标为 298113，榜单分类为“艺人”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“三明市市长陈岳峰当选福建省委常委”位列第 15 位，公开热度指标为 3375180。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`微博热搜` `实时热搜` `热点资讯` `艺人`
+`今日头条热榜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [霍启刚首次公开追求郭晶晶全过程](rong-hui-guan-tong.md)
-- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](ji-si-guang-yi.md)
-- [【里梅无伤宿傩】你说我的冰是哪种水平？](qu-chang-bu-duan.md)
-- [点进这类链接 请立即断网](jing-yi-qiu-jing.md)
+- [曝 Elk 加入 iG，真实性如何？Elk 为何选 iG 而非 BLG？](rong-hui-guan-tong.md)
+- [《绝区零》挽昼EP | 妈妈](ji-si-guang-yi.md)
+- [孙俪学完恰恰学伦巴](qu-chang-bu-duan.md)
+- [白敬亭 造梗](jing-yi-qiu-jing.md)
 
 ## 站内推荐
 
 - [【独家】牧神记 第111集 神船](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
-- [《顶蜂作案》](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
-- [公务员考试](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
-- [先出发再说首场慢直播](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
-- [读懂国产首款专用武装直升机](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
+- [李在明登山鞋底开裂脱落画面](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
+- [《慌啥子嘛》歌红了争议也多了](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
+- [国乒8-1印度获两连胜](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
+- [银行理财大面积回撤 网友集中晒惨](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [厄尔尼诺](http://www.movie.hkepx.cn/xiju/5307975.htm)
-- [新胖妞运-20B抵达珠海](http://www.movie.hkepx.cn/movie/2609609.htm)
+- [今年是暖冬前冬冷后冬暖](http://www.movie.hkepx.cn/xiju/5307975.htm)
+- [羊的驯化：如何同时征服人类的胃和虚荣心？](http://www.movie.hkepx.cn/movie/2609609.htm)
 - [肯德基为什么总想下架吮指原味鸡？](http://www.daogukj.com/0409437)
-- [泽连斯基：愿沿当前战线停火启动谈判](http://www.movie.hkepx.cn/xiju/9563004.htm)
-- [律师谈女生捡14万戒指酬谢争议](http://www.daogukj.com/irdcrmjv/)
-- [我国成功发射一箭四星](http://www.play.hengshemaoyi.cn/kongbu/8052623.htm)
-- [黄金价格最新预测](http://www.play.hengshemaoyi.cn/xiju/2544606.htm)
-- [霍启刚首次公开追求郭晶晶全过程](http://www.daogukj.com/yxaiauxe/)
-- [为什么中国人没有使用牙线的习惯？](http://www.daogukj.com/hfysjbhb/)
-- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？](http://www.play.hengshemaoyi.cn/xiju/9852517.htm)
-- [A股明起实施重要调整](http://www.movie.hkepx.cn/movie/6952786.htm)
-- [意大利总理怼泽连斯基：我受够了](http://www.play.hengshemaoyi.cn/kongbu/6044698.htm)
-- [地面是怎么快速找到飞船的](http://www.play.hengshemaoyi.cn/kongbu/2966437.htm)
-- [超强厄尔尼诺影响将持续至明年](http://www.movie.hkepx.cn/xiju/5545431.htm)
-- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](http://www.daogukj.com/7790597)
-- [A股重要调整 明起实施](http://www.movie.hkepx.cn/xiju/8694011.htm)
-- [如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？](http://www.movie.hkepx.cn/movie/5422234.htm)
-- [神舟飞船这些年都有哪些变化](http://www.daogukj.com/hygudrhy/)
-- [大学生开始主动戒手机](http://www.movie.hkepx.cn/xiju/6712464.htm)
-- [权威数读观中国](http://www.movie.hkepx.cn/xiju/3635472.htm)
-- [央视曝光：丹水河变成“黑水河”](http://www.daogukj.com/1094500)
-- [唐飞虎从月之暗面离职](http://www.daogukj.com/kjnonujn/)
-- [日本拟调整「老人」定义，将老年人年龄标准从65岁调整为70岁或75岁，背后出于哪些考量？将带来啥影响？](http://www.movie.hkepx.cn/movie/2005213.htm)
-- [长得帅就要被网爆么?](http://www.movie.hkepx.cn/xiju/4140224.htm)
-- [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](http://www.movie.hkepx.cn/xiju/2598641.htm)
-- [《顶蜂作案》](http://www.daogukj.com/idbcchjh/)
-- [女主播直播iPhoneDuo内屏漏液迅速扩大](http://www.movie.hkepx.cn/xiju/2099126.htm)
-- [柳岩直到40岁才明白想要一个家](http://www.daogukj.com/fqrljege/)
-- [园区刺鼻黄水直排河道致鱼虾死亡](http://www.daogukj.com/gjlzfppj/)
-- [何洁曾不止一次公开吐槽李宇春](http://www.movie.hkepx.cn/movie/2153704.htm)
-- [植物大战僵尸融合4.2版本宣传片](http://www.daogukj.com/cxpctjvk/)
-- [“20万办篮球二级运动员证”系骗局](http://www.movie.hkepx.cn/xiju/0125063.htm)
-- [网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？](http://www.movie.hkepx.cn/movie/5966591.htm)
-- [羊的驯化：如何同时征服人类的胃和虚荣心？](http://www.play.hengshemaoyi.cn/xiju/2133033.htm)
-- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.daogukj.com/tyanyuwx/)
-- [巴基斯坦宣布向沙特阿拉伯派遣部队](http://www.movie.hkepx.cn/xiju/0508741.htm)
-- [中国泳协回应运动员婚讯传闻](http://www.play.hengshemaoyi.cn/kongbu/9417431.htm)
-- [被送养男子质问为什么穷还要生二胎](http://www.movie.hkepx.cn/movie/9354072.htm)
-- [如果没有牛顿，人类真的得等到2687年甚至是11687年才会发现万有引力吗？](http://www.movie.hkepx.cn/xiju/0708358.htm)
-- [deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】](http://www.daogukj.com/ozjlrwei/)
-- [iPhoneDuo直播中爆屏](http://www.play.hengshemaoyi.cn/xiju/7882271.htm)
-- [🐧祈雨🐧](http://www.movie.hkepx.cn/xiju/7392987.htm)
-- [《慌啥子嘛》歌红了争议也多了](http://www.movie.hkepx.cn/xiju/3057735.htm)
-- [男子失明36年种20亩地养21头猪](http://www.daogukj.com/7724415)
-- [李依晓演曼娘后被说三年演不了好人](http://www.movie.hkepx.cn/xiju/7394575.htm)
+- [买芒果遇文字游戏6.8元一斤变16.8元](http://www.movie.hkepx.cn/xiju/9563004.htm)
+- [国内影视行业持续面临「影视寒冬」，主要原因是什么？](http://www.daogukj.com/irdcrmjv/)
+- [服务消费上新解锁美好生活新体验](http://www.play.hengshemaoyi.cn/kongbu/8052623.htm)
+- [油价回落电车就不值得买了吗](http://www.play.hengshemaoyi.cn/xiju/2544606.htm)
+- [曝 Elk 加入 iG，真实性如何？Elk 为何选 iG 而非 BLG？](http://www.daogukj.com/yxaiauxe/)
+- [女子上班每天1杯奶茶 3年花1.7万元](http://www.daogukj.com/hfysjbhb/)
+- [地牢酒馆-36《夯克的新房间与酒桌游戏》](http://www.play.hengshemaoyi.cn/xiju/9852517.htm)
+- [《阿美婚礼复盘》哈哈哈哈](http://www.movie.hkepx.cn/movie/6952786.htm)
+- [李在明登山时鞋底突然开裂脱落](http://www.play.hengshemaoyi.cn/kongbu/6044698.htm)
+- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？](http://www.play.hengshemaoyi.cn/kongbu/2966437.htm)
+- [美股科技股暗盘多数拉升](http://www.movie.hkepx.cn/xiju/5545431.htm)
+- [《绝区零》挽昼EP | 妈妈](http://www.daogukj.com/7790597)
+- [厉娜怕自己影响何洁掉粉](http://www.movie.hkepx.cn/xiju/8694011.htm)
+- [小伙为女友办完后事身亡 两人已合葬](http://www.movie.hkepx.cn/movie/5422234.htm)
+- [民生服务守护“一老一小”](http://www.daogukj.com/hygudrhy/)
+- [国常会明确稳市“子弹不限量”](http://www.movie.hkepx.cn/xiju/6712464.htm)
+- [外媒关注中国经济持续向好积极信号](http://www.movie.hkepx.cn/xiju/3635472.htm)
+- [于谦墓前摆满止咳片和手写信](http://www.daogukj.com/1094500)
+- [意大利总理怼泽连斯基：我受够了](http://www.daogukj.com/kjnonujn/)
+- [【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....](http://www.movie.hkepx.cn/movie/2005213.htm)
+- [歼-35A将首次静态展示释放哪些信号](http://www.movie.hkepx.cn/xiju/4140224.htm)
+- [Lisa伴舞拍Lisa屁股](http://www.movie.hkepx.cn/xiju/2598641.htm)
+- [李在明登山鞋底开裂脱落画面](http://www.daogukj.com/idbcchjh/)
+- [你是从什么开始卸载抖音的？](http://www.movie.hkepx.cn/xiju/2099126.htm)
+- [梁咏琪吴奇隆合唱《祝你一路顺风》](http://www.daogukj.com/fqrljege/)
+- [大夫，我肩膀冷。](http://www.daogukj.com/gjlzfppj/)
+- [你看见我的辛苦我就不辛苦](http://www.movie.hkepx.cn/movie/2153704.htm)
+- [投资千万元饮水工程没通水](http://www.daogukj.com/cxpctjvk/)
+- [出演《忠犬八公》的狗狗大黄去世](http://www.movie.hkepx.cn/xiju/0125063.htm)
+- [女子推购物车撞击自动泊车车辆](http://www.movie.hkepx.cn/movie/5966591.htm)
+- [女子双腿绑21条活蛇过海关被拦](http://www.play.hengshemaoyi.cn/xiju/2133033.htm)
+- [李世石 VS AlphaGo：人类的唯一胜局！！载入史册的神之一手！](http://www.daogukj.com/tyanyuwx/)
+- [不少家长吐槽上学太耽误学习，让孩子只上半天学自行安排学习，会催生新的教育不公吗？](http://www.movie.hkepx.cn/xiju/0508741.htm)
+- [厉娜和何洁谁在说谎](http://www.play.hengshemaoyi.cn/kongbu/9417431.htm)
+- [孙千完全千颂伊](http://www.movie.hkepx.cn/movie/9354072.htm)
+- [珠海籍飞行员郭晓军驾驶歼-10C回家](http://www.movie.hkepx.cn/xiju/0708358.htm)
+- [神23回地球](http://www.daogukj.com/ozjlrwei/)
+- [王子璇卷发教程翻车](http://www.play.hengshemaoyi.cn/xiju/7882271.htm)
+- [国考笔试难度引热议](http://www.movie.hkepx.cn/xiju/7392987.htm)
+- [如何评价 2027 年度国考申论的难度？你考得怎么样？](http://www.movie.hkepx.cn/xiju/3057735.htm)
+- [影史第三！最强超英片！万字解析《蜘蛛侠4》！](http://www.daogukj.com/7724415)
+- [日媒民调：高市内阁不支持率创新高](http://www.movie.hkepx.cn/xiju/7394575.htm)
 - [【独家】牧神记 第111集 神船](http://www.play.hengshemaoyi.cn/kongbu/1461320.htm)
-- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](http://www.movie.hkepx.cn/movie/9245741.htm)
-- [王楚钦：信任彼此但不依赖彼此](http://www.movie.hkepx.cn/movie/4514053.htm)
-- [国乒职业生涯不再单行道](http://www.daogukj.com/8315110)
-- [王一博新歌](http://www.play.hengshemaoyi.cn/kongbu/1549451.htm)
+- [神二十三返回着陆用时约50分钟](http://www.movie.hkepx.cn/movie/9245741.htm)
+- [如何评价 2027 年度国考行测的题型和难度？你考得怎么样？](http://www.movie.hkepx.cn/movie/4514053.htm)
+- [「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】](http://www.daogukj.com/8315110)
+- [如何评价近期上映的电视剧《两京十五日》？](http://www.play.hengshemaoyi.cn/kongbu/1549451.htm)
 
 </details>
 
 ## 原始来源
 
-- [厉娜商业转化登顶](https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%95%86%E4%B8%9A%E8%BD%AC%E5%8C%96%E7%99%BB%E9%A1%B6)
+- [三明市市长陈岳峰当选福建省委常委](https://www.toutiao.com/trending/7713572211495292442/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713572211495292442%22%2C%22hot_board_impr_id%22%3A%222026113001591387A99E900E984A58D2AF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 10ac47130c5c727ac0a4 -->
+<!-- content-fingerprint: c215b6c45364a57e7851 -->
