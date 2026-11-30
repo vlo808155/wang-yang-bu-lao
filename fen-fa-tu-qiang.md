@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 央行26年来首次大修存贷款利率
+# 当知乎数据开放平台的搜索服务开始帮你做研究，你最想拿它研究什么？
 
-> 来源：微博热搜 · 排名：第 17 位 · 热度：214435 · 分类：财经 · 更新：2026-11-30T07:57:09+08:00
+> 来源：知乎热榜 · 排名：第 17 位 · 热度：78 万热度 · 分类：问答 · 更新：2026-11-30T14:03:48+08:00
 
 ## 热点正文
 
-根据微博热搜当前公开榜单，“央行26年来首次大修存贷款利率”位列第 17 位，公开热度指标为 214435，榜单分类为“财经”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“当知乎数据开放平台的搜索服务开始帮你做研究，你最想拿它研究什么？”位列第 17 位，公开热度指标为 78 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：最近，知乎数据开放平台上新了全网搜索、知乎搜索、知识库搜索等API接口，知乎 CLI 也同步推出了「深度研究」「知乎观察」「近况速览」3 个实用 Skill，让 AI 不仅能帮你查找资料，还能拆解复杂问题、梳理不同观点、追踪最新动态。 如果 AI 能帮你做研究，你最想拿它搞明白什么问题？ 可以是生活中一直纠结的选择，也可以是工作、学习中遇到的难题，或是某个你一直好奇、想深入了解的话题。 现在，邀请大家分享你的知乎智能搜索的研究体验！ 即日起至2026 年 12 月 12 日，使用知乎智能搜索研究一个你感兴趣的问题，并在本提问下分享你的真实体验，即有机会获
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`微博热搜` `实时热搜` `热点资讯` `财经`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [巴航天员双语赞叹中巴友谊](wang-yang-bu-lao.md)
-- [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](xuan-liang-ci-gu.md)
-- [“有些缘分命中注定”](zao-bi-tou-guang.md)
-- [3分钟看神二十三返回地球全程](nang-ying-ying-xue.md)
+- [《毕业是你的谎言》](wang-yang-bu-lao.md)
+- [黄景瑜800多万点赞神图](xuan-liang-ci-gu.md)
+- [宋雨琦跑步摔了](zao-bi-tou-guang.md)
+- [霍家三“儿媳”3种国籍](nang-ying-ying-xue.md)
 
 ## 站内推荐
 
-- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
-- [中国男篮客场不敌黎巴嫩](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
-- [段宜恩手写信宣布结婚](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
-- [厉娜怕自己影响何洁掉粉](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
-- [你看见我的辛苦我就不辛苦](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
+- [圆满成功！神舟二十三号返回全记录](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
+- [美国通胀的火烧到黄金身上](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
+- [何洁收入言论与豪宅反差](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
+- [如何看待SWC 2026《饿狼传说》决赛 GO1 夺得冠军，斩获150W美金，小孩曾卓君遗憾屈居亚军？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
+- [蔚来称 2030 年预计管理超 3500 亿电池资产、换电站破 10000 座，落地难度有多大？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [中国男篮致歉](http://www.movie.hkepx.cn/xiju/4248389.htm)
-- [大叔谎称在跑车实际刷抖音](http://www.daogukj.com/8479586)
-- [巴基斯坦出兵了](http://www.movie.hkepx.cn/xiju/6912788.htm)
-- [公考考生为挤掉对手虚假报名700多次](http://www.movie.hkepx.cn/movie/7872338.htm)
-- [羊的驯化：如何同时征服人类的胃和虚荣心？](http://www.play.hengshemaoyi.cn/xiju/9839884.htm)
-- [湖北公安县河水冒黑泡死鱼成片](http://www.play.hengshemaoyi.cn/xiju/1600527.htm)
-- [女子上班每天1杯奶茶 3年花1.7万元](http://www.movie.hkepx.cn/movie/5531579.htm)
-- [白小纯 青稚](http://www.daogukj.com/3390513)
-- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.daogukj.com/6886049)
-- [如何评价刚播出的俄剧《斯大林》？](http://www.movie.hkepx.cn/xiju/1482774.htm)
-- [3名航天员返回后首餐吃什么](http://www.daogukj.com/9420831)
-- [马斯克喊话拿稳SpaceX股票，称SpaceX市值有望达到全球经济100万倍，如何看待这个天文估值？](http://www.play.hengshemaoyi.cn/kongbu/5724095.htm)
-- [Lisa伴舞拍Lisa屁股](http://www.play.hengshemaoyi.cn/kongbu/1788236.htm)
-- [国内影视行业持续面临「影视寒冬」，主要原因是什么？](http://www.daogukj.com/5545756)
-- [日本前首相为日本侵略历史道歉](http://www.movie.hkepx.cn/movie/5270539.htm)
-- [⚡对 对 子 战 神 10⚡](http://www.daogukj.com/3116329)
-- [普通家庭，补课费一节课45分钟440元。孩子初一，英语满分140考了50分，要不要给她补课呢？](http://www.play.hengshemaoyi.cn/xiju/9707342.htm)
-- [deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】](http://www.movie.hkepx.cn/xiju/0541259.htm)
-- [神23回地球](http://www.movie.hkepx.cn/xiju/2275697.htm)
-- [段宜恩手写信宣布结婚](http://www.play.hengshemaoyi.cn/xiju/6577034.htm)
-- [厉娜怕自己影响何洁掉粉](http://www.movie.hkepx.cn/xiju/4577281.htm)
-- [我最后问一遍，这照片是你吗？](http://www.movie.hkepx.cn/xiju/2665258.htm)
-- [34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？](http://www.daogukj.com/5555418)
-- [植物大战僵尸融合4.2版本宣传片](http://www.play.hengshemaoyi.cn/xiju/3747188.htm)
-- [我不仅用了屏障，还修改了Minecraft](http://www.daogukj.com/6942144)
-- [【STN快报第8.5季29】露西亚的杰森的恋情热度没有瓶子结婚高](http://www.movie.hkepx.cn/movie/5277782.htm)
-- [央媒评梁靖崑加盟俄超方博去德甲，称我国乒乓运动员职业生涯路径延展出更多可能，你认同吗？](http://www.movie.hkepx.cn/movie/8593003.htm)
-- [巴航天员出舱 自己拉上拉链保暖](http://www.daogukj.com/8549389)
-- [三名航天员返回后首餐吃什么](http://www.play.hengshemaoyi.cn/xiju/9116388.htm)
-- [“此处应该有掌声”](http://www.movie.hkepx.cn/movie/3709798.htm)
-- [黎家盈出舱用粤语说一齐加油](http://www.daogukj.com/bybxufrl/)
-- [神二十三返回舱划过夜空瞬间](http://www.play.hengshemaoyi.cn/kongbu/3402530.htm)
-- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](http://www.play.hengshemaoyi.cn/kongbu/9522548.htm)
-- [新教材错字连篇？官方辟谣](http://www.daogukj.com/8485976)
-- [巴铁航天员换船回地球](http://www.movie.hkepx.cn/movie/7956729.htm)
-- [有新生反映校医院普遍存在流程仓促、筛查流于形式等问题，高校校医院该怎么优化？](http://www.daogukj.com/ipvwmaiv/)
-- [【独家】牧神记 第111集 神船](http://www.play.hengshemaoyi.cn/kongbu/7538769.htm)
-- [星临者，一起来探寻这世间的因缘吧！](http://www.movie.hkepx.cn/xiju/3982276.htm)
-- [男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权30分，周琦21+15，如何评价本场比赛？](http://www.movie.hkepx.cn/xiju/0351825.htm)
-- [地牢酒馆-36《夯克的新房间与酒桌游戏》](http://www.movie.hkepx.cn/movie/9051024.htm)
-- [外媒关注中国经济持续向好积极信号](http://www.movie.hkepx.cn/movie/1479042.htm)
-- [中国男篮加时不敌黎巴嫩](http://www.movie.hkepx.cn/xiju/7703550.htm)
-- [一觉醒来3名航天员回地球了](http://www.play.hengshemaoyi.cn/xiju/4193543.htm)
-- [把宇宙对半切分，直到普朗克长度 - Quantum Slice](http://www.play.hengshemaoyi.cn/kongbu/0847996.htm)
-- [民生服务守护“一老一小”](http://www.daogukj.com/jzemyffu/)
-- [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](http://www.movie.hkepx.cn/movie/7933914.htm)
-- [董路称从监控录像发掘万项，共投入 5800 万在足球小将项目，民间青训该如何平衡投入与产出？](http://www.play.hengshemaoyi.cn/xiju/3481756.htm)
-- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？](http://www.daogukj.com/0746616)
-- [“有些缘分命中注定”](http://www.play.hengshemaoyi.cn/kongbu/7714631.htm)
-- [我得到了可以变身的手环丨ARCHETYPE｜原型05](http://www.movie.hkepx.cn/movie/4117269.htm)
+- [马斯克黄仁勋等被曝利用漏洞避税](http://www.movie.hkepx.cn/xiju/4248389.htm)
+- [金正恩观摩示威飞行 女儿金主爱随行](http://www.daogukj.com/8479586)
+- [不看后悔！成都这物价疯了！](http://www.movie.hkepx.cn/xiju/6912788.htm)
+- [影史第三！最强超英片！万字解析《蜘蛛侠4》！](http://www.movie.hkepx.cn/movie/7872338.htm)
+- [震撼画面！神二十三带回一条金色星河](http://www.play.hengshemaoyi.cn/xiju/9839884.htm)
+- [金正恩将访华](http://www.play.hengshemaoyi.cn/xiju/1600527.htm)
+- [董明珠训斥员工会扼杀企业创造力吗](http://www.movie.hkepx.cn/movie/5531579.htm)
+- [路人借吴磊自行车拍照未认出本人](http://www.daogukj.com/3390513)
+- [圆满成功！神舟二十三号返回全记录](http://www.daogukj.com/6886049)
+- [《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶](http://www.movie.hkepx.cn/xiju/1482774.htm)
+- [中国台湾网红“馆长”入驻头条](http://www.daogukj.com/9420831)
+- [杨利伟：3名航天员都是第一次](http://www.play.hengshemaoyi.cn/kongbu/5724095.htm)
+- [南开大学「过日子课」走红，地大近 3000 名大学生比拼刷墙做饭，这类劳育课程是否值得推广？](http://www.play.hengshemaoyi.cn/kongbu/1788236.htm)
+- [韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？](http://www.daogukj.com/5545756)
+- [一元人民币上的贵州女子已经66岁](http://www.movie.hkepx.cn/movie/5270539.htm)
+- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](http://www.daogukj.com/3116329)
+- [航天员着陆后的第一顿热饭菜单](http://www.play.hengshemaoyi.cn/xiju/9707342.htm)
+- [《绝区零》知更鸟角色展示 | 幕间飞行](http://www.movie.hkepx.cn/xiju/0541259.htm)
+- [新一期 NBAMVP 榜前 6 均为国际球员、前 5 来自欧洲，是否说明美国本土球员出现人才断层？](http://www.movie.hkepx.cn/xiju/2275697.htm)
+- [何洁收入言论与豪宅反差](http://www.play.hengshemaoyi.cn/xiju/6577034.htm)
+- [如何看待SWC 2026《饿狼传说》决赛 GO1 夺得冠军，斩获150W美金，小孩曾卓君遗憾屈居亚军？](http://www.movie.hkepx.cn/xiju/4577281.htm)
+- [段宜恩手写信宣布结婚](http://www.movie.hkepx.cn/xiju/2665258.htm)
+- [《明日方舟》干员「莫菲丝」技能展示PV](http://www.daogukj.com/5555418)
+- [那英介绍王菲给蔡明认识](http://www.play.hengshemaoyi.cn/xiju/3747188.htm)
+- [我将每天背诵伊能静这段话](http://www.daogukj.com/6942144)
+- [A股继续爆发大涨](http://www.movie.hkepx.cn/movie/5277782.htm)
+- [李在明登山鞋底突然掉了](http://www.movie.hkepx.cn/movie/8593003.htm)
+- [05后女大学生反向代购月入6万多](http://www.daogukj.com/8549389)
+- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.play.hengshemaoyi.cn/xiju/9116388.htm)
+- [我得到了可以变身的手环丨ARCHETYPE｜原型05](http://www.movie.hkepx.cn/movie/3709798.htm)
+- [张凌赫新身份官宣](http://www.daogukj.com/bybxufrl/)
+- [伊能静说我对真相没兴趣](http://www.play.hengshemaoyi.cn/kongbu/3402530.htm)
+- [《明日方舟：终末地》过场动画 - 蘑境奇遇](http://www.play.hengshemaoyi.cn/kongbu/9522548.htm)
+- [怎么看谷歌 Play 将在2027 年 3 月起向全球公布开发者的住址和电话？](http://www.daogukj.com/8485976)
+- [“日中永不再战之碑”最该立在东京](http://www.movie.hkepx.cn/movie/7956729.htm)
+- [影院开始赚拼豆和颂钵音疗的钱](http://www.daogukj.com/ipvwmaiv/)
+- [《阿美婚礼复盘》哈哈哈哈](http://www.play.hengshemaoyi.cn/kongbu/7538769.htm)
+- [曝马斯克黄仁勋等利用漏洞避税](http://www.movie.hkepx.cn/xiju/3982276.htm)
+- [34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？](http://www.movie.hkepx.cn/xiju/0351825.htm)
+- [神舟二十三号载人飞船返回舱成功着陆，航天员张志远、黎家盈、阿里顺利出舱，本次返回任务哪些信息值得关注？](http://www.movie.hkepx.cn/movie/9051024.htm)
+- [怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？](http://www.movie.hkepx.cn/movie/1479042.htm)
+- [建议大家要多交低熵体朋友](http://www.movie.hkepx.cn/xiju/7703550.htm)
+- [今年是暖冬前冬冷后冬暖](http://www.play.hengshemaoyi.cn/xiju/4193543.htm)
+- [国务院国资委要求央企对产能过剩低价竞争板块坚决合并精简，这类整合落地需重点关注哪些问题？](http://www.play.hengshemaoyi.cn/kongbu/0847996.htm)
+- [神舟二十三号返回全记录](http://www.daogukj.com/jzemyffu/)
+- [黄景瑜800多万点赞神图](http://www.movie.hkepx.cn/movie/7933914.htm)
+- [一觉醒来3名航天员回地球了](http://www.play.hengshemaoyi.cn/xiju/3481756.htm)
+- [羊的驯化：如何同时征服人类的胃和虚荣心？](http://www.daogukj.com/0746616)
+- [宋雨琦跑步摔了](http://www.play.hengshemaoyi.cn/kongbu/7714631.htm)
+- [⚡对 对 子 战 神 10⚡](http://www.movie.hkepx.cn/movie/4117269.htm)
 
 </details>
 
 ## 原始来源
 
-- [央行26年来首次大修存贷款利率](https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A1%8C26%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E5%A4%A7%E4%BF%AE%E5%AD%98%E8%B4%B7%E6%AC%BE%E5%88%A9%E7%8E%87)
+- [当知乎数据开放平台的搜索服务开始帮你做研究，你最想拿它研究什么？](https://www.zhihu.com/question/2106402340794099613)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: c3d5d2cf1ea3d75edabc -->
+<!-- content-fingerprint: f4c6075e5ce117bb2d01 -->
