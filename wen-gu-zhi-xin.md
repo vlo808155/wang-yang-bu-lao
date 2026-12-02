@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 中国人的三餐四季 正被世界看见
+# 歼-16飞过头顶压迫感满满
 
-> 来源：百度热搜 · 排名：第 14 位 · 热度：6470931 · 分类：新 · 更新：2026-12-01T16:54:26+08:00
+> 来源：百度热搜 · 排名：第 14 位 · 热度：6470392 · 分类：新 · 更新：2026-12-02T14:17:44+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“中国人的三餐四季 正被世界看见”位列第 14 位，公开热度指标为 6470931，榜单分类为“新”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“歼-16飞过头顶压迫感满满”位列第 14 位，公开热度指标为 6470392，榜单分类为“新”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：中国人的每个重要时刻，中餐，从未缺席。柴米油盐，是踏实的相守；三餐四季，是温柔的归处。我们平凡的烟火日常，正在被世界看见。愿中餐的美好，代代相传、岁岁相伴。
+来源公开摘要显示：12月2日上午，国产重型多用途战斗机歼-16再次飞上珠海天空进行展示。该战机采用双发、双座设计，兼具空中作战及对地、对海打击能力，是空中“多面手”。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [王力宏称孩子出生那天情绪消耗极大](ju-yi-fan-san.md)
-- [郭一鸣：A股反弹趋势尚未被证伪](rong-hui-guan-tong.md)
-- [如何看待 2020 年 DRX 首发五人如今仅剩 Chovy 无冠？](ji-si-guang-yi.md)
-- [《毕业是你的谎言》](qu-chang-bu-duan.md)
+- [台当局扬言张凌赫赴台已无可能](ju-yi-fan-san.md)
+- [国台办：沈伯洋是外部势力的棋子](rong-hui-guan-tong.md)
+- [你如何看待全球科研城市十强中国占六席，武汉稳居第八，东京、巴黎、芝加哥全部跌出前十？](ji-si-guang-yi.md)
+- [天降硫酸，丧尸炸弹，尸体风火轮，当倒霉快递员遇上丧尸爆发，结局早已注定！《生化危机：爆发夜》](qu-chang-bu-duan.md)
 
 ## 站内推荐
 
-- [游客捡到14万元戒指，失主以隔夜归还为由拒付约定的5000尾款，双方终和解，事件争议点在哪？如何解读？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
-- [当灭世灾异降临修仙世界，文明会如何发展？（1）](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [王力宏曾称孩子出生那天感觉精疲力竭](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [170万亿存款背后：居民有钱不愿花吗](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [女子证件照2个月后变脸：被吓一跳](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [当领域展开变成跨维度会怎么样？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
+- [黄渤的“委屈” 行业的镜子](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
+- [黄仁勋5页声明公布](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [李靓蕾王力宏闹的原因是钱没给到位](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [台湾同胞何时能上太空](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [洗涤剂泡沫越多清洁越好？误区！](http://www.movie.hkepx.cn/movie/2076571.htm)
-- [小米三季度净利润下滑近六成，手机平均售价将继续提升，汽车成本也有上涨压力，如何破局？](http://www.play.hengshemaoyi.cn/xiju/0493031.htm)
-- [伊朗高官：就算吃土也绝不交出土地](http://www.movie.hkepx.cn/xiju/6447727.htm)
-- [孩子没生殖器母亲十年没睡一个整觉](http://www.play.hengshemaoyi.cn/kongbu/0765888.htm)
-- [老河脉新风华](http://www.daogukj.com/ujykjkqc/)
-- [韩国热议中国人生活比想象好太多](http://www.play.hengshemaoyi.cn/xiju/7125638.htm)
-- [最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》](http://www.daogukj.com/ddnluzup/)
-- [石破茂狠批高市对华不作外交努力](http://www.daogukj.com/drzpzlze/)
-- [2026年官宣离婚的明星](http://www.daogukj.com/eoyvlftc/)
-- [科学史上有哪些重大发现是由于意外或者失误？](http://www.movie.hkepx.cn/movie/2817254.htm)
-- [前三季度增速4.6%怎么看](http://www.play.hengshemaoyi.cn/xiju/8069943.htm)
-- [杭州一电车起火 193秒发生7次爆炸](http://www.daogukj.com/czfcxwdu/)
-- [新疆姑娘远嫁四川被婆家宠成亲闺女](http://www.movie.hkepx.cn/movie/0850868.htm)
-- [曝田曦薇谈过恋爱](http://www.play.hengshemaoyi.cn/kongbu/9561535.htm)
-- [97岁老人被独生女反复送至养老院](http://www.daogukj.com/1729617)
-- [医生：艾滋病人可接近正常人寿命](http://www.daogukj.com/3324715)
-- [如何看待云南瑞丽中缅跨国半程马拉松首次要求选手佩戴GPS定位，部分赛道在缅甸境内，官方称安全有保障？](http://www.daogukj.com/ikrqrqaw/)
-- [再 进 化，迟 早 会 出 来 上 班 （2）](http://www.movie.hkepx.cn/xiju/0635899.htm)
-- [健身中你有碰到哪些让你醍醐灌顶的健身理念？](http://www.play.hengshemaoyi.cn/kongbu/8841363.htm)
-- [如何看待 2020 年 DRX 首发五人如今仅剩 Chovy 无冠？](http://www.daogukj.com/7019911)
-- [星光大赏第一排](http://www.movie.hkepx.cn/xiju/1596108.htm)
-- [十年十项中国项目列入人类非遗](http://www.play.hengshemaoyi.cn/kongbu/5912571.htm)
-- [A股大妖股跌停](http://www.movie.hkepx.cn/xiju/0929704.htm)
-- [歼-15T已到达珠海](http://www.play.hengshemaoyi.cn/kongbu/0586092.htm)
-- [嘿！死鬼！](http://www.movie.hkepx.cn/movie/7064741.htm)
-- [省级卫视集体摆烂了吗](http://www.daogukj.com/svpdmhti/)
-- [钻戒 她教会了我女生爱人的方式也是默默付出](http://www.daogukj.com/dzqrudro/)
-- [为什么牛肉片切面会发绿莹莹的光？](http://www.movie.hkepx.cn/movie/0598553.htm)
-- [多地立法明确艾滋病双轨告知制度](http://www.play.hengshemaoyi.cn/xiju/0980026.htm)
-- [大学生扎堆回炉读技校](http://www.movie.hkepx.cn/movie/5524311.htm)
-- [突然意识到豆包就是傻妞](http://www.movie.hkepx.cn/movie/8815129.htm)
-- [张春香大搞权钱交易被开除党籍](http://www.movie.hkepx.cn/movie/4122960.htm)
-- [先皇赐我勃朗宁](http://www.play.hengshemaoyi.cn/xiju/4897818.htm)
-- [狗试穿婴儿衣服后退货](http://www.movie.hkepx.cn/movie/7903800.htm)
-- [⚡逆 天 擎 天 柱⚡](http://www.movie.hkepx.cn/xiju/7617687.htm)
-- [习近平为金正恩举行欢迎仪式](http://www.movie.hkepx.cn/movie/6382391.htm)
-- [日本推人案拟改杀人罪调查](http://www.daogukj.com/4658626)
-- [董明珠称格力将推奢侈品级空调用满 10 年可原价转卖，这种模式可行吗？](http://www.play.hengshemaoyi.cn/kongbu/9068031.htm)
-- [大家都公认的军队中的“兵王”非常厉害，可是他们为什么不能提干呢？](http://www.movie.hkepx.cn/movie/5184280.htm)
-- [花54万开瑞幸月净赚1.78万](http://www.daogukj.com/hvftglso/)
-- [HIV感染者问凭什么不能找老婆](http://www.daogukj.com/tzodbjjw/)
-- [于东来余承东聚餐](http://www.daogukj.com/9005314)
-- [王曼昱回应零封申裕斌](http://www.movie.hkepx.cn/movie/6639660.htm)
-- [如何看待日本茶道？](http://www.play.hengshemaoyi.cn/xiju/5390600.htm)
-- [迟到的性教育](http://www.daogukj.com/5710918)
-- [170万亿存款背后：居民有钱不愿花吗](http://www.play.hengshemaoyi.cn/kongbu/9804131.htm)
-- [《毕业是你的谎言》](http://www.play.hengshemaoyi.cn/kongbu/9936636.htm)
-- [于谦墓前现止咳片 博物馆回应](http://www.movie.hkepx.cn/movie/1112201.htm)
-- [汪海林称国内电影长剧市场断崖式下跌，而美日韩泰影视持续增长，为啥会这样？影视业怎么重新吸引观众？](http://www.daogukj.com/4063728)
-- [王力宏称孩子出生那天情绪消耗极大](http://www.movie.hkepx.cn/movie/3217282.htm)
+- [赵本山晚饭引争议](http://www.movie.hkepx.cn/movie/2076571.htm)
+- [伊朗里亚尔一年内贬值超 60%，1 美元可兑 300 万里亚尔，该如何应对当前货币危机？](http://www.play.hengshemaoyi.cn/xiju/0493031.htm)
+- [刘鹏接任山姆超市中国公司法定代表人及董事长，曾在阿里任职，如何看待这次调整？会给山姆中国带来哪些变化？](http://www.movie.hkepx.cn/xiju/6447727.htm)
+- [千亿槟榔产业的“黑户”困局](http://www.play.hengshemaoyi.cn/kongbu/0765888.htm)
+- [中国人的一日三餐为何成了非遗](http://www.daogukj.com/ujykjkqc/)
+- [巴菲特退休后沉迷刷视频](http://www.play.hengshemaoyi.cn/xiju/7125638.htm)
+- [我都被@爆了！这道水流为啥自己扭成了螺旋？](http://www.daogukj.com/ddnluzup/)
+- [网传27年电脑数码国补全面取消，这消息可靠吗？若相关政策取消，会给市场以及消费者带来哪些持续影响？](http://www.daogukj.com/drzpzlze/)
+- [冯小刚女儿回应长相](http://www.daogukj.com/eoyvlftc/)
+- [一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】](http://www.movie.hkepx.cn/movie/2817254.htm)
+- [多地创新培养模式 提升职校学生技能](http://www.play.hengshemaoyi.cn/xiju/8069943.htm)
+- [金正恩“高规格”访华团名单公布](http://www.daogukj.com/czfcxwdu/)
+- [巴菲特曾与四位华人买家共进午餐](http://www.movie.hkepx.cn/movie/0850868.htm)
+- [警惕“AI换脸”诈骗](http://www.play.hengshemaoyi.cn/kongbu/9561535.htm)
+- [小米多款产品涨价](http://www.daogukj.com/1729617)
+- [巩俐官宣首部剧集](http://www.daogukj.com/3324715)
+- [世界泳联公布反兴奋剂检测数据，中国游泳队被检测次数超美俄之和，如何评价这一情况？](http://www.daogukj.com/ikrqrqaw/)
+- [两亿把对抗路告诉你 带雾行千山的曹操到底有多逆天？！](http://www.movie.hkepx.cn/xiju/0635899.htm)
+- [【印 度 王 子】你现在开心了吧！](http://www.play.hengshemaoyi.cn/kongbu/8841363.htm)
+- [你如何看待全球科研城市十强中国占六席，武汉稳居第八，东京、巴黎、芝加哥全部跌出前十？](http://www.daogukj.com/7019911)
+- [峰学蔚来多名教师离职？武亮回应](http://www.movie.hkepx.cn/xiju/1596108.htm)
+- [46项来自中国的非遗瑰宝](http://www.play.hengshemaoyi.cn/kongbu/5912571.htm)
+- [巩俐首部电视剧官宣](http://www.movie.hkepx.cn/xiju/0929704.htm)
+- [五哈](http://www.play.hengshemaoyi.cn/kongbu/0586092.htm)
+- [巩俐已经将近7年没进组了](http://www.movie.hkepx.cn/movie/7064741.htm)
+- [王力宏每个月给李靓蕾21万生活费](http://www.daogukj.com/svpdmhti/)
+- [土菜馆碾压高端菜！？衡阳简直是藏龙卧虎！](http://www.daogukj.com/dzqrudro/)
+- [上海日式拉面挑战，25分钟免单再送两张拉面券。能吃饱吗？](http://www.movie.hkepx.cn/movie/0598553.htm)
+- [国台办：沈伯洋是外部势力安插的棋子](http://www.play.hengshemaoyi.cn/xiju/0980026.htm)
+- [华为见非凡对话于和伟](http://www.movie.hkepx.cn/movie/5524311.htm)
+- [刘建宏谈U17国足输球](http://www.movie.hkepx.cn/movie/8815129.htm)
+- [鱼在水里，它会口渴吗？](http://www.movie.hkepx.cn/movie/4122960.htm)
+- [巴菲特离世留下的“天问”](http://www.play.hengshemaoyi.cn/xiju/4897818.htm)
+- [日本推人男子母亲疑为邪教成员](http://www.movie.hkepx.cn/movie/7903800.htm)
+- [灭霸吐槽老师，结果全校都听见了【AI整活放映厅】](http://www.movie.hkepx.cn/xiju/7617687.htm)
+- [槟榔收购价两天暴跌超10元](http://www.movie.hkepx.cn/movie/6382391.htm)
+- [火箭擒猛龙登顶西部第一](http://www.daogukj.com/4658626)
+- [网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么？](http://www.play.hengshemaoyi.cn/kongbu/9068031.htm)
+- [王力宏李靓蕾为离婚官司时隔3年再赴法院协商，两人不是早就离婚了吗，为什么还在打官司？双方还有哪些问题？](http://www.movie.hkepx.cn/movie/5184280.htm)
+- [哈尔滨一初中2026级新生仅3人](http://www.daogukj.com/hvftglso/)
+- [杉杉来了分明就是恐怖片](http://www.daogukj.com/tzodbjjw/)
+- [巴菲特曾说中国是彻底的经济奇迹](http://www.daogukj.com/9005314)
+- [路虎骑上两车车顶](http://www.movie.hkepx.cn/movie/6639660.htm)
+- [《我的小学老师belike》](http://www.play.hengshemaoyi.cn/xiju/5390600.htm)
+- [“股神”巴菲特去世](http://www.daogukj.com/5710918)
+- [李靓蕾王力宏闹的原因是钱没给到位](http://www.play.hengshemaoyi.cn/kongbu/9804131.htm)
+- [天降硫酸，丧尸炸弹，尸体风火轮，当倒霉快递员遇上丧尸爆发，结局早已注定！《生化危机：爆发夜》](http://www.play.hengshemaoyi.cn/kongbu/9936636.htm)
+- [巴菲特三个孩子72岁70岁和67岁](http://www.movie.hkepx.cn/movie/1112201.htm)
+- [大闹天宫的时候猴哥真的占理吗？](http://www.daogukj.com/4063728)
+- [台当局扬言张凌赫赴台已无可能](http://www.movie.hkepx.cn/movie/3217282.htm)
 
 </details>
 
 ## 原始来源
 
-- [中国人的三餐四季 正被世界看见](https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3+%E6%AD%A3%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news)
+- [歼-16飞过头顶压迫感满满](https://www.baidu.com/s?wd=%E6%AD%BC-16%E9%A3%9E%E8%BF%87%E5%A4%B4%E9%A1%B6%E5%8E%8B%E8%BF%AB%E6%84%9F%E6%BB%A1%E6%BB%A1&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 7e20bf621fde40e09b8b -->
+<!-- content-fingerprint: 1e3f38376904c1c71790 -->

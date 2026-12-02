@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# ⚡逆 天 擎 天 柱⚡
+# 灭霸吐槽老师，结果全校都听见了【AI整活放映厅】
 
-> 来源：哔哩哔哩热门 · 排名：第 14 位 · 热度：505570 · 分类：影视剪辑 · 更新：2026-12-01T16:54:26+08:00
+> 来源：哔哩哔哩热门 · 排名：第 14 位 · 热度：524888 · 分类：搞笑 · 更新：2026-12-02T14:17:44+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“⚡逆 天 擎 天 柱⚡”位列第 14 位，公开热度指标为 505570，榜单分类为“影视剪辑”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“灭霸吐槽老师，结果全校都听见了【AI整活放映厅】”位列第 14 位，公开热度指标为 524888，榜单分类为“搞笑”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：感谢大家的收看 配音@moral墨殇 @锝钴拉
+来源公开摘要显示：本来只是宿舍里随口吐槽，没想到直接连上了全校广播。 贾维斯：先生，音量已调至最大。 古一：哪个班的麻醉师？ 最后，连校长都没能逃过全麻……
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `影视剪辑`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `搞笑`
 
 ## 相关热点
 
-- [中国人的三餐四季 正被世界看见](wen-gu-zhi-xin.md)
-- [王力宏称孩子出生那天情绪消耗极大](ju-yi-fan-san.md)
-- [郭一鸣：A股反弹趋势尚未被证伪](rong-hui-guan-tong.md)
-- [如何看待 2020 年 DRX 首发五人如今仅剩 Chovy 无冠？](ji-si-guang-yi.md)
+- [歼-16飞过头顶压迫感满满](wen-gu-zhi-xin.md)
+- [台当局扬言张凌赫赴台已无可能](ju-yi-fan-san.md)
+- [国台办：沈伯洋是外部势力的棋子](rong-hui-guan-tong.md)
+- [你如何看待全球科研城市十强中国占六席，武汉稳居第八，东京、巴黎、芝加哥全部跌出前十？](ji-si-guang-yi.md)
 
 ## 站内推荐
 
-- [12月的31℃不是“热闹”是信号](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
-- [「纳斯达克全天 23 小时交易」倒计时6日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
-- [宋庆龄和宋美龄是代表宋家两头下注吗?宋庆龄的一生【历史调研室111】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
-- [主宇宙灭霸在mj宇宙开启了新生活](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
-- [生物圈2号：人类为什么造不出第二个地球？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
+- [转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
+- [倘若我不用墨写字呢？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
+- [考研政治一页纸（27考研真题分析）](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
+- [【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
+- [长江边上的巴菲特](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [Hello大家好，我是来自XLG的ZmjjKK](http://www.play.hengshemaoyi.cn/xiju/1488370.htm)
-- [前三季度增速4.6%怎么看](http://www.movie.hkepx.cn/xiju/8142802.htm)
-- [省级卫视集体摆烂了吗](http://www.daogukj.com/aifavzjo/)
-- [主宇宙灭霸在mj宇宙开启了新生活](http://www.daogukj.com/prhgrxkc/)
-- [习近平举行仪式欢迎金正恩](http://www.daogukj.com/xljpgpar/)
-- [星光大赏第一排](http://www.play.hengshemaoyi.cn/kongbu/8269810.htm)
-- [大学生扎堆回炉读技校](http://www.daogukj.com/1042234)
-- [汪海林称国内电影长剧市场断崖式下跌，而美日韩泰影视持续增长，为啥会这样？影视业怎么重新吸引观众？](http://www.movie.hkepx.cn/movie/2017762.htm)
-- [日本推人案拟改杀人罪调查](http://www.play.hengshemaoyi.cn/kongbu/7305402.htm)
-- [「纳斯达克全天 23 小时交易」倒计时6日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？](http://www.movie.hkepx.cn/xiju/5372175.htm)
-- [处刑！真人版弹丸论破!](http://www.play.hengshemaoyi.cn/xiju/1521285.htm)
-- [2026年官宣离婚的明星](http://www.play.hengshemaoyi.cn/kongbu/1443383.htm)
-- [花54万开瑞幸月净赚1.78万](http://www.play.hengshemaoyi.cn/xiju/8078591.htm)
-- [遗憾吗](http://www.movie.hkepx.cn/xiju/0484360.htm)
-- [鸿蒙智行11月销量](http://www.play.hengshemaoyi.cn/xiju/1936896.htm)
-- [再 进 化，迟 早 会 出 来 上 班 （2）](http://www.play.hengshemaoyi.cn/xiju/6024898.htm)
-- [【纪录片】蓝色星球 第三季 05 幽暗深海](http://www.movie.hkepx.cn/xiju/5916403.htm)
-- [卖烤肠赚15亿后 谢霆锋回去上班了](http://www.daogukj.com/0571201)
-- [外交部：反对美方抹黑中国营商环境](http://www.daogukj.com/7986451)
-- [日本被美国敲了一笔大竹杠](http://www.movie.hkepx.cn/xiju/1894043.htm)
-- [密码学突发大地震](http://www.movie.hkepx.cn/xiju/0055682.htm)
-- [金正恩此前六次访华去了哪些地方](http://www.daogukj.com/4550083)
-- [游客捡到14万元戒指，失主以隔夜归还为由拒付约定的5000尾款，双方终和解，事件争议点在哪？如何解读？](http://www.play.hengshemaoyi.cn/xiju/3796624.htm)
-- [觉得眼熟？少女潜兵正式加入少前宇宙！](http://www.daogukj.com/6834869)
-- [12月的31℃不是“热闹”是信号](http://www.movie.hkepx.cn/movie/6739229.htm)
-- [如何看待云南瑞丽中缅跨国半程马拉松首次要求选手佩戴GPS定位，部分赛道在缅甸境内，官方称安全有保障？](http://www.play.hengshemaoyi.cn/xiju/0523690.htm)
-- [迟到的性教育](http://www.movie.hkepx.cn/movie/5273281.htm)
-- [生物圈2号：人类为什么造不出第二个地球？](http://www.daogukj.com/ikgdahbt/)
-- [许飞粉丝发长文回应法令纹女王](http://www.movie.hkepx.cn/xiju/8832891.htm)
-- [王力宏称孩子出生那天情绪消耗极大](http://www.movie.hkepx.cn/movie/3703446.htm)
-- [多地立法明确艾滋病双轨告知制度](http://www.play.hengshemaoyi.cn/kongbu/6710418.htm)
-- [荆州有什么美食?](http://www.movie.hkepx.cn/movie/3132728.htm)
-- [石破茂狠批高市对华不作外交努力](http://www.play.hengshemaoyi.cn/xiju/6644085.htm)
-- [健身中你有碰到哪些让你醍醐灌顶的健身理念？](http://www.movie.hkepx.cn/xiju/1400285.htm)
-- [宋庆龄和宋美龄是代表宋家两头下注吗?宋庆龄的一生【历史调研室111】](http://www.daogukj.com/7263483)
-- [河南99%以上艾滋感染为性传播](http://www.movie.hkepx.cn/movie/6845097.htm)
-- [歼-15T已到达珠海](http://www.daogukj.com/9868095)
-- [曝奈雪创始人夫妇因离岸信托个税新规，面临22亿元潜在补税且资产已无法覆盖，公司否认，具体是咋回事？](http://www.play.hengshemaoyi.cn/kongbu/0966236.htm)
-- [于东来余承东聚餐](http://www.play.hengshemaoyi.cn/kongbu/3775616.htm)
-- [170万亿存款背后：居民有钱不愿花吗](http://www.play.hengshemaoyi.cn/xiju/3733431.htm)
-- [最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》](http://www.daogukj.com/rlltnmdf/)
-- [韩国热议中国人生活比想象好太多](http://www.movie.hkepx.cn/xiju/8555771.htm)
-- [洗涤剂泡沫越多清洁越好？误区！](http://www.play.hengshemaoyi.cn/xiju/2504578.htm)
-- [贵州「猪屎坪」改名为「珠饰坪」，四川「杀人坳、屙屎梁」等多地也将改名，这背后有哪些考量？你支持改名吗？](http://www.movie.hkepx.cn/xiju/9944540.htm)
-- [狗试穿婴儿衣服后退货](http://www.play.hengshemaoyi.cn/xiju/8146045.htm)
-- [2026年十大流行语出炉](http://www.play.hengshemaoyi.cn/xiju/7037654.htm)
-- [老河脉新风华](http://www.movie.hkepx.cn/xiju/6811064.htm)
-- [突然意识到豆包就是傻妞](http://www.movie.hkepx.cn/movie/4901752.htm)
-- [医生：艾滋病人可接近正常人寿命](http://www.daogukj.com/3022991)
-- [于谦墓前现止咳片 博物馆回应](http://www.play.hengshemaoyi.cn/xiju/3299032.htm)
+- [多 动 症 4.0（宋老虎番外篇）](http://www.play.hengshemaoyi.cn/xiju/1488370.htm)
+- [多地创新培养模式 提升职校学生技能](http://www.movie.hkepx.cn/xiju/8142802.htm)
+- [王力宏每个月给李靓蕾21万生活费](http://www.daogukj.com/aifavzjo/)
+- [【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】](http://www.daogukj.com/prhgrxkc/)
+- [习近平和彭丽媛同金正恩夫妇茶叙](http://www.daogukj.com/xljpgpar/)
+- [峰学蔚来多名教师离职？武亮回应](http://www.play.hengshemaoyi.cn/kongbu/8269810.htm)
+- [华为见非凡对话于和伟](http://www.daogukj.com/1042234)
+- [大闹天宫的时候猴哥真的占理吗？](http://www.movie.hkepx.cn/movie/2017762.htm)
+- [火箭擒猛龙登顶西部第一](http://www.play.hengshemaoyi.cn/kongbu/7305402.htm)
+- [倘若我不用墨写字呢？](http://www.movie.hkepx.cn/xiju/5372175.htm)
+- [王力宏悼念巴菲特](http://www.play.hengshemaoyi.cn/xiju/1521285.htm)
+- [冯小刚女儿回应长相](http://www.play.hengshemaoyi.cn/kongbu/1443383.htm)
+- [哈尔滨一初中2026级新生仅3人](http://www.play.hengshemaoyi.cn/xiju/8078591.htm)
+- [《明日方舟》EP - 午夜钟敲十三下](http://www.movie.hkepx.cn/xiju/0484360.htm)
+- [国台办：“小三通”是两岸航线](http://www.play.hengshemaoyi.cn/xiju/1936896.htm)
+- [两亿把对抗路告诉你 带雾行千山的曹操到底有多逆天？！](http://www.play.hengshemaoyi.cn/xiju/6024898.htm)
+- [小米再涨价](http://www.movie.hkepx.cn/xiju/5916403.htm)
+- [最后一次巴菲特午餐以1.26亿元成交](http://www.daogukj.com/0571201)
+- [海昏侯墓有10余吨铜钱和海量黄金青铜玉器，为何能完整保存两千年未被盗掘？](http://www.daogukj.com/7986451)
+- [巴菲特去世后，他留下的约 1600 亿美元巨额财富将如何分配？](http://www.movie.hkepx.cn/xiju/1894043.htm)
+- [广电总局推进微短剧专项治理](http://www.movie.hkepx.cn/xiju/0055682.htm)
+- [中国航展一架直-20长出双翼](http://www.daogukj.com/4550083)
+- [当领域展开变成跨维度会怎么样？](http://www.play.hengshemaoyi.cn/xiju/3796624.htm)
+- [《后会友期》也到了影视寒冬](http://www.daogukj.com/6834869)
+- [转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？](http://www.movie.hkepx.cn/movie/6739229.htm)
+- [世界泳联公布反兴奋剂检测数据，中国游泳队被检测次数超美俄之和，如何评价这一情况？](http://www.play.hengshemaoyi.cn/xiju/0523690.htm)
+- [“股神”巴菲特去世](http://www.movie.hkepx.cn/movie/5273281.htm)
+- [长江边上的巴菲特](http://www.daogukj.com/ikgdahbt/)
+- [涉密工程人员在评论区暴露工作位置](http://www.movie.hkepx.cn/xiju/8832891.htm)
+- [台当局扬言张凌赫赴台已无可能](http://www.movie.hkepx.cn/movie/3703446.htm)
+- [国台办：沈伯洋是外部势力安插的棋子](http://www.play.hengshemaoyi.cn/kongbu/6710418.htm)
+- [我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？](http://www.movie.hkepx.cn/movie/3132728.htm)
+- [网传27年电脑数码国补全面取消，这消息可靠吗？若相关政策取消，会给市场以及消费者带来哪些持续影响？](http://www.play.hengshemaoyi.cn/xiju/6644085.htm)
+- [【印 度 王 子】你现在开心了吧！](http://www.movie.hkepx.cn/xiju/1400285.htm)
+- [考研政治一页纸（27考研真题分析）](http://www.daogukj.com/7263483)
+- [王力宏子女近况惹人担忧](http://www.movie.hkepx.cn/movie/6845097.htm)
+- [五哈](http://www.daogukj.com/9868095)
+- [股神巴菲特去世，如何评价他的一生？他给这个世界留下了什么？](http://www.play.hengshemaoyi.cn/kongbu/0966236.htm)
+- [巴菲特曾说中国是彻底的经济奇迹](http://www.play.hengshemaoyi.cn/kongbu/3775616.htm)
+- [李靓蕾王力宏闹的原因是钱没给到位](http://www.play.hengshemaoyi.cn/xiju/3733431.htm)
+- [我都被@爆了！这道水流为啥自己扭成了螺旋？](http://www.daogukj.com/rlltnmdf/)
+- [巴菲特退休后沉迷刷视频](http://www.movie.hkepx.cn/xiju/8555771.htm)
+- [赵本山晚饭引争议](http://www.play.hengshemaoyi.cn/xiju/2504578.htm)
+- [如果去纽约旅游但不去任何景点！还好不好玩？](http://www.movie.hkepx.cn/xiju/9944540.htm)
+- [日本推人男子母亲疑为邪教成员](http://www.play.hengshemaoyi.cn/xiju/8146045.htm)
+- [国台办回应周杰伦转发中国台北帖文](http://www.play.hengshemaoyi.cn/xiju/7037654.htm)
+- [中国人的一日三餐为何成了非遗](http://www.movie.hkepx.cn/xiju/6811064.htm)
+- [刘建宏谈U17国足输球](http://www.movie.hkepx.cn/movie/4901752.htm)
+- [巩俐官宣首部剧集](http://www.daogukj.com/3022991)
+- [巴菲特三个孩子72岁70岁和67岁](http://www.play.hengshemaoyi.cn/xiju/3299032.htm)
 
 </details>
 
 ## 原始来源
 
-- [⚡逆 天 擎 天 柱⚡](https://b23.tv/BV1Ua1XzcEdN)
+- [灭霸吐槽老师，结果全校都听见了【AI整活放映厅】](https://b23.tv/BV1R31vzDEAY)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 6dedd36570ccfb6dc071 -->
+<!-- content-fingerprint: c25e9b7459a0329033b7 -->
