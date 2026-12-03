@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 伊朗里亚尔一年内贬值超 60%，1 美元可兑 300 万里亚尔，该如何应对当前货币危机？
+# 孙悟空之食佛【AI全民制作人】
 
-> 来源：知乎热榜 · 排名：第 13 位 · 热度：232 万热度 · 分类：问答 · 更新：2026-12-02T14:17:44+08:00
+> 来源：哔哩哔哩热门 · 排名：第 13 位 · 热度：204839 · 分类：短片 · 更新：2026-12-03T15:52:39+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“伊朗里亚尔一年内贬值超 60%，1 美元可兑 300 万里亚尔，该如何应对当前货币危机？”位列第 13 位，公开热度指标为 232 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“孙悟空之食佛【AI全民制作人】”位列第 13 位，公开热度指标为 204839，榜单分类为“短片”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：媒体原创 1美元可兑300万里亚尔！伊朗遭遇历史性货币贬值！在美以冲突加剧本国经济困局的重压之下，短短一年内，里亚尔已累计贬值超过60%。不到十年前，1美元只能兑换不到4万里亚尔；如今可以兑换约300万里亚尔。货币贬值的根本原因在于"外部掐供给+内部放本币"，两头同时发力。从外部看，海上封锁阻断了至少250亿美元的石油收入，外汇供给骤减。叠加金融制裁和影子结算网络被精准打击，出口换汇的"流量"和外汇进市场的"通道"同时被卡。 外汇短缺又推高了黑市美元。从内部看，伊朗政府靠印钞补缺口，货币超发反过来又推高通胀。伊朗统计中心数据显示，10月CPI同比增长88
+来源公开摘要显示：一座从不闹饥荒的村庄，供奉着一尊会长出血肉的佛像。村民每日割下佛肉充饥，而佛像每长出一寸血肉，村中便有一个人失去一寸身体。故事发生在西游取经之后
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `短片`
 
 ## 相关热点
 
-- [土菜馆碾压高端菜！？衡阳简直是藏龙卧虎！](zao-bi-tou-guang.md)
-- [巩俐首部电视剧官宣](nang-ying-ying-xue.md)
-- [日本推人男子母亲疑为邪教成员](cheng-men-li-xue.md)
-- [中国航展一架直-20长出双翼](shou-bu-shi-juan.md)
+- [杭州锦江集团被立案调查](zao-bi-tou-guang.md)
+- [谢娜到底去没去实拍](nang-ying-ying-xue.md)
+- [沈晓明或涉机器管招投标腐败](cheng-men-li-xue.md)
+- [莎士比亚为什么能凭一己之力创造众多英文词汇？](shou-bu-shi-juan.md)
 
 ## 站内推荐
 
-- [中国人的一日三餐为何成了非遗](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qian-jun-wan-ma.md)
-- [巩俐官宣首部剧集](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/san-gu-mao-lu.md)
-- [网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/dong-shi-xiao-pin.md)
-- [你如何看待全球科研城市十强中国占六席，武汉稳居第八，东京、巴黎、芝加哥全部跌出前十？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ji-si-guang-yi.md)
-- [我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gui-fu-shen-gong.md)
+- [“中国创新”出海记](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qian-jun-wan-ma.md)
+- [如何看待赛力斯集团11月销量27017辆，同比下降53.51%？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/san-gu-mao-lu.md)
+- [《来生缘》中式志怪故事#神话故事#来生缘#AI短剧](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/dong-shi-xiao-pin.md)
+- [金正恩参观天津古文化街](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ji-si-guang-yi.md)
+- [《两京十五日》拿到大结果了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gui-fu-shen-gong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [考研政治一页纸（27考研真题分析）](http://www.movie.hkepx.cn/xiju/1653219.htm)
-- [习近平和彭丽媛同金正恩夫妇茶叙](http://www.play.hengshemaoyi.cn/xiju/6501967.htm)
-- [台湾同胞何时能上太空](http://www.play.hengshemaoyi.cn/kongbu/7273931.htm)
-- [多地创新培养模式 提升职校学生技能](http://www.daogukj.com/ceegkpfb/)
-- [《后会友期》也到了影视寒冬](http://www.play.hengshemaoyi.cn/xiju/9134839.htm)
-- [小米多款产品涨价](http://www.play.hengshemaoyi.cn/kongbu/4320644.htm)
-- [哈尔滨一初中2026级新生仅3人](http://www.movie.hkepx.cn/xiju/2935808.htm)
-- [火箭擒猛龙登顶西部第一](http://www.movie.hkepx.cn/movie/6067835.htm)
-- [警惕远程操控手机、“AI换脸”诈骗](http://www.movie.hkepx.cn/movie/1919789.htm)
-- [巩俐官宣首部剧集](http://www.play.hengshemaoyi.cn/kongbu/7273017.htm)
-- [土菜馆碾压高端菜！？衡阳简直是藏龙卧虎！](http://www.play.hengshemaoyi.cn/xiju/5015756.htm)
-- [火箭险胜猛龙登顶联盟第一](http://www.play.hengshemaoyi.cn/kongbu/6220563.htm)
-- [厉娜红秀十二月刊封面](http://www.movie.hkepx.cn/xiju/8738765.htm)
-- [网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么？](http://www.play.hengshemaoyi.cn/xiju/4131259.htm)
-- [巴菲特三个孩子72岁70岁和67岁](http://www.daogukj.com/5961107)
-- [金正恩“高规格”访华团名单公布](http://www.daogukj.com/4005019)
-- [【印 度 王 子】你现在开心了吧！](http://www.play.hengshemaoyi.cn/xiju/2937776.htm)
-- [黄仁勋5页声明公布](http://www.play.hengshemaoyi.cn/xiju/9923216.htm)
-- [怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?](http://www.movie.hkepx.cn/xiju/3802162.htm)
-- [为什么航天员上天连一支普通笔都要精打细算，不能多带点生活用品吗？](http://www.daogukj.com/4160322)
-- [你如何看待全球科研城市十强中国占六席，武汉稳居第八，东京、巴黎、芝加哥全部跌出前十？](http://www.play.hengshemaoyi.cn/kongbu/6938259.htm)
-- [李靓蕾王力宏闹的原因是钱没给到位](http://www.play.hengshemaoyi.cn/kongbu/2312131.htm)
-- [台当局扬言张凌赫赴台已无可能](http://www.movie.hkepx.cn/movie/5796961.htm)
-- [巴菲特退休后沉迷刷视频](http://www.play.hengshemaoyi.cn/kongbu/2925343.htm)
-- [杉杉来了分明就是恐怖片](http://www.daogukj.com/6018961)
-- [警惕“AI换脸”诈骗](http://www.daogukj.com/efehcbta/)
-- [【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】](http://www.daogukj.com/7846527)
-- [我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？](http://www.movie.hkepx.cn/movie/2779517.htm)
-- [巴菲特去世](http://www.daogukj.com/5137842)
-- [国台办回应周杰伦转发中国台北帖文](http://www.play.hengshemaoyi.cn/xiju/8997178.htm)
-- [华为见非凡对话于和伟](http://www.play.hengshemaoyi.cn/xiju/9209429.htm)
-- [赵本山晚饭引争议](http://www.daogukj.com/2275454)
-- [中国航展一架直-20长出双翼](http://www.movie.hkepx.cn/movie/8955518.htm)
-- [中国人的一日三餐为何成了非遗](http://www.play.hengshemaoyi.cn/xiju/8039195.htm)
-- [网传27年电脑数码国补全面取消，这消息可靠吗？若相关政策取消，会给市场以及消费者带来哪些持续影响？](http://www.daogukj.com/3040545)
-- [天降硫酸，丧尸炸弹，尸体风火轮，当倒霉快递员遇上丧尸爆发，结局早已注定！《生化危机：爆发夜》](http://www.movie.hkepx.cn/movie/0072136.htm)
-- [巴菲特曾说中国是彻底的经济奇迹](http://www.play.hengshemaoyi.cn/xiju/4087554.htm)
-- [巩俐首部电视剧官宣](http://www.movie.hkepx.cn/xiju/2548466.htm)
-- [当领域展开变成跨维度会怎么样？](http://www.play.hengshemaoyi.cn/kongbu/3330544.htm)
-- [最后一次巴菲特午餐以1.26亿元成交](http://www.play.hengshemaoyi.cn/xiju/3311849.htm)
-- [冯小刚女儿回应长相](http://www.play.hengshemaoyi.cn/kongbu/4035889.htm)
-- [国台办：“小三通”是两岸航线](http://www.movie.hkepx.cn/movie/0563740.htm)
-- [小米再涨价](http://www.play.hengshemaoyi.cn/xiju/5085308.htm)
-- [巴菲特离世留下的“天问”](http://www.movie.hkepx.cn/xiju/6484379.htm)
-- [上海日式拉面挑战，25分钟免单再送两张拉面券。能吃饱吗？](http://www.play.hengshemaoyi.cn/xiju/8951444.htm)
-- [王一博新歌LETGO歌词尺度](http://www.play.hengshemaoyi.cn/xiju/9722718.htm)
-- [峰学蔚来多名教师离职？武亮回应](http://www.movie.hkepx.cn/movie/4954417.htm)
-- [金正恩高规格访华团人员名单公布](http://www.daogukj.com/8556378)
-- [大闹天宫的时候猴哥真的占理吗？](http://www.daogukj.com/0551116)
-- [如何评价《假如超级英雄在中国长大》系列？](http://www.play.hengshemaoyi.cn/xiju/2783324.htm)
+- [尼泊尔泥石流灾害失踪3915人全部遇难](http://www.movie.hkepx.cn/xiju/1653219.htm)
+- [全面推行中小学教师交流轮岗](http://www.play.hengshemaoyi.cn/xiju/6501967.htm)
+- [特朗普被曝考虑撤换防长赫格塞思](http://www.play.hengshemaoyi.cn/kongbu/7273931.htm)
+- [读懂中国必须读懂中国式现代化](http://www.daogukj.com/ceegkpfb/)
+- [尖叫之夜阵容](http://www.play.hengshemaoyi.cn/xiju/9134839.htm)
+- [大肥鱼：“今天吃橘子、玉米和布丁！”](http://www.play.hengshemaoyi.cn/kongbu/4320644.htm)
+- [如何看待东京 JR 马喰町站中国留学生张雨轩将日本女大学生推下站台致亡，作案动机竟是逼母亲赴日见他？](http://www.movie.hkepx.cn/xiju/2935808.htm)
+- [太空中只能用铅笔，是真的吗？对此你有何了解？](http://www.movie.hkepx.cn/movie/6067835.htm)
+- [父亲贷款凑15万彩礼儿子订婚14天分手](http://www.movie.hkepx.cn/movie/1919789.htm)
+- [如何看待赛力斯集团11月销量27017辆，同比下降53.51%？](http://www.play.hengshemaoyi.cn/kongbu/7273017.htm)
+- [杭州锦江集团被立案调查](http://www.play.hengshemaoyi.cn/xiju/5015756.htm)
+- [这种洗碗布不要使用](http://www.play.hengshemaoyi.cn/kongbu/6220563.htm)
+- [中方喊话胡塞释放被扣押联合国员工](http://www.movie.hkepx.cn/xiju/8738765.htm)
+- [《来生缘》中式志怪故事#神话故事#来生缘#AI短剧](http://www.play.hengshemaoyi.cn/xiju/4131259.htm)
+- [金正恩参观天津企业品尝乳制品](http://www.daogukj.com/5961107)
+- [陈梦澄清退役传闻](http://www.daogukj.com/4005019)
+- [谢娜全平台删除争议AI图](http://www.play.hengshemaoyi.cn/xiju/2937776.htm)
+- [白小纯 为啥要和好](http://www.play.hengshemaoyi.cn/xiju/9923216.htm)
+- [《不完全燃烧》首曝PV | 原爆点](http://www.movie.hkepx.cn/xiju/3802162.htm)
+- [醉揽明月，一剑长风](http://www.daogukj.com/4160322)
+- [金正恩参观天津古文化街](http://www.play.hengshemaoyi.cn/kongbu/6938259.htm)
+- [荷兰首相批评美限制向中国出口芯片](http://www.play.hengshemaoyi.cn/kongbu/2312131.htm)
+- [《后会友期》剧情崩坏热度下滑，还有人想文吉儿回归，是要高开低走了吗？看到现在你觉得节目出现了哪些问题？](http://www.movie.hkepx.cn/movie/5796961.htm)
+- [12名师范生入职3个月被拒聘，6人接受约10万补偿，6人坚持入编，如何看待他们的选择？后续会如何处理？](http://www.play.hengshemaoyi.cn/kongbu/2925343.htm)
+- [金正恩走进天津特色商店](http://www.daogukj.com/6018961)
+- [英伟达B300、GB300交期大幅拉长，或将削减RTX 50游戏显卡供货，消费显卡市场会受到多大冲击？](http://www.daogukj.com/efehcbta/)
+- [范丞丞 藏锋](http://www.daogukj.com/7846527)
+- [《两京十五日》拿到大结果了](http://www.movie.hkepx.cn/movie/2779517.htm)
+- [陕西反强拆致人死亡案当事人发声](http://www.daogukj.com/5137842)
+- [吒宝 法令纹](http://www.play.hengshemaoyi.cn/xiju/8997178.htm)
+- [货车钉子撒落百余米 80多辆车中招](http://www.play.hengshemaoyi.cn/xiju/9209429.htm)
+- [金融监管部门要求提前退保？假的](http://www.daogukj.com/2275454)
+- [莎士比亚为什么能凭一己之力创造众多英文词汇？](http://www.movie.hkepx.cn/movie/8955518.htm)
+- [“中国创新”出海记](http://www.play.hengshemaoyi.cn/xiju/8039195.htm)
+- [电脑界古筝计划，启动！](http://www.daogukj.com/3040545)
+- [与于东来酒吧热舞女子已抵达许昌](http://www.movie.hkepx.cn/movie/0072136.htm)
+- [存在「唱功好，但难听」的人吗？](http://www.play.hengshemaoyi.cn/xiju/4087554.htm)
+- [谢娜到底去没去实拍](http://www.movie.hkepx.cn/xiju/2548466.htm)
+- [《我的父亲》](http://www.play.hengshemaoyi.cn/kongbu/3330544.htm)
+- [万项 董路](http://www.play.hengshemaoyi.cn/xiju/3311849.htm)
+- [五笔打字为何无人问津了](http://www.play.hengshemaoyi.cn/kongbu/4035889.htm)
+- [12306 新增「请不要为我分配静音车厢」选项，此举能减少乘客因乘车环境不同产生的矛盾吗？](http://www.movie.hkepx.cn/movie/0563740.htm)
+- [自杀式无人机蜂巢亮相航展](http://www.play.hengshemaoyi.cn/xiju/5085308.htm)
+- [iPhone20 苹果](http://www.movie.hkepx.cn/xiju/6484379.htm)
+- [小伙给女友送排骨5年花6万路费](http://www.play.hengshemaoyi.cn/xiju/8951444.htm)
+- [郭晶晶晚宴名牌写霍郭晶晶](http://www.play.hengshemaoyi.cn/xiju/9722718.htm)
+- [广电部署微短剧专项治理，2026年内近50万部微短剧下架，为何着重强调降低重生、甜宠、穿越短剧比例？](http://www.movie.hkepx.cn/movie/4954417.htm)
+- [如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?](http://www.daogukj.com/8556378)
+- [女儿被爸爸打扮成了那个年代的“非主流”](http://www.daogukj.com/0551116)
+- [【金铲铲之战】🌟【离子火花 本色出演】全新单曲《My Friends》完整版 MV 正式上线！](http://www.play.hengshemaoyi.cn/xiju/2783324.htm)
 
 </details>
 
 ## 原始来源
 
-- [伊朗里亚尔一年内贬值超 60%，1 美元可兑 300 万里亚尔，该如何应对当前货币危机？](https://www.zhihu.com/question/2111114537994929799)
+- [孙悟空之食佛【AI全民制作人】](https://b23.tv/BV1ew19z6Evg)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 74f5884d0278bdf4e50a -->
+<!-- content-fingerprint: 8236c16f1beeaa25e5fb -->
