@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 网友发现 iOS 输入法在输入「学校」时会诡异默认联想出「贵阳市某中学」，是真的吗？这是咋回事？
+# 特斯拉 FSD 辅助驾驶面向中国大陆开放，售价 6.4 万，意味着什么？这个价格值得入手吗？
 
-> 来源：知乎热榜 · 排名：第 13 位 · 热度：80 万热度 · 分类：问答 · 更新：2026-12-05T06:39:16+08:00
+> 来源：知乎热榜 · 排名：第 13 位 · 热度：179 万热度 · 分类：问答 · 更新：2026-12-05T11:49:45+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“网友发现 iOS 输入法在输入「学校」时会诡异默认联想出「贵阳市某中学」，是真的吗？这是咋回事？”位列第 13 位，公开热度指标为 80 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“特斯拉 FSD 辅助驾驶面向中国大陆开放，售价 6.4 万，意味着什么？这个价格值得入手吗？”位列第 13 位，公开热度指标为 179 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：[3 张图片]
+来源公开摘要显示：IT之家 12 月 4 日消息，特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价 6.4 万元的“特斯拉辅助驾驶套件”，但仍标注为“待推出”状态。 与此同时，今晚大量特斯拉销售人员向客户发布信息称，特斯拉辅助驾驶在中国大陆地区“开通”，符合条件的车辆完成交付并购买套件后，预计 2 至 6 周完成开通准备。 IT之家注意到，特斯拉官方还发布 OTA 公告称，2026.26.300.12 及 2026.14.300.5 版本软件已开始分批次推送，本次软件更新的主要升级内容为特斯拉辅助驾驶功能。 根据
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [《神界》狱告](cheng-men-li-xue.md)
-- [中国游客接连失联 泰警方发保护措施](shou-bu-shi-juan.md)
-- [张佳宁营业照旁有婴儿车](xue-fu-wu-che.md)
-- [又有多家银行下调存款利率](bo-wen-qiang-ji.md)
+- [北方人做末日游戏belike：](cheng-men-li-xue.md)
+- [小林制药毒保健品已致数百人死亡](shou-bu-shi-juan.md)
+- [千万遗产每月1.5万生活费](xue-fu-wu-che.md)
+- [美联储失控了吗](bo-wen-qiang-ji.md)
 
 ## 站内推荐
 
-- [国产抗日 FPS《烽火十四》发布全新实机演示，去掉后退键的设计有意思吗？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [在目前手机横行的时代，出门旅游带单反相机，并挂一个70-200这样的粗大镜头，是否显得可笑呢？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [《后会友期》中嘉宾买齐火锅食材，晚餐却全员吃盒饭，第二天才吃上火锅，中间发生了啥？具体是咋回事？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [我在体制内单位工作了十年，连续多次评为优秀获得嘉奖，前段时间单位提拔干部，我没获机会很失落应怎么办？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [你见过哪些「不嫌事小」的 AI Works？小到你以为只有自己在意的需求，居然也有人认真做出来了？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [怎样看待腾讯向员工致歉，取消对外部模型额度比例限制，承认前期调研不充分？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [路虎卫士倒车能爬上轿车车顶，这种越野能力放在城市道路上，到底是本事还是隐患？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [怎么看 OpenAI 业绩暴雷不及预期， 2026 Q4 营收比预期低了 20%，连续两月没增长 ？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [引力为何没能阻止宇宙膨胀？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [马的性子那么烈怎么被驯服的？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [你见过哪些「不嫌事小」的 AI Works？小到你以为只有自己在意的需求，居然也有人认真做出来了？](http://www.daogukj.com/0791900)
-- [博主称遭谢娜盗图融AI发营业图，谢娜摄影师承认并道歉，你怎么看明星用AI发营业照的行为？](http://www.movie.hkepx.cn/movie/6187756.htm)
-- [误会大爷地铁偷拍两女子道歉](http://www.play.hengshemaoyi.cn/xiju/2843741.htm)
-- [老虎趴在栅栏前集体“吃瓜”](http://www.daogukj.com/zealysjt/)
-- [中国乘客遭美联航强行要求换座](http://www.movie.hkepx.cn/movie/0178031.htm)
-- [探访海南热带雨林国家公园](http://www.daogukj.com/6215529)
-- [新郎骑马迎亲 新娘乘八抬大轿出嫁](http://www.movie.hkepx.cn/xiju/4801450.htm)
-- [蔡天凤丈夫和继父听到裁决失声痛哭](http://www.daogukj.com/8108433)
-- [在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】](http://www.daogukj.com/3643825)
-- [哈尔滨清雪现场堪比大片](http://www.play.hengshemaoyi.cn/kongbu/5790603.htm)
-- [黄仁勋听证会特朗普都看不下去了](http://www.daogukj.com/1108835)
-- [即使只是感觉，也要义无反顾](http://www.movie.hkepx.cn/xiju/9153610.htm)
-- [一年一次，墨西哥人为什么在墓地过节？](http://www.play.hengshemaoyi.cn/xiju/5315061.htm)
-- [长期补维生素D会过量吗](http://www.play.hengshemaoyi.cn/xiju/5421312.htm)
-- [纳斯达克23小时交易](http://www.daogukj.com/veafcjhm/)
-- [觉醒了前世记忆](http://www.play.hengshemaoyi.cn/xiju/5677870.htm)
-- [明星火锅店贤合庄成失信被执行人](http://www.movie.hkepx.cn/movie/8965818.htm)
-- [大衣怎么就突然卖不动了，你认为人们不买大衣的原因是什么？](http://www.daogukj.com/6666143)
-- [唐嫣新剧一个月房贷还八万](http://www.play.hengshemaoyi.cn/kongbu/9009587.htm)
-- [黄仁勋国会听证会风波](http://www.movie.hkepx.cn/xiju/8931005.htm)
-- [中戏演员回应没法接600一天的戏](http://www.movie.hkepx.cn/xiju/6420011.htm)
-- [老外吃中餐吃成了“老内”](http://www.play.hengshemaoyi.cn/kongbu/7380475.htm)
-- [国产抗日 FPS《烽火十四》发布全新实机演示，去掉后退键的设计有意思吗？](http://www.daogukj.com/5699059)
-- [云之羽丞磊还在给张凌赫当配角](http://www.movie.hkepx.cn/xiju/0644202.htm)
-- [【婚礼TV】不是！你真的懂结婚吗？？？](http://www.movie.hkepx.cn/xiju/8056511.htm)
-- [香港蔡天凤碎尸案：从案发到宣判，来龙去脉全解析](http://www.daogukj.com/nexzmtzr/)
-- [金正恩结束访华挥手作别](http://www.daogukj.com/1229862)
-- [《没那么简单》版税16年前就入账6060万](http://www.daogukj.com/bnuggeog/)
-- [《原神》7.3版本「她所眷爱的世界」前瞻特别节目](http://www.movie.hkepx.cn/xiju/0869258.htm)
-- [如何看待7.3版本前瞻直播中，《原神》项目组宣布未来将推出《提瓦特纪念册》？](http://www.play.hengshemaoyi.cn/xiju/6794084.htm)
-- [金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？](http://www.play.hengshemaoyi.cn/xiju/8712972.htm)
-- [当年的“非主流”都长成了“好汉”](http://www.daogukj.com/1535718)
-- [从“世界工厂”到“方案提供者”](http://www.play.hengshemaoyi.cn/kongbu/2527657.htm)
-- [曝张佳宁产后出院](http://www.daogukj.com/fwgnvbgz/)
+- [马的性子那么烈怎么被驯服的？](http://www.daogukj.com/0791900)
+- [如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？](http://www.movie.hkepx.cn/movie/6187756.htm)
+- [美银：市场正闪现2008金融危机前信号](http://www.play.hengshemaoyi.cn/xiju/2843741.htm)
+- [福建宁德福鼎隧道火情已扑灭](http://www.daogukj.com/zealysjt/)
+- [霍启山娜然婚礼邀请函](http://www.movie.hkepx.cn/movie/0178031.htm)
+- [中国人好好吃饭被全世界看到了](http://www.daogukj.com/6215529)
+- [“零元面馆”老板避谈闭店原因](http://www.movie.hkepx.cn/xiju/4801450.htm)
+- [福建隧道火灾已致26人死亡](http://www.daogukj.com/8108433)
+- [肥鱼，你校园跑怎么跑出第一宇宙速度的？【人和肥鱼07】【AI演绎小剧场】](http://www.daogukj.com/3643825)
+- [李小龙女儿回顺德在父亲铜像前献花](http://www.play.hengshemaoyi.cn/kongbu/5790603.htm)
+- [福建隧道火灾致26死](http://www.daogukj.com/1108835)
+- [《鸣潮》特别影像记录 | 联邦旧事](http://www.movie.hkepx.cn/xiju/9153610.htm)
+- [《神界》狱告](http://www.play.hengshemaoyi.cn/xiju/5315061.htm)
+- [隧道火灾多为烟熏致死 逃生者狂奔](http://www.play.hengshemaoyi.cn/xiju/5421312.htm)
+- [父母去儿子家像客人](http://www.daogukj.com/veafcjhm/)
+- [全网首发《雨爱》活司凤版⚡现代最燃vs史上最燃⚡【新宿决战完整版】](http://www.play.hengshemaoyi.cn/xiju/5677870.htm)
+- [男子洗手池里画出《西游记》](http://www.movie.hkepx.cn/movie/8965818.htm)
+- [如何评价“全面实行中小学生每天一节体育课”？](http://www.daogukj.com/6666143)
+- [马思纯结婚张晚意只出200份子钱](http://www.play.hengshemaoyi.cn/kongbu/9009587.htm)
+- [特斯拉FSD中美差一个版本](http://www.movie.hkepx.cn/xiju/8931005.htm)
+- [退伍一级军士长和军校女儿“交班”](http://www.movie.hkepx.cn/xiju/6420011.htm)
+- [华人厨师纽约地铁被殴打 已宣告身亡](http://www.play.hengshemaoyi.cn/kongbu/7380475.htm)
+- [怎样看待腾讯向员工致歉，取消对外部模型额度比例限制，承认前期调研不充分？](http://www.daogukj.com/5699059)
+- [于东来近期行为引网友不解](http://www.movie.hkepx.cn/xiju/0644202.htm)
+- [不小心考上了研究生，接下来怎么办？｜麦浪热点局EP01【视频播客】](http://www.movie.hkepx.cn/xiju/8056511.htm)
+- [我放歌应该没被发现吧](http://www.daogukj.com/nexzmtzr/)
+- [四川阿坝州2027年有连续15天超长假](http://www.daogukj.com/1229862)
+- [吴彦祖自曝患冒充者综合征](http://www.daogukj.com/bnuggeog/)
+- [【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】](http://www.movie.hkepx.cn/xiju/0869258.htm)
+- [怎么评价电影《欢迎来龙餐馆》？](http://www.play.hengshemaoyi.cn/xiju/6794084.htm)
+- [DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？](http://www.play.hengshemaoyi.cn/xiju/8712972.htm)
+- [混团世界杯：日本vs韩国](http://www.daogukj.com/1535718)
+- [全球首艘、刷新纪录！多领域获新突破](http://www.play.hengshemaoyi.cn/kongbu/2527657.htm)
+- [AI真的能够攻破比特币吗](http://www.daogukj.com/fwgnvbgz/)
 - [《原神》7.3版本PV：「她所眷爱的世界」](http://www.daogukj.com/liomovvw/)
-- [2026 成老剧翻红元年，为什么老剧再次进入品鉴期？](http://www.play.hengshemaoyi.cn/xiju/3352880.htm)
-- [50岁公安局长因公殉职 捐献器官救人](http://www.daogukj.com/5981356)
-- [黑夜版100人躲猫猫！奖金10万元！](http://www.play.hengshemaoyi.cn/kongbu/9556053.htm)
-- [如何评价“全面实行中小学生每天一节体育课”？](http://www.movie.hkepx.cn/movie/6187870.htm)
-- [全球怎么同时陷入国债危机了？](http://www.movie.hkepx.cn/xiju/9816980.htm)
-- [妻子转卖亡夫4盒止痛药获刑6个月](http://www.daogukj.com/djgtqgkc/)
-- [金融监管部门要求“提前退保”不实](http://www.movie.hkepx.cn/movie/4871450.htm)
-- [“一代神车”宝来为何说停就停](http://www.movie.hkepx.cn/xiju/4251876.htm)
-- [短池游泳世锦赛](http://www.play.hengshemaoyi.cn/xiju/1790107.htm)
-- [开兰博基尼绕地球一周，成功完成车送你](http://www.movie.hkepx.cn/movie/9171667.htm)
-- [《鸣潮》特别影像记录 | 联邦旧事](http://www.daogukj.com/oeibgnih/)
-- [微信禁止账号多开](http://www.play.hengshemaoyi.cn/xiju/5921224.htm)
-- [【曾沛慈×毛不易】《好不容易》舞台｜声生不息天涯共此时](http://www.daogukj.com/jqsnmzfn/)
-- [唐嫣演技](http://www.daogukj.com/fprzebnn/)
-- [俄罗斯一处核中心发生「严重意外」，造成 5 名工作人员死亡，具体情况如何？](http://www.daogukj.com/2176297)
+- [《后会友期》中嘉宾买齐火锅食材，晚餐却全员吃盒饭，第二天才吃上火锅，中间发生了啥？具体是咋回事？](http://www.play.hengshemaoyi.cn/xiju/3352880.htm)
+- [仨孩子同天生日弟弟患白血病](http://www.daogukj.com/5981356)
+- [【虎纹章鱼】哈基米音乐官方实录来啦！！](http://www.play.hengshemaoyi.cn/kongbu/9556053.htm)
+- [如何评价《一人之下》最新话：黑管儿就是张楚岚的爹？](http://www.movie.hkepx.cn/movie/6187870.htm)
+- [在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】](http://www.movie.hkepx.cn/xiju/9816980.htm)
+- [VOGUE编辑 傲慢](http://www.daogukj.com/djgtqgkc/)
+- [南昌某地起火致3名消防员牺牲？假](http://www.movie.hkepx.cn/movie/4871450.htm)
+- [《疾风劲草》好看吗](http://www.movie.hkepx.cn/xiju/4251876.htm)
+- [蔡天凤案凶器曝光](http://www.play.hengshemaoyi.cn/xiju/1790107.htm)
+- [【105分钟/MC大电影】在一个区块生存3000天后，它变成了....](http://www.movie.hkepx.cn/movie/9171667.htm)
+- [277W粉丝出行区UP主，柴西爱车首曝！](http://www.daogukj.com/oeibgnih/)
+- [于东来称并不喜欢做胖东来](http://www.play.hengshemaoyi.cn/xiju/5921224.htm)
+- [全球怎么同时陷入国债危机了？](http://www.daogukj.com/jqsnmzfn/)
+- [183舰正式亮相中国航展](http://www.daogukj.com/fprzebnn/)
+- [沈海高速一隧道内发生交通事故，已致 26 人死亡，具体情况如何？隧道内发生事故该如何逃生？](http://www.daogukj.com/2176297)
 
 </details>
 
 ## 原始来源
 
-- [网友发现 iOS 输入法在输入「学校」时会诡异默认联想出「贵阳市某中学」，是真的吗？这是咋回事？](https://www.zhihu.com/question/2111761832654528664)
+- [特斯拉 FSD 辅助驾驶面向中国大陆开放，售价 6.4 万，意味着什么？这个价格值得入手吗？](https://www.zhihu.com/question/2112255927386764967)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: d223cfd29eb5a22c72bc -->
+<!-- content-fingerprint: 0e54af90f0761175b19b -->
