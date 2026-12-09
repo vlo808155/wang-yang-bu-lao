@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 警惕虚假天气信息、事故谣言
+# 中国电信发布星辰大模型 Xing4.1-Preview，全栈国产化训练有哪些亮点？
 
-> 来源：今日头条热榜 · 排名：第 13 位 · 热度：12681624 · 分类：辟谣 · 更新：2026-12-09T12:21:46+08:00
+> 来源：知乎热榜 · 排名：第 13 位 · 热度：225 万热度 · 分类：问答 · 更新：2026-12-10T02:05:17+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“警惕虚假天气信息、事故谣言”位列第 13 位，公开热度指标为 12681624，榜单分类为“辟谣”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“中国电信发布星辰大模型 Xing4.1-Preview，全栈国产化训练有哪些亮点？”位列第 13 位，公开热度指标为 225 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：新浪科技讯 12月4日下午消息，中国电信正式发布星辰大模型系列新成员Xing4.1-Preview。作为一款全栈自主可控的新一代基础大模型，其采用MoE混合专家架构，基于国产芯片和国产框架完成训练，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发。模型重点面向代码编程、长程复杂智能体（Agent）任务等场景，进一步提升大模型在复杂任务中的执行能力，为推动国产AI普惠应用提供技术支撑。 Xing4.1-Preview从底层芯片、训练框架到模型架构、推理部署，坚持自主可控的技术路线，推动国产算力与大模型技术协同发展。模型采用285B总参数
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯` `辟谣`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？](nang-ying-ying-xue.md)
-- [【基德】为什么说中国模型正在全球云上崛起？](cheng-men-li-xue.md)
-- [《流浪地球3》最新海报](shou-bu-shi-juan.md)
-- [佟丽娅儿子朵朵减肥成功](xue-fu-wu-che.md)
+- [“老艺术家坚持手搓版”](nang-ying-ying-xue.md)
+- [纽约39岁华人女工遇害](cheng-men-li-xue.md)
+- [梁杰财的妻子没在广东](shou-bu-shi-juan.md)
+- [俄罗斯会对乌克兰正式宣战吗](xue-fu-wu-che.md)
 
 ## 站内推荐
 
-- [6个高频词解码2026中国经济](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
-- [牛弹琴：美国媒体无处不在的双标](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
-- [海军舰艇心愿墙写收复台湾祖国统一](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
-- [为什么有无人机这种机器，却没有人类可穿戴的自由飞行装备呢？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
-- [开局出兵，吃水果回血！这就是维京人从黑暗时代开始的黑暗战术！【帝国时代4】](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
+- [科技向新 动能更新](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
+- [中戏演员称自己能十分钟脱稿表演、反季节穿甲拍戏，但片酬一天600实在没法接，这个价格是高了还是低了？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
+- [特朗普称梁杰财遇害案有录像为证，不需要什么调查，有道理吗？本案调查的流程是怎样的？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
+- [如何看待《富爸爸穷爸爸》作者罗伯特·清崎发出警告称「英伟达恐成首个倒下的 AI 巨头」？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
+- [曝iPhone 18系列销量约为5个国产旗舰系列总和的3.1倍，榜单有参考性吗？背后的原因是什么？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [《流浪地球3》为什么分上、下部而不是把上部叫3，下部叫4？](http://www.movie.hkepx.cn/movie/7696059.htm)
-- [学者：中美不出事世界才能做大事](http://www.play.hengshemaoyi.cn/xiju/1587319.htm)
-- [肖战被AI盗脸](http://www.play.hengshemaoyi.cn/xiju/5542551.htm)
-- [好朋友见面来一段这个，真是通透啊~](http://www.daogukj.com/xbqcnyun/)
-- [【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！](http://www.daogukj.com/3076909)
-- [牛吃草的时候，会不会把毛毛虫吃下去？](http://www.play.hengshemaoyi.cn/xiju/9097132.htm)
-- [十年前喜茶40一杯排队两小时](http://www.play.hengshemaoyi.cn/xiju/3272598.htm)
-- [为什么有无人机这种机器，却没有人类可穿戴的自由飞行装备呢？](http://www.play.hengshemaoyi.cn/xiju/3090965.htm)
-- [张继科 刘丁硕](http://www.play.hengshemaoyi.cn/xiju/8772928.htm)
-- [27肖四新思想分析题讲解](http://www.play.hengshemaoyi.cn/xiju/7162159.htm)
-- [孩子学吉他学得很一般，甚至有点差，但是兴趣很浓，要继续给他学下去吗？](http://www.daogukj.com/7832374)
-- [每天都喝奶茶 9岁男孩肾衰竭晚期](http://www.play.hengshemaoyi.cn/xiju/4228093.htm)
-- [美财长怼记者：我们为什么要制裁中国](http://www.movie.hkepx.cn/movie/5380543.htm)
-- [88岁姥姥抱60岁女儿说不怕](http://www.play.hengshemaoyi.cn/kongbu/9015142.htm)
-- [开局出兵，吃水果回血！这就是维京人从黑暗时代开始的黑暗战术！【帝国时代4】](http://www.play.hengshemaoyi.cn/kongbu/2542930.htm)
-- [佟丽娅儿子朵朵减肥成功](http://www.play.hengshemaoyi.cn/xiju/5495428.htm)
-- [“养了128个人”不是霸座的理由](http://www.play.hengshemaoyi.cn/xiju/4019710.htm)
-- [A股午盘：全市场超4800只个股下挫](http://www.daogukj.com/whdogfom/)
-- [两张相隔30年的照片让人绷不住了](http://www.daogukj.com/owjemlxs/)
-- [谷爱凌 梁杰财](http://www.play.hengshemaoyi.cn/kongbu/6964065.htm)
-- [台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？](http://www.movie.hkepx.cn/xiju/8272307.htm)
-- [歼-35A在珠海航展表演中拉出马赫环，演练实战动作，实战动作中哪些细节值得关注？其机动作战能力有多强？](http://www.movie.hkepx.cn/xiju/5503803.htm)
-- [如何评价《流浪地球 3》首支片段？](http://www.movie.hkepx.cn/movie/5517829.htm)
-- [海军舰艇心愿墙写收复台湾祖国统一](http://www.daogukj.com/kfcenimf/)
-- [大雪过后操场斜坡成学生们的滑梯](http://www.movie.hkepx.cn/xiju/1284306.htm)
-- [大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？](http://www.movie.hkepx.cn/movie/9628674.htm)
-- [特朗普称梁杰财遇害案不需要调查](http://www.daogukj.com/1857926)
-- [日本海上幕僚长首赴珍珠港纪念仪式](http://www.daogukj.com/dauszqqt/)
-- [颖儿付辛博结婚这么久还像热恋期一样](http://www.movie.hkepx.cn/movie/0907691.htm)
-- [玉米投手为什么能投出黄油?【动画】](http://www.daogukj.com/5817227)
-- [教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？](http://www.daogukj.com/wotljoso/)
-- [向“新”转型 为世界提供发展新范式](http://www.daogukj.com/8049323)
-- [虞书欣回复秦岚](http://www.play.hengshemaoyi.cn/kongbu/6556379.htm)
-- [中国厨师遇害后纽约再现袭击华人事件，在美华人应该如何保护自己免受不法侵害？](http://www.movie.hkepx.cn/xiju/0261792.htm)
-- [《阴阳师》刻世命CG丨命局无归（CV：小野友树）](http://www.movie.hkepx.cn/movie/6726833.htm)
-- [植物为什么进化出一堆叶子，而不是进化成光伏板那样的一大片叶子？](http://www.movie.hkepx.cn/xiju/1828380.htm)
-- [这个建筑花了我生命中的7秒](http://www.movie.hkepx.cn/xiju/1222939.htm)
-- [白宫通讯主任宣布将离职](http://www.play.hengshemaoyi.cn/xiju/8927722.htm)
-- [全美多地抗议地铁暴力](http://www.daogukj.com/2594309)
-- [上汽大众高管谈智驾收费](http://www.daogukj.com/qdasdjom/)
-- [牛弹琴：美国媒体无处不在的双标](http://www.daogukj.com/3136388)
-- [【自制ai动画】聊斋系列之《陆判》（上）](http://www.play.hengshemaoyi.cn/kongbu/9463868.htm)
-- [6个高频词解码2026中国经济](http://www.daogukj.com/4275576)
-- [家电以旧换新补贴额度告急？不实](http://www.daogukj.com/lpknevub/)
-- [虞书欣人脉发力了](http://www.daogukj.com/3012939)
-- [如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？](http://www.play.hengshemaoyi.cn/xiju/7964767.htm)
-- [明知道100℃开水几十秒不能杀菌，人们饭前还是坚持用开水烫碗筷的原因是什么？](http://www.movie.hkepx.cn/xiju/9870181.htm)
-- [小米汽车销量只报整数](http://www.movie.hkepx.cn/movie/2656535.htm)
-- [《癫佬外传2》季终【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/0242938.htm)
-- [在美遇害的中国公民梁杰财已获捐 630 多万美元，杨紫琼吴彦祖相继发声，怎么看待海外华人的集体声援？](http://www.play.hengshemaoyi.cn/kongbu/8755500.htm)
+- [曝高市主动约见普京反被问有何目的](http://www.movie.hkepx.cn/movie/7696059.htm)
+- [马航MH370可能坠落地](http://www.play.hengshemaoyi.cn/xiju/1587319.htm)
+- [贴息政策倒计时 银行坐不住了](http://www.play.hengshemaoyi.cn/xiju/5542551.htm)
+- [卫健委称福建三明医改后医生平均薪资翻倍，是真的吗？医生年薪制这么香吗？](http://www.daogukj.com/xbqcnyun/)
+- [沈腾·斯内普在霍格沃茨的第一堂课](http://www.daogukj.com/3076909)
+- [谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！](http://www.play.hengshemaoyi.cn/xiju/9097132.htm)
+- [茶楼伤人案致9死警情通报系伪造](http://www.play.hengshemaoyi.cn/xiju/3272598.htm)
+- [如何看待《富爸爸穷爸爸》作者罗伯特·清崎发出警告称「英伟达恐成首个倒下的 AI 巨头」？](http://www.play.hengshemaoyi.cn/xiju/3090965.htm)
+- [放学路上偶遇佛耶戈学长！痛！太痛了！永失吾爱，举目破败！破败之王，从此降临！世上无人可阻拦学长！](http://www.play.hengshemaoyi.cn/xiju/8772928.htm)
+- [楼下养了约80只猫被楼上起诉](http://www.play.hengshemaoyi.cn/xiju/7162159.htm)
+- [女孩丢了95元生活费到派出所求助](http://www.daogukj.com/7832374)
+- [刘亦菲用自己好莱坞前程去撑一个立场](http://www.play.hengshemaoyi.cn/xiju/4228093.htm)
+- [“22亿巨贪”杨有林被执行死刑](http://www.movie.hkepx.cn/movie/5380543.htm)
+- [在3人微信群“八卦”同事被告上法庭](http://www.play.hengshemaoyi.cn/kongbu/9015142.htm)
+- [曝iPhone 18系列销量约为5个国产旗舰系列总和的3.1倍，榜单有参考性吗？背后的原因是什么？](http://www.play.hengshemaoyi.cn/kongbu/2542930.htm)
+- [俄罗斯会对乌克兰正式宣战吗](http://www.play.hengshemaoyi.cn/xiju/5495428.htm)
+- [湖南一男子凌晨躺卧小区，保洁两次询问遭拒，男子后因自身疾病离世，家属索赔34万被法院驳回，如何解读？](http://www.play.hengshemaoyi.cn/xiju/4019710.htm)
+- [虞书欣真瓜主来了](http://www.daogukj.com/whdogfom/)
+- [王晶电影《麻将女王》内地票房3.5万](http://www.daogukj.com/owjemlxs/)
+- [《酒鬼女神的酒诡》主题曲「DEMON'S SHOT」百万级录音棚试听](http://www.play.hengshemaoyi.cn/kongbu/6964065.htm)
+- [“老艺术家坚持手搓版”](http://www.movie.hkepx.cn/xiju/8272307.htm)
+- [《异环》异能者群像丨造访格赫罗斯岛](http://www.movie.hkepx.cn/xiju/5503803.htm)
+- [【自制ai动画】聊斋系列之《陆判》（上）](http://www.movie.hkepx.cn/movie/5517829.htm)
+- [特朗普称梁杰财遇害案有录像为证，不需要什么调查，有道理吗？本案调查的流程是怎样的？](http://www.daogukj.com/kfcenimf/)
+- [公司聚餐，大家一起给领导敬酒，悄悄把酒杯里的酒倒了被领导看见，影响大吗？](http://www.movie.hkepx.cn/xiju/1284306.htm)
+- [被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】](http://www.movie.hkepx.cn/movie/9628674.htm)
+- [闻到这8种气味请立刻离开](http://www.daogukj.com/1857926)
+- [西安交通大学发布情况通报](http://www.daogukj.com/dauszqqt/)
+- [国之重器+1 有望精准“爆破”癌细胞](http://www.movie.hkepx.cn/movie/0907691.htm)
+- [被害华人女工儿子坚称只是手机坏了](http://www.daogukj.com/5817227)
+- [行吧](http://www.daogukj.com/wotljoso/)
+- [“青春小店”如何激发城市活力](http://www.daogukj.com/8049323)
+- [梁咏琪回应拒绝《浪姐》邀约](http://www.play.hengshemaoyi.cn/kongbu/6556379.htm)
+- [腾讯音乐被曝流失 6400 万月活，是真的吗？为啥用户流失了这么多？](http://www.movie.hkepx.cn/xiju/0261792.htm)
+- [中国黄金储备跃居全球第三，黄金占总储备比例仅 8%，后续继续增持的考量是什么？](http://www.movie.hkepx.cn/movie/6726833.htm)
+- [十五五，中国如何把工业优势变成AI优势？](http://www.movie.hkepx.cn/xiju/1828380.htm)
+- [小米任命原特斯拉高管孔艳双负责零售运营，意味着啥？加上此前加入的宋钢，小米为何持续引进特斯拉核心高管？](http://www.movie.hkepx.cn/xiju/1222939.htm)
+- [时隔一年C罗再次回应甲亢哥中国行](http://www.play.hengshemaoyi.cn/xiju/8927722.htm)
+- [长城汽车魏建军：警惕海外孤儿车风险](http://www.daogukj.com/2594309)
+- [离职沟通会上手机突然恢复出厂设置](http://www.daogukj.com/qdasdjom/)
+- [中戏演员称自己能十分钟脱稿表演、反季节穿甲拍戏，但片酬一天600实在没法接，这个价格是高了还是低了？](http://www.daogukj.com/3136388)
+- [西交大副教授有不正当关系？多方回应](http://www.play.hengshemaoyi.cn/kongbu/9463868.htm)
+- [科技向新 动能更新](http://www.daogukj.com/4275576)
+- [好莱坞对梁杰财遇害集体冷漠](http://www.daogukj.com/lpknevub/)
+- [纽约被捅77刀女工儿子不相信妈妈去世](http://www.daogukj.com/3012939)
+- [什么？宗门师兄师姐为守护小师妹，全国各地飞来开启最强形态](http://www.play.hengshemaoyi.cn/xiju/7964767.htm)
+- [日月双轮弹指改，“扎啤”二字逐家寻](http://www.movie.hkepx.cn/xiju/9870181.htm)
+- [为什么猪肉越来越便宜了](http://www.movie.hkepx.cn/movie/2656535.htm)
+- [1万元1天只赚2毛钱 余额宝们不香了](http://www.play.hengshemaoyi.cn/xiju/0242938.htm)
+- [如何看待虎牙因提供含有危害社会公德内容的网络表演，被没收违法所得587.5元、并处罚款2万元？](http://www.play.hengshemaoyi.cn/kongbu/8755500.htm)
 
 </details>
 
 ## 原始来源
 
-- [警惕虚假天气信息、事故谣言](https://www.toutiao.com/trending/7716861192093974564/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716861192093974564%22%2C%22hot_board_impr_id%22%3A%222026120912214395F93AC277AEE3580A36%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
+- [中国电信发布星辰大模型 Xing4.1-Preview，全栈国产化训练有哪些亮点？](https://www.zhihu.com/question/2113239430312076850)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 9cec634951f91bf31c4c -->
+<!-- content-fingerprint: bb0474c31780bbd2394d -->
