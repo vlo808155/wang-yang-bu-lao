@@ -1,35 +1,35 @@
 [热点索引](README.md)
 
-# 航展特战队员与民众合照时捂住枪口
+# 各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？
 
-> 来源：百度热搜 · 排名：第 14 位 · 热度：6465318 · 分类：新 · 更新：2026-12-12T15:51:13+08:00
+> 来源：知乎热榜 · 排名：第 14 位 · 热度：77 万热度 · 分类：问答 · 更新：2026-12-13T07:24:51+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“航展特战队员与民众合照时捂住枪口”位列第 14 位，公开热度指标为 6465318，榜单分类为“新”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？”位列第 14 位，公开热度指标为 77 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月9日，在第十六届中国航展现场，一名陆军特战队员在与民众合照时细心地用手将枪口护住。
+来源公开摘要显示：这个冬天，一颗苹果糖悄然在各地走红。红彤彤的苹果裹上晶莹的糖衣，再搭配上奶油雪顶，凭借高颜值和氛围感，迅速成为新一代网红甜品。 12月3日，据记者走访市场发现，不仅是各地的夜市摊位，各大茶饮品牌和连锁品牌也都相继跟风上新了这款单品。茶百道推出了「初雪苹果糖」，书亦烧仙草的「一整颗苹果糖」定价9.9元，百分茶跟进上新，乐乐茶去年就曾推出过苹果糖但因品控问题紧急下架，沪上阿姨旗下的独立冰淇淋品牌谷谷雪山则推出了「苹果糖四重奏」。此外，优厚酸奶、LUNABERRi莓莓露乐等酸奶品牌，以及喜识、薛记炒货等冰糖葫芦和炒货连锁品牌也纷纷入局，就连海底捞也将苹果糖作为
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯` `新`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [王楚然吓胡先煦受惊的是沈腾](ju-yi-fan-san.md)
-- [特朗普谈死刑执行：子弹极其管用](rong-hui-guan-tong.md)
-- [怎么看《西游记》金鱼精灵感大王吃童男童女，背后是观音授权的？](ji-si-guang-yi.md)
-- [《崩坏：星穹铁道》无名底片PV：「终点站：第1场」](qu-chang-bu-duan.md)
+- [我发现了动画中的奇葩细节？](ju-yi-fan-san.md)
+- [郭晶晶越来越富态气场好强](rong-hui-guan-tong.md)
+- [霍启山娜然大婚](ji-si-guang-yi.md)
+- [网红因质疑老人是假乞丐，喂其三包西梅汁致腹泻并录下全程，该行为需承担哪些责任？](qu-chang-bu-duan.md)
 
 ## 站内推荐
 
-- [为什么哈登明明每次转会都是打算当辅助的，却总是莫名其妙变成老大，然后队友变菜，球队战绩突然血崩？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
-- [各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [暴雪大暴雪 大范围雨雪冰冻来袭](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [胡先煦质问网友](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [怎么看小米正式推出 MiMiMo，小米首个 Loop 模型架构？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
+- [学英语到母语水平要多久?](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
+- [Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [内塔尼亚胡下台！还存在政治复活的风险嘛？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [这天气德爷跟贝爷来了也得喊爸爸](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
@@ -37,62 +37,62 @@
 <summary>展开更多相关内容</summary>
 
 - [【纪录片】守护解放西·传承季 第4集 角落的微痕](http://www.movie.hkepx.cn/movie/2076571.htm)
-- [网红小猴Punch离世 年仅1岁](http://www.play.hengshemaoyi.cn/xiju/0493031.htm)
-- [幼儿园要招2岁娃了](http://www.movie.hkepx.cn/xiju/6447727.htm)
-- [网传时代峰峻员工倒卖白金奖牌](http://www.play.hengshemaoyi.cn/kongbu/0765888.htm)
-- [中国经济主动背后的三大趋势](http://www.daogukj.com/ujykjkqc/)
-- [马嘉祺宋亚轩身高差](http://www.play.hengshemaoyi.cn/xiju/7125638.htm)
-- [我用10000张卡纸，做星月夜](http://www.daogukj.com/ddnluzup/)
-- [孙颖莎比赛](http://www.daogukj.com/drzpzlze/)
-- [朱玲玲106岁婆婆去世](http://www.daogukj.com/eoyvlftc/)
-- [孙颖莎4-1桥本帆乃香晋级女单四强](http://www.movie.hkepx.cn/movie/2817254.htm)
-- [关于对外开放 有个新提法](http://www.play.hengshemaoyi.cn/xiju/8069943.htm)
-- [怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」，官方甚至接受部分指标下降来修这个问题？](http://www.daogukj.com/czfcxwdu/)
-- [四级翻译 全程瞎写](http://www.movie.hkepx.cn/movie/0850868.htm)
-- [人血白蛋白能增强免疫力？不实](http://www.play.hengshemaoyi.cn/kongbu/9561535.htm)
-- [冬天洗澡3件事叠加或诱发心血管急症](http://www.daogukj.com/1729617)
-- [黄景瑜听王楚然唱歌表情](http://www.daogukj.com/3324715)
-- [网友喊话茶百道下架苹果糖，称苹果糖工艺繁琐却不给员工加薪，你觉得这算不算品牌跟风营销翻车了？](http://www.daogukj.com/ikrqrqaw/)
+- [互扇事件教师称吃不下睡不着](http://www.play.hengshemaoyi.cn/xiju/0493031.htm)
+- [充电宝 新国标](http://www.movie.hkepx.cn/xiju/6447727.htm)
+- [郭晶晶现身霍启山娜然婚礼现场](http://www.play.hengshemaoyi.cn/kongbu/0765888.htm)
+- [专家解读中央经济工作会议](http://www.daogukj.com/ujykjkqc/)
+- [马斯克出庭与前女友争儿子抚养权](http://www.play.hengshemaoyi.cn/xiju/7125638.htm)
+- [《猫咪代码解析》](http://www.daogukj.com/ddnluzup/)
+- [坐飞机带充电宝要求再升级](http://www.daogukj.com/drzpzlze/)
+- [假如你一天只需要睡1分钟，会怎样？](http://www.daogukj.com/eoyvlftc/)
+- [朝鲜官员严厉谴责日本扩军活动](http://www.movie.hkepx.cn/movie/2817254.htm)
+- [追雪航线火了](http://www.play.hengshemaoyi.cn/xiju/8069943.htm)
+- [如何看待一韩国用户因与 Claude 对话时扬言炸Anthropic总部，被FBI 通知韩国警方出动？](http://www.daogukj.com/czfcxwdu/)
+- [情书](http://www.movie.hkepx.cn/movie/0850868.htm)
+- [铁路畅行积分不会12月31日统一清零](http://www.play.hengshemaoyi.cn/kongbu/9561535.htm)
+- [郭晶晶接受娜然敬茶](http://www.daogukj.com/1729617)
+- [发现大家入冬后的保暖思路好清晰](http://www.daogukj.com/3324715)
+- [网上有不少人把 Levent 捧到了和高斯、黎曼等顶级数学家一样的历史地位，如何看待这类观点？](http://www.daogukj.com/ikrqrqaw/)
 - [人血白蛋白能增强免疫力？假的](http://www.movie.hkepx.cn/xiju/0635899.htm)
-- [如果我用一个月的时间从厦门出发徒步走到喀什，那我的身体素质是什么水平？](http://www.play.hengshemaoyi.cn/kongbu/8841363.htm)
-- [怎么看《西游记》金鱼精灵感大王吃童男童女，背后是观音授权的？](http://www.daogukj.com/7019911)
-- [孙颖莎4比1桥本帆乃香晋级4强](http://www.movie.hkepx.cn/xiju/1596108.htm)
-- [定调2027 中国经济这样干](http://www.play.hengshemaoyi.cn/kongbu/5912571.htm)
-- [情书](http://www.movie.hkepx.cn/xiju/0929704.htm)
-- [《崩坏：星穹铁道》无名太空狂想：「流萤•末光」](http://www.play.hengshemaoyi.cn/kongbu/0586092.htm)
-- [《崩坏：星穹铁道》无名太空狂想：「失乡客」](http://www.movie.hkepx.cn/movie/7064741.htm)
-- [这天气德爷跟贝爷来了也得喊爸爸](http://www.daogukj.com/svpdmhti/)
-- [凡人修仙传动漫204集观众满意吗？](http://www.daogukj.com/dzqrudro/)
-- [异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频](http://www.movie.hkepx.cn/movie/0598553.htm)
-- [“滴滴代孝”120元/小时 创业者发声](http://www.play.hengshemaoyi.cn/xiju/0980026.htm)
-- [横店还有戏吗](http://www.movie.hkepx.cn/movie/5524311.htm)
-- [本轮最大降雪量预计在河南](http://www.movie.hkepx.cn/movie/8815129.htm)
-- [河南驻马店下起鹅毛大雪](http://www.movie.hkepx.cn/movie/4122960.htm)
-- [《无礼治无理》1-4合集【AI月月抢位赛】](http://www.play.hengshemaoyi.cn/xiju/4897818.htm)
-- [王楚然领奖霸气走姿火了](http://www.movie.hkepx.cn/movie/7903800.htm)
-- [我发现了动画中的奇葩细节？](http://www.movie.hkepx.cn/xiju/7617687.htm)
-- [国家医保局：已追回医保基金312亿](http://www.movie.hkepx.cn/movie/6382391.htm)
-- [成为医生的意义在此刻具象化了](http://www.daogukj.com/4658626)
-- [霍启山娜然婚礼酒会](http://www.play.hengshemaoyi.cn/kongbu/9068031.htm)
-- [如何评价 2026 年 12 月英语四级考试？你考得怎么样？](http://www.movie.hkepx.cn/movie/5184280.htm)
-- [气温忽冷忽热如何保护血管](http://www.daogukj.com/hvftglso/)
-- [王楚钦vs邱党](http://www.daogukj.com/tzodbjjw/)
-- [四级翻译](http://www.daogukj.com/9005314)
-- [李佳琦吐槽脆皮捏捏太贵](http://www.movie.hkepx.cn/movie/6639660.htm)
-- [女子雨夜驾车在高速上逆行近 50 公里，车速飙至 136 km/h，最终获刑三年，如何从法律角度解读？](http://www.play.hengshemaoyi.cn/xiju/5390600.htm)
-- [不是武峰不给面子](http://www.daogukj.com/5710918)
-- [暴雪大暴雪 大范围雨雪冰冻来袭](http://www.play.hengshemaoyi.cn/kongbu/9804131.htm)
-- [《崩坏：星穹铁道》无名底片PV：「终点站：第1场」](http://www.play.hengshemaoyi.cn/kongbu/9936636.htm)
-- [野猪闯入肯德基店内横冲直撞](http://www.movie.hkepx.cn/movie/1112201.htm)
-- [空军军乐团奏响《射雕英雄传》主题曲](http://www.daogukj.com/4063728)
-- [王楚然吓胡先煦受惊的是沈腾](http://www.movie.hkepx.cn/movie/3217282.htm)
+- [1.5亿个养老金账户为什么大多躺平了](http://www.play.hengshemaoyi.cn/kongbu/8841363.htm)
+- [霍启山娜然大婚](http://www.daogukj.com/7019911)
+- [塞尔维亚选举暂停 全国哀悼](http://www.movie.hkepx.cn/xiju/1596108.htm)
+- [培育和激发内需潜力，我们有底气](http://www.play.hengshemaoyi.cn/kongbu/5912571.htm)
+- [母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？](http://www.movie.hkepx.cn/xiju/0929704.htm)
+- [在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】](http://www.play.hengshemaoyi.cn/kongbu/0586092.htm)
+- [同一个医院同一个医生，挂他的专家号要300，普通号只要30。二者有什么区别？](http://www.movie.hkepx.cn/movie/7064741.htm)
+- [考研政治抄材料（2小时速成大题）](http://www.daogukj.com/svpdmhti/)
+- [武契奇称军工厂爆炸事件存疑](http://www.daogukj.com/dzqrudro/)
+- [1000至3000元的羽绒服为啥卡住了](http://www.movie.hkepx.cn/movie/0598553.htm)
+- [国补还在 但变了](http://www.play.hengshemaoyi.cn/xiju/0980026.htm)
+- [我用10000张卡纸，做星月夜](http://www.movie.hkepx.cn/movie/5524311.htm)
+- [塞尔维亚炸药厂爆炸瞬间曝光](http://www.movie.hkepx.cn/movie/8815129.htm)
+- [谁把孩子生在巅峰](http://www.movie.hkepx.cn/movie/4122960.htm)
+- [人到中年，最好的锻炼是什么？](http://www.play.hengshemaoyi.cn/xiju/4897818.htm)
+- [为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕](http://www.movie.hkepx.cn/movie/7903800.htm)
+- [女子赵公山徒步失联找到已无生命体征](http://www.movie.hkepx.cn/xiju/7617687.htm)
+- [重庆市委：坚决拥护党中央决定](http://www.movie.hkepx.cn/movie/6382391.htm)
+- [孙颖莎王楚钦混双夺冠](http://www.daogukj.com/4658626)
+- [霍启山娜然接吻霍启刚郭晶晶表情](http://www.play.hengshemaoyi.cn/kongbu/9068031.htm)
+- [年轻人又把平价自助餐吃火了](http://www.movie.hkepx.cn/movie/5184280.htm)
+- [花两万买衣服后悔多年突然和解了](http://www.daogukj.com/hvftglso/)
+- [国家公祭日](http://www.daogukj.com/tzodbjjw/)
+- [南京大屠杀](http://www.daogukj.com/9005314)
+- [“儿子去世孙子疑非亲生”事件进展](http://www.movie.hkepx.cn/movie/6639660.htm)
+- [朱玲玲现身霍启山婚礼](http://www.play.hengshemaoyi.cn/xiju/5390600.htm)
+- [大肥鱼适合做女朋友吗？（5）](http://www.daogukj.com/5710918)
+- [内塔尼亚胡下台！还存在政治复活的风险嘛？](http://www.play.hengshemaoyi.cn/kongbu/9804131.htm)
+- [网红因质疑老人是假乞丐，喂其三包西梅汁致腹泻并录下全程，该行为需承担哪些责任？](http://www.play.hengshemaoyi.cn/kongbu/9936636.htm)
+- [00后“最快女教师”：没考虑辞职](http://www.movie.hkepx.cn/movie/1112201.htm)
+- [航拍塞尔维亚爆炸现场](http://www.daogukj.com/4063728)
+- [我发现了动画中的奇葩细节？](http://www.movie.hkepx.cn/movie/3217282.htm)
 
 </details>
 
 ## 原始来源
 
-- [航展特战队员与民众合照时捂住枪口](https://www.baidu.com/s?wd=%E8%88%AA%E5%B1%95%E7%89%B9%E6%88%98%E9%98%9F%E5%91%98%E4%B8%8E%E6%B0%91%E4%BC%97%E5%90%88%E7%85%A7%E6%97%B6%E6%8D%82%E4%BD%8F%E6%9E%AA%E5%8F%A3&sa=fyb_news&rsv_dl=fyb_news)
+- [各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？](https://www.zhihu.com/question/2113215075091857805)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 9d4d7f5bf8c35b8e90b3 -->
+<!-- content-fingerprint: 9d4083dd8b30901d3631 -->
