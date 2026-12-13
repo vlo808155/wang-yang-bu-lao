@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 年轻人又把平价自助餐吃火了
+# OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？
 
-> 来源：今日头条热榜 · 排名：第 16 位 · 热度：7693943 · 更新：2026-12-13T07:24:51+08:00
+> 来源：知乎热榜 · 排名：第 16 位 · 热度：89 万热度 · 分类：问答 · 更新：2026-12-13T18:06:01+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“年轻人又把平价自助餐吃火了”位列第 16 位，公开热度指标为 7693943。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？”位列第 16 位，公开热度指标为 89 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：就在刚刚，OpenAI 在官方 GitHub 仓库中一次性公开了 12 篇数学研究手稿，涉及 ABC 猜想、扩展黎曼猜想、Schanuel 猜想、Vojta 猜想、Mumford–Tate 猜想等一系列世界级数学难题。 颇具戏剧性的是，就在几天前，Anthropic 数学研究者 Levent Alpöge 才宣布借助 Claude 解决了 ABC 猜想等重大数学问题，但尚未公开完整证明。 而此次 OpenAI 不仅直接公开了论文及 LaTeX 源码，还在官方更新日志中点名提及 Levent 与 Claude。 Anthropic 的证明尚未公开，Open
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [舟山马拉松选手「喷水哥」因不文明行为被禁赛两年，如何看待马拉松赛事中的跑者文明与体育精神？](jian-ren-bu-ba.md)
-- [内塔尼亚胡下台！还存在政治复活的风险嘛？](zi-qiang-bu-xi.md)
-- [上海本轮入冬失败](fen-fa-tu-qiang.md)
-- [“儿子去世孙子疑非亲生”事件进展](wang-yang-bu-lao.md)
+- [你是我带过最差的一届……](jian-ren-bu-ba.md)
+- [甲亢哥听到鞭炮响本能蹲下](zi-qiang-bu-xi.md)
+- [李沁聊张若昀唐艺昕婚礼](fen-fa-tu-qiang.md)
+- [病猪肉上桌为何一路绿灯](wang-yang-bu-lao.md)
 
 ## 站内推荐
 
-- [国家公祭日](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qi-shang-ba-xia.md)
-- [十年真爆剧没有现偶](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/zhi-shang-tan-bing.md)
-- [王嘉尔演唱会取消](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/zi-xiang-mao-dun.md)
-- [霍家三个不同国籍的儿媳同框](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/xue-fu-wu-che.md)
-- [朱玲玲现身霍启山婚礼](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/ming-cha-qiu-hao.md)
+- [仅3C认证的充电宝或不能登机](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qi-shang-ba-xia.md)
+- [木头姐再卖英伟达](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/zhi-shang-tan-bing.md)
+- [马库斯团队成员重回南京参加公祭仪式](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/zi-xiang-mao-dun.md)
+- [为什么品质不错的咖啡店容易撑不下去，靠营销的店却天天排队？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/xue-fu-wu-che.md)
+- [为什么有这么多人对星际旅行说丧气话，认为人类永远不可能走出太阳系？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/ming-cha-qiu-hao.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [如何解读中央经济工作会议提出的「加力稳就业、稳企业、稳市场、稳预期」，2027 年哪些政策值得期待？](http://www.movie.hkepx.cn/movie/3401312.htm)
-- [人血白蛋白能增强免疫力？假的](http://www.daogukj.com/ctlcxdxk/)
-- [航拍塞尔维亚爆炸现场](http://www.daogukj.com/benhhmay/)
-- [如何看待华为今年营收有望首次突破万亿元，为何这几年华为发展如此迅速?](http://www.daogukj.com/eetxyvrg/)
-- [考研政治抄材料（2小时速成大题）](http://www.movie.hkepx.cn/movie/8949328.htm)
-- [大肥鱼适合做女朋友吗？（5）](http://www.daogukj.com/6839169)
-- [国际油价跳水，单日跌超 7%，受哪些因素影响？哪些信息值得关注？](http://www.daogukj.com/uibpufua/)
-- [塞尔维亚全国哀悼三天](http://www.daogukj.com/6735144)
-- [怎么看小米正式推出 MiMiMo，小米首个 Loop 模型架构？](http://www.daogukj.com/cnlmzeml/)
-- [“儿子去世孙子疑非亲生”事件进展](http://www.movie.hkepx.cn/xiju/8469696.htm)
-- [国家公祭日](http://www.movie.hkepx.cn/xiju/4767536.htm)
-- [假如你一天只需要睡1分钟，会怎样？](http://www.daogukj.com/6017463)
-- [谷爱凌悼念帖回wow品牌方撤封面](http://www.play.hengshemaoyi.cn/kongbu/6820355.htm)
-- [网红因质疑老人是假乞丐，喂其三包西梅汁致腹泻并录下全程，该行为需承担哪些责任？](http://www.play.hengshemaoyi.cn/kongbu/9414126.htm)
-- [斯诺克单局限时赛中国3人进8强](http://www.play.hengshemaoyi.cn/xiju/7107699.htm)
-- [特厨探店|标准，好吃，好看的天津菜！](http://www.movie.hkepx.cn/movie/9629905.htm)
-- [顺丰真正的问题是什么](http://www.daogukj.com/kypxjpmn/)
-- [朝鲜官员严厉谴责日本扩军活动](http://www.movie.hkepx.cn/xiju/5611688.htm)
-- [塞尔维亚炸药厂爆炸瞬间曝光](http://www.movie.hkepx.cn/movie/5450137.htm)
-- [【独家】《凡人修仙传之慕兰之战》第28集【总第204集】](http://www.movie.hkepx.cn/xiju/6410594.htm)
-- [中纪委回应一周打6虎](http://www.play.hengshemaoyi.cn/xiju/6326358.htm)
-- [《猫咪代码解析》](http://www.daogukj.com/1706632)
-- [朱玲玲现身霍启山婚礼](http://www.movie.hkepx.cn/xiju/1009955.htm)
-- [塞尔维亚选举暂停 全国哀悼](http://www.play.hengshemaoyi.cn/xiju/6500338.htm)
-- [如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？](http://www.play.hengshemaoyi.cn/kongbu/8807715.htm)
-- [1000至3000元的羽绒服为啥卡住了](http://www.daogukj.com/kftoctiv/)
-- [我用10000张卡纸，做星月夜](http://www.daogukj.com/9812508)
-- [铁路畅行积分不会12月31日统一清零](http://www.movie.hkepx.cn/xiju/0848600.htm)
-- [孙颖莎王楚钦混双夺冠](http://www.daogukj.com/6990032)
-- [情书](http://www.daogukj.com/1098621)
-- [网上有不少人把 Levent 捧到了和高斯、黎曼等顶级数学家一样的历史地位，如何看待这类观点？](http://www.play.hengshemaoyi.cn/xiju/3923178.htm)
-- [谁把孩子生在巅峰](http://www.movie.hkepx.cn/movie/4240632.htm)
-- [南京大屠杀](http://www.movie.hkepx.cn/xiju/8431432.htm)
-- [霍启山娜然婚礼港姐团建](http://www.play.hengshemaoyi.cn/kongbu/7809760.htm)
-- [发现大家入冬后的保暖思路好清晰](http://www.play.hengshemaoyi.cn/kongbu/2082340.htm)
-- [人到中年，最好的锻炼是什么？](http://www.daogukj.com/5326574)
-- [十年真爆剧没有现偶](http://www.play.hengshemaoyi.cn/kongbu/9791148.htm)
-- [霍启山娜然大婚](http://www.movie.hkepx.cn/xiju/6600270.htm)
-- [郭晶晶越来越富态气场好强](http://www.movie.hkepx.cn/xiju/0790729.htm)
-- [蔚来交出史上最好看的季报反而遭遇股价暴跌，背后原因是什么？](http://www.movie.hkepx.cn/movie/4215990.htm)
-- [历时3个月，17分钟，《野火与风》大结局呈上](http://www.play.hengshemaoyi.cn/kongbu/2448000.htm)
-- [学英语到母语水平要多久?](http://www.movie.hkepx.cn/xiju/0342046.htm)
-- [颁奖嘉宾没和王楚钦握手逗笑孙颖莎](http://www.play.hengshemaoyi.cn/kongbu/5799347.htm)
-- [小狼舔铁管舌头被冻住](http://www.play.hengshemaoyi.cn/kongbu/4533618.htm)
-- [1.5亿个养老金账户为什么大多躺平了](http://www.daogukj.com/adcwsref/)
-- [母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？](http://www.daogukj.com/2832663)
-- [霍启山娜然接吻霍启刚郭晶晶表情](http://www.movie.hkepx.cn/movie/6449987.htm)
-- [王楚钦与孙颖莎冠军自拍](http://www.play.hengshemaoyi.cn/xiju/8145673.htm)
-- [塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息值得关注？](http://www.movie.hkepx.cn/movie/0802196.htm)
-- [同一个医院同一个医生，挂他的专家号要300，普通号只要30。二者有什么区别？](http://www.movie.hkepx.cn/movie/3466951.htm)
+- [《癫佬外传2》一口气纯享版【AI全民制作人】](http://www.movie.hkepx.cn/movie/3401312.htm)
+- [怎么评价 Blacklight 团队发现 500 篇论文用随机数生成器伪造数据？](http://www.daogukj.com/ctlcxdxk/)
+- [为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？](http://www.daogukj.com/benhhmay/)
+- [匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？](http://www.daogukj.com/eetxyvrg/)
+- [邓亚萍：王楚钦太累了 虽败犹荣](http://www.movie.hkepx.cn/movie/8949328.htm)
+- [专家提醒：这类人最好滴酒不沾](http://www.daogukj.com/6839169)
+- [【AI娘在大学】9~12集合集篇【AI整活放映厅】](http://www.daogukj.com/uibpufua/)
+- [金山软件公告雷军与求伯君终止投票同意协议，此举对公司治理有哪些实际影响？](http://www.daogukj.com/6735144)
+- [野猪群和狼群交战时，小猪为什么不躲起来，反而会跟随大猪冲锋？](http://www.daogukj.com/cnlmzeml/)
+- [病猪肉上桌为何一路绿灯](http://www.movie.hkepx.cn/xiju/8469696.htm)
+- [仅3C认证的充电宝或不能登机](http://www.movie.hkepx.cn/xiju/4767536.htm)
+- [南京大屠杀照片震动欧美](http://www.daogukj.com/6017463)
+- [奥迪A4L跌到19.5万](http://www.play.hengshemaoyi.cn/kongbu/6820355.htm)
+- [为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕](http://www.play.hengshemaoyi.cn/kongbu/9414126.htm)
+- [南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？](http://www.play.hengshemaoyi.cn/xiju/7107699.htm)
+- [李泽楷携外籍女伴出席霍启山婚礼](http://www.movie.hkepx.cn/movie/9629905.htm)
+- [国家公祭日南京地铁有1站只过不停](http://www.daogukj.com/kypxjpmn/)
+- [比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？](http://www.movie.hkepx.cn/xiju/5611688.htm)
+- [AI短剧编剧不想做鄙视链底端](http://www.movie.hkepx.cn/movie/5450137.htm)
+- [《最后の晚餐》](http://www.movie.hkepx.cn/xiju/6410594.htm)
+- [特朗普：将在海湖庄园举行G20晚宴](http://www.play.hengshemaoyi.cn/xiju/6326358.htm)
+- [《白银之城》角色PV - 灰姑娘：灰烬的童话](http://www.daogukj.com/1706632)
+- [为什么有这么多人对星际旅行说丧气话，认为人类永远不可能走出太阳系？](http://www.movie.hkepx.cn/xiju/1009955.htm)
+- [徐直军称华为终端或遇困难](http://www.play.hengshemaoyi.cn/xiju/6500338.htm)
+- [第十三个南京大屠杀死难者国家公祭日，请留一分钟](http://www.play.hengshemaoyi.cn/kongbu/8807715.htm)
+- [有哪些基础款的家常菜？](http://www.daogukj.com/kftoctiv/)
+- [何超琼迎宾时前夫许晋亨携李嘉欣现身](http://www.daogukj.com/9812508)
+- [曝娜然婚纱价格一万多](http://www.movie.hkepx.cn/xiju/0848600.htm)
+- [雪邦12小时耐力赛](http://www.daogukj.com/6990032)
+- [央视曝光后 山西省召开警示教育大会](http://www.daogukj.com/1098621)
+- [民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？](http://www.play.hengshemaoyi.cn/xiju/3923178.htm)
+- [游客冒雪爬老君山冰美式越喝冰越多](http://www.movie.hkepx.cn/movie/4240632.htm)
+- [安徽阜阳多所学校明天停课1天](http://www.movie.hkepx.cn/xiju/8431432.htm)
+- [纯稚](http://www.play.hengshemaoyi.cn/kongbu/7809760.htm)
+- [今年国家公祭仪式没有幸存者到场](http://www.play.hengshemaoyi.cn/kongbu/2082340.htm)
+- [《白银之城》连起招来这么帅的吗！完美枪斗术配合，玩弄敌人于股掌。开服队伍推荐与一镜到底连招展示](http://www.daogukj.com/5326574)
+- [木头姐再卖英伟达](http://www.play.hengshemaoyi.cn/kongbu/9791148.htm)
+- [一个人劝另一个人大度、控制一下情绪，但相同性质的事情发生在自己身上，为什么他就情绪失控，也不大度了？](http://www.movie.hkepx.cn/xiju/6600270.htm)
+- [珠海航展今日收官多款枪械震撼来袭](http://www.movie.hkepx.cn/xiju/0790729.htm)
+- [【什么意思夫妇】到底何意味](http://www.movie.hkepx.cn/movie/4215990.htm)
+- [一组数据看经济蓬勃新动能](http://www.play.hengshemaoyi.cn/kongbu/2448000.htm)
+- [被嫌弃的番茄的一生：它到底背过多少黑锅？](http://www.movie.hkepx.cn/xiju/0342046.htm)
+- [把握主动锐意进取做好明年经济工作](http://www.play.hengshemaoyi.cn/kongbu/5799347.htm)
+- [现在就出发4大智若愚排行没有金晨](http://www.play.hengshemaoyi.cn/kongbu/4533618.htm)
+- [徐庶的能力到底如何，他为什么不回刘备身边？](http://www.daogukj.com/adcwsref/)
+- [挑战从中国跑步绕地球一圈（一镜到底版）](http://www.daogukj.com/2832663)
+- [全麻一次记忆力退三年？真相来了](http://www.movie.hkepx.cn/movie/6449987.htm)
+- [友且仅友](http://www.play.hengshemaoyi.cn/xiju/8145673.htm)
+- [王楚钦 3-4 不敌巴西选手雨果，无缘 2026 WTT 香港总决赛男单决赛，怎样评价本场比赛？](http://www.movie.hkepx.cn/movie/0802196.htm)
+- [《鸣潮：永明的烬焰》PV｜Time to Dream](http://www.movie.hkepx.cn/movie/3466951.htm)
 
 </details>
 
 ## 原始来源
 
-- [年轻人又把平价自助餐吃火了](https://www.toutiao.com/trending/7718420130241187369/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718420130241187369%22%2C%22hot_board_impr_id%22%3A%2220261213072450E412A16248DDBA9F8CC6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22)
+- [OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？](https://www.zhihu.com/question/2115266573271421948)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: b50fa2fdd0c8d764d72d -->
+<!-- content-fingerprint: c71b6c6c40dc07189af2 -->
