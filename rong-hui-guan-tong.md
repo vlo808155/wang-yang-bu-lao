@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 全国入冬进程图
+# 国产最大敞开式硬岩掘进机下线
 
-> 来源：百度热搜 · 排名：第 14 位 · 热度：6474279 · 更新：2026-12-18T17:23:37+08:00
+> 来源：今日头条热榜 · 排名：第 15 位 · 热度：2067075 · 更新：2026-12-18T23:52:04+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“全国入冬进程图”位列第 14 位，公开热度指标为 6474279。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“国产最大敞开式硬岩掘进机下线”位列第 15 位，公开热度指标为 2067075。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：截至12月16日，受冷空气影响，我国冬季前沿已抵达云南中北部至浙江南部一带，南方多地跑步入冬。此前，因前期气温偏高，南方大部入冬普遍偏晚，贵阳和南京等地迟到近20天。未来十天冷空气频繁，冬季版图或进一步南扩。
+今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`今日头条热榜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [黄子韬徐艺洋儿子长这么高了](ji-si-guang-yi.md)
-- [一下雪就停课真的是孩子变娇气了吗](qu-chang-bu-duan.md)
-- [如何看待腾势Z纽北取得6分50秒964成绩，跻身最速量产电动车？](jing-yi-qiu-jing.md)
-- [考研政治抄材料（2小时速成大题）](jiao-ta-shi-di.md)
+- [如何评价四川一高校学生网购21套演出服，比赛穿过后以「尺码没选对」等为由集体退货？](ji-si-guang-yi.md)
+- [《复联5》剧透点评！漫威的绝望！哈哈！](qu-chang-bu-duan.md)
+- [中国红薯条在韩国火了](jing-yi-qiu-jing.md)
+- [福建宁德中出80注双色球一等奖](jiao-ta-shi-di.md)
 
 ## 站内推荐
 
-- [央企高管给准女婿透内幕双双获刑](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
-- [武大靖回应“光速变老”](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
-- [西南交大呼吁保护涉事人员隐私](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
-- [春晚官宣吉祥物 星星人被炒到388元](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
-- [成都Token券来了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
+- [日本北海道发生7.2级地震](https://github.com/vlo808155/hua-she-tian-zu/blob/main/hua-she-tian-zu.md)
+- [在外裤里穿宽松的裤子才会暖和](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/shou-zhu-dai-tu.md)
+- [花少北复播](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ke-zhou-qiu-jian.md)
+- [我国又一重复使用火箭验证垂直起降](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wang-yang-bu-lao.md)
+- [女子被领导叫「乖宝 」5 年确诊抑郁，公司认定不算性骚扰，你觉得这越界了吗？言语暧昧属于职场性骚扰吗？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jing-di-zhi-wa.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！](http://www.play.hengshemaoyi.cn/kongbu/4438122.htm)
-- [点击看我的回应。](http://www.play.hengshemaoyi.cn/kongbu/5037461.htm)
-- [伪人能不能上电梯得看我心情](http://www.daogukj.com/8445070)
-- [今冬首个暴雪橙警来了](http://www.play.hengshemaoyi.cn/kongbu/2112117.htm)
-- [如何看待美国总统特朗普在《爱泼斯坦档案透明法案II》即将生效前几分钟将其否决？](http://www.daogukj.com/pngxbzzn/)
-- [代驾迎来最憋屈的一集](http://www.daogukj.com/1759325)
-- [山西晋中被曝付费可进入未开放国保古建触碰壁画，会对文物造成哪些损害？组织者和参与者需承担哪些责任？](http://www.play.hengshemaoyi.cn/kongbu/4861680.htm)
-- [《复联5》剧透点评！漫威的绝望！哈哈！](http://www.play.hengshemaoyi.cn/xiju/7366172.htm)
-- [女子雨夜在高速逆行近五十公里，车速飙至 136km/h，获刑三年，未造成伤亡为啥要判刑？判决依据是啥？](http://www.play.hengshemaoyi.cn/xiju/4331754.htm)
-- [交通运输部：重点地区非必要不出行](http://www.play.hengshemaoyi.cn/kongbu/6113894.htm)
-- [周杰伦以前能捧红蔡依林、南拳妈妈等人，现在为何捧不红曹杨、派伟俊等人？](http://www.movie.hkepx.cn/xiju/8211914.htm)
-- [如何看待腾势Z纽北取得6分50秒964成绩，跻身最速量产电动车？](http://www.play.hengshemaoyi.cn/kongbu/4388755.htm)
-- [当班主任后理解皇帝为啥用奸臣了](http://www.movie.hkepx.cn/xiju/6367012.htm)
-- [西南交大已严肃批评泼咖啡女生](http://www.daogukj.com/6101072)
-- [A股突变尾盘爆量了](http://www.movie.hkepx.cn/xiju/0132641.htm)
-- [中奖1717万女子称不改生活节奏](http://www.play.hengshemaoyi.cn/xiju/8770689.htm)
-- [张云龙去了虞书欣演唱会](http://www.daogukj.com/6647670)
-- [编造涉地震谣言 多人被处罚](http://www.movie.hkepx.cn/movie/6171602.htm)
-- [离婚没谈拢男子踹死妻子抛尸](http://www.daogukj.com/koyzhodr/)
-- [民警帮扶独居窑洞老人发现是潜逃嫌犯](http://www.movie.hkepx.cn/movie/3994978.htm)
-- [《鸣潮》共鸣者战斗演示 | 安娜](http://www.movie.hkepx.cn/xiju/8047737.htm)
-- [云南一男子称医院抱错致两个家庭交叉错养孩子3年，目前已换回，哪些环节可能导致抱错？医院要承担哪些责任？](http://www.play.hengshemaoyi.cn/kongbu/9284201.htm)
-- [哈尔滨管这叫一根冰糖葫芦？？？](http://www.movie.hkepx.cn/xiju/8457698.htm)
-- [中国移动设计院被暂停参加全军采购](http://www.daogukj.com/7501118)
-- [A股为何高开低走](http://www.movie.hkepx.cn/movie/8920406.htm)
-- [雷军发文称小米汽车全系低温高速续航达成率超 60%，这一表现属于什么行业水平？](http://www.movie.hkepx.cn/xiju/7688389.htm)
-- [西南交大女生与库迪店员起争执，将热饮泼向店员面部，事后已道歉，怎么一步步发展到这一步的？本可怎样避免？](http://www.daogukj.com/fxopudre/)
-- [北方人是怎样判断陌生地方的东南西北方位的？](http://www.movie.hkepx.cn/xiju/1883349.htm)
-- [后会友期观众要求道歉](http://www.movie.hkepx.cn/xiju/5527276.htm)
-- [00后交大「本质哥」全网求见梁文锋，声称让周受资当CFO，如何看待其创业构想？为何引发创投圈热议？](http://www.movie.hkepx.cn/movie/4366171.htm)
-- [高校女生向服务员泼咖啡 店长回应](http://www.movie.hkepx.cn/xiju/1036763.htm)
-- [沃野“耕”新好“丰”景](http://www.daogukj.com/4716149)
-- [中方三问巴勒斯坦问题](http://www.movie.hkepx.cn/xiju/5514180.htm)
-- [我是不是要嫁给你啦！](http://www.movie.hkepx.cn/xiju/1352458.htm)
-- [人民日报谈百万捐款实为1毛](http://www.movie.hkepx.cn/movie/0256910.htm)
-- [外交部回应日方连用4个不](http://www.daogukj.com/sfpejhkp/)
-- [“三农”发展新成效](http://www.movie.hkepx.cn/xiju/9108938.htm)
-- [冯骥称以后 AI 使用技巧都会过时，只要「会许愿」就行，这个观点有道理吗？](http://www.play.hengshemaoyi.cn/kongbu/7173509.htm)
-- [克里米亚大桥遭袭 交通已关闭](http://www.daogukj.com/6511273)
-- [《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启](http://www.movie.hkepx.cn/xiju/9671501.htm)
-- [中央气象台发布今冬首个暴雪橙色预警，湖北、湖南、江西、浙江将有暴雪，目前情况如何？你那里雪大吗？](http://www.daogukj.com/6257299)
-- [水谷隼投资失败称「8000万奖金一瞬间就没了，速度和孙颖莎拉球一样快」，亏钱真能和孙颖莎拉球一样快吗？](http://www.movie.hkepx.cn/movie/3310178.htm)
-- [你怎么看「杜姆带着毫无防护的老婆孩子观看实验，出了事故不怪自己反而怪美队」这种言论？](http://www.movie.hkepx.cn/xiju/0056213.htm)
-- [内塔尼亚胡呼吁推翻新政府引发暴乱](http://www.daogukj.com/0362639)
-- [消防员朱铭骏高位截瘫13年后去世](http://www.movie.hkepx.cn/movie/3530731.htm)
-- [高市被批将日本变成能发动战争国家](http://www.play.hengshemaoyi.cn/xiju/9525688.htm)
-- [Anthropic公布数百个AI猜想](http://www.daogukj.com/4889223)
-- [欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？](http://www.daogukj.com/kjinzoui/)
-- [春晚官宣吉祥物 星星人被炒到388元](http://www.movie.hkepx.cn/movie/8932980.htm)
-- [日本网友担心这是亡国第一步](http://www.daogukj.com/4200999)
+- [明年5000万部新手机用二手内存](http://www.play.hengshemaoyi.cn/kongbu/4438122.htm)
+- [00后创业者称将筹资千亿造机器人](http://www.play.hengshemaoyi.cn/kongbu/5037461.htm)
+- [黄子韬徐艺洋儿子长这么高了](http://www.daogukj.com/8445070)
+- [贝森特称：未来比H200更先进芯片或卖给中国，英伟达涨近12%，大空头伯里已买英伟达看涨期权，怎么看？](http://www.play.hengshemaoyi.cn/kongbu/2112117.htm)
+- [如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？](http://www.daogukj.com/pngxbzzn/)
+- [命运让他们彼此对立，也让他们彼此靠近【2】](http://www.daogukj.com/1759325)
+- [梁杰财葬礼](http://www.play.hengshemaoyi.cn/kongbu/4861680.htm)
+- [星光大赏](http://www.play.hengshemaoyi.cn/xiju/7366172.htm)
+- [梁潮平被开除党籍](http://www.play.hengshemaoyi.cn/xiju/4331754.htm)
+- [日本地震](http://www.play.hengshemaoyi.cn/kongbu/6113894.htm)
+- [胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】](http://www.movie.hkepx.cn/xiju/8211914.htm)
+- [中国红薯条在韩国火了](http://www.play.hengshemaoyi.cn/kongbu/4388755.htm)
+- [星星人成为羊年春晚吉祥物，怎样看待潮玩 IP 与春晚的结合？从商业角度看对泡泡玛特意味着什么？](http://www.movie.hkepx.cn/xiju/6367012.htm)
+- [女子雨夜在高速逆行近五十公里，车速飙至 136km/h，获刑三年，未造成伤亡为啥要判刑？判决依据是啥？](http://www.daogukj.com/6101072)
+- [今年谷爱凌收入1.68亿郑钦文1.64亿](http://www.movie.hkepx.cn/xiju/0132641.htm)
+- [代驾迎来最憋屈的一集](http://www.play.hengshemaoyi.cn/xiju/8770689.htm)
+- [武汉交警提示：非必要不出门](http://www.daogukj.com/6647670)
+- [欧洲为何迷恋暗黑童话?原著隐藏了哪些历史真相](http://www.movie.hkepx.cn/movie/6171602.htm)
+- [日本北海道附近海域发生 7.2 级地震，目前情况如何？震感强烈吗？](http://www.daogukj.com/koyzhodr/)
+- [被问想对马科斯说什么莎拉竖起中指](http://www.movie.hkepx.cn/movie/3994978.htm)
+- [猎头今年赚翻了](http://www.movie.hkepx.cn/xiju/8047737.htm)
+- [为什么同样是煎牛排，西餐馆能做出焦香外壳，我在家却总是出水？](http://www.play.hengshemaoyi.cn/kongbu/9284201.htm)
+- [TFBOYS 私下聚会](http://www.movie.hkepx.cn/xiju/8457698.htm)
+- [广西降温有多冷 猫猫狗狗组团烤火](http://www.daogukj.com/7501118)
+- [《五条悟の小曲》《新宿决战の小曲》认真的雪DJ](http://www.movie.hkepx.cn/movie/8920406.htm)
+- [张灼华被开除公职](http://www.movie.hkepx.cn/xiju/7688389.htm)
+- [不建议贴“私密贴”泡温泉](http://www.daogukj.com/fxopudre/)
+- [武汉暴雪之后又暴雪会再刷新纪录吗](http://www.movie.hkepx.cn/xiju/1883349.htm)
+- [接下来便是众神的反攻时间!](http://www.movie.hkepx.cn/xiju/5527276.htm)
+- [涉喀什马鞍山两条文旅信息不实](http://www.movie.hkepx.cn/movie/4366171.htm)
+- [甲亢哥问何猷君是不是亿万富翁](http://www.movie.hkepx.cn/xiju/1036763.htm)
+- [三张图读懂中央农村工作会议](http://www.daogukj.com/4716149)
+- [人民日报：心疼骑手不点外卖有错吗](http://www.movie.hkepx.cn/xiju/5514180.htm)
+- [莎拉遭罢免后首次公开现身](http://www.movie.hkepx.cn/xiju/1352458.htm)
+- [同事坐顺路车上班，该不该收钱？](http://www.movie.hkepx.cn/movie/0256910.htm)
+- [如何评价《复仇者联盟5》上映首日，国内上百万人退票，大盘退票率16%？这个比例在院线里属于什么水平？](http://www.daogukj.com/sfpejhkp/)
+- [中国三农成绩单来了](http://www.movie.hkepx.cn/xiju/9108938.htm)
+- [虞书欣演唱会怼脸视频](http://www.play.hengshemaoyi.cn/kongbu/7173509.htm)
+- [距地球11.5光年 传来神秘射电信号](http://www.daogukj.com/6511273)
+- [女子穿雪地靴出门滑倒 4根骨头骨裂](http://www.movie.hkepx.cn/xiju/9671501.htm)
+- [辽宁舰远洋训练60天未靠港意味着什么](http://www.daogukj.com/6257299)
+- [伪人能不能上电梯得看我心情](http://www.movie.hkepx.cn/movie/3310178.htm)
+- [《鸣潮》共鸣者战斗演示 | 安娜](http://www.movie.hkepx.cn/xiju/0056213.htm)
+- [北海道地震](http://www.daogukj.com/0362639)
+- [我们是否高估了部分千禧年数学问题的难度分类，以至于被ai解决时难以接受？](http://www.movie.hkepx.cn/movie/3530731.htm)
+- [小伙全麻手术后狂飙英文，清醒后称完全不知道说了什么，为啥会这样？](http://www.play.hengshemaoyi.cn/xiju/9525688.htm)
+- [谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？](http://www.daogukj.com/4889223)
+- [买车的底层逻辑不一样了](http://www.daogukj.com/kjinzoui/)
+- [我国又一重复使用火箭验证垂直起降](http://www.movie.hkepx.cn/movie/8932980.htm)
+- [男子订婚后因是试管婴儿被退婚](http://www.daogukj.com/4200999)
 
 </details>
 
 ## 原始来源
 
-- [全国入冬进程图](https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%85%A5%E5%86%AC%E8%BF%9B%E7%A8%8B%E5%9B%BE&sa=fyb_news&rsv_dl=fyb_news)
+- [国产最大敞开式硬岩掘进机下线](https://www.toutiao.com/trending/7720572909131169842/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720572909131169842%22%2C%22hot_board_impr_id%22%3A%22202612182352023C0ECD5E58E0185B8D87%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 809a90e864c4ee4714fd -->
+<!-- content-fingerprint: 9fd3b76fc78512439750 -->
