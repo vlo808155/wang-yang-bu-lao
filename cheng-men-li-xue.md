@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 张萌说白小纯是第一个响应出去玩的
+# 男子花10余万闪婚 两晚后新娘跑了
 
-> 来源：微博热搜 · 排名：第 14 位 · 热度：296931 · 分类：综艺,电竞 · 更新：2026-12-19T16:36:49+08:00
+> 来源：百度热搜 · 排名：第 13 位 · 热度：6563436 · 更新：2026-12-19T22:36:01+08:00
 
 ## 热点正文
 
-根据微博热搜当前公开榜单，“张萌说白小纯是第一个响应出去玩的”位列第 14 位，公开热度指标为 296931，榜单分类为“综艺,电竞”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“男子花10余万闪婚 两晚后新娘跑了”位列第 13 位，公开热度指标为 6563436。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：近日，山东聊城法院认定陈某近三年8次结婚涉嫌诈骗，驳回其离婚起诉并移交公安。此前，聊城张先生今年9月相亲后付10余万元彩礼与陈某领证，陈某住两晚后即离开。经查，陈某曾因诈骗获刑，多名前任也正追讨其彩礼。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`微博热搜` `实时热搜` `热点资讯` `综艺,电竞`
+`百度热搜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [董路称中国足球小将将赴西班牙参赛](shou-bu-shi-juan.md)
-- [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](xue-fu-wu-che.md)
-- [一口气跳完2026年热门舞蹈！](bo-wen-qiang-ji.md)
-- [杭州西湖雪景惊艳](wen-gu-zhi-xin.md)
+- [新聊斋陆判睁眼太聊斋了](shou-bu-shi-juan.md)
+- [刘德华罕见秀恩爱告白妻子](xue-fu-wu-che.md)
+- [如何评价《复仇者联盟 5》中刘思慕饰演的尚气？](bo-wen-qiang-ji.md)
+- [《今天有神仙来视察》](wen-gu-zhi-xin.md)
 
 ## 站内推荐
 
 - [【独家】《凡人修仙传之慕兰之战》第29集【总第205集】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shan-qing-shui-xiu.md)
-- [“全宇宙文明最猎奇的游戏”](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/ru-huo-ru-tu.md)
-- [田曦薇杂志销售额断层第一](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/chao-san-mu-si.md)
-- [湖南卫视跨年第二波阵容](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jiao-ta-shi-di.md)
-- [陈晓杨子姗新剧假夫妻真干架](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/miao-bi-sheng-hua.md)
+- [“雨爱，但是冻雨”](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/ru-huo-ru-tu.md)
+- [又一位《中国好声音》歌手去世年仅40岁](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/chao-san-mu-si.md)
+- [小伙撞脸少年张雪直播卖机车销量大涨](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jiao-ta-shi-di.md)
+- [考研政治](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/miao-bi-sheng-hua.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [“雨爱，但是冻雨”](http://www.movie.hkepx.cn/movie/8315527.htm)
-- [国内黄金饰品价格微跌](http://www.movie.hkepx.cn/xiju/9744003.htm)
-- [酒鬼女神OP｜但是纯手绘亿帧版 【bilibilionly同人扶持计划】](http://www.play.hengshemaoyi.cn/kongbu/2167324.htm)
-- [王鹤棣亲自打假做手术](http://www.movie.hkepx.cn/movie/0598458.htm)
-- [凡人修仙传动漫205集观众满意吗？](http://www.movie.hkepx.cn/movie/1195486.htm)
-- [台退将：以色列百分百故意炸维和部队](http://www.movie.hkepx.cn/movie/1040288.htm)
-- [青稚刺激杯单挑王能直播](http://www.movie.hkepx.cn/xiju/1529442.htm)
-- [杜特尔特狱中哀叹：那可是我的女儿](http://www.daogukj.com/9990647)
-- [《为什么像我这么拉风的男人，却在做送外卖》](http://www.daogukj.com/vuidxsxb/)
-- [田曦薇杂志销售额断层第一](http://www.movie.hkepx.cn/xiju/2812834.htm)
-- [⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】](http://www.movie.hkepx.cn/movie/0453152.htm)
-- [为什么寄生生物普遍都很丑？](http://www.play.hengshemaoyi.cn/xiju/3141529.htm)
-- [雾失楼台渡迷津丨江南全新区域「姑苏泽」12月25日上线](http://www.play.hengshemaoyi.cn/kongbu/3227732.htm)
-- [吉林：发生重大事故县委书记县长停职](http://www.daogukj.com/lttpjdfd/)
-- [中央出手！整治外包用工乱象](http://www.play.hengshemaoyi.cn/xiju/8191525.htm)
-- [【纪录片】守护解放西·传承季 第5集 青春“修正”时](http://www.daogukj.com/zjpmceko/)
-- [北海道强震 中国游客裹浴巾准备逃生](http://www.play.hengshemaoyi.cn/xiju/6169098.htm)
-- [西南交大女生与店员起争执称「我情绪不稳定」，用热咖啡泼店员致其被烫，「情绪不稳定」能成为泼人理由吗？](http://www.movie.hkepx.cn/xiju/0248646.htm)
-- [一口气跳完2026年热门舞蹈！](http://www.daogukj.com/8328518)
-- [朝鲜俄罗斯韩国同一天谴责日本](http://www.play.hengshemaoyi.cn/xiju/8682512.htm)
-- [广东游客乘高铁来长沙看雪](http://www.play.hengshemaoyi.cn/kongbu/6784091.htm)
-- [冬季腰痛反复发作？警惕睡前姿势](http://www.daogukj.com/kcmcfwfy/)
-- [现在的AI已经发展成这样了吗](http://www.daogukj.com/pqcczpwj/)
-- [考研政治](http://www.movie.hkepx.cn/xiju/5113891.htm)
-- [董路称中国足球小将将赴西班牙参赛](http://www.play.hengshemaoyi.cn/kongbu/6074356.htm)
-- [《伪面庄园》小心他们的伪装。。](http://www.play.hengshemaoyi.cn/xiju/7952053.htm)
-- [大兴安岭松岭市政喷火除冰](http://www.movie.hkepx.cn/movie/9150107.htm)
-- [美国为何愿向中国出口更多芯片](http://www.movie.hkepx.cn/movie/7359364.htm)
-- [特朗普说芯片产自中国台湾](http://www.movie.hkepx.cn/xiju/0518845.htm)
-- [如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？](http://www.play.hengshemaoyi.cn/kongbu/9268198.htm)
-- [广东加入全国下雪群聊](http://www.play.hengshemaoyi.cn/kongbu/3268208.htm)
-- [刘德华披露结婚日期](http://www.play.hengshemaoyi.cn/kongbu/0525872.htm)
-- [因男方是试管婴儿退婚合理吗](http://www.play.hengshemaoyi.cn/kongbu/3907054.htm)
-- [马筱梅回应霍启山娜然结婚没被邀请](http://www.daogukj.com/immmcdpl/)
-- [在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】](http://www.daogukj.com/cudoryjd/)
-- [为什么聊天时「反复追问细节」会让人不舒服？](http://www.movie.hkepx.cn/xiju/5435793.htm)
-- [如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？](http://www.daogukj.com/7199504)
+- [真的，白银之城，我和解了](http://www.movie.hkepx.cn/movie/8315527.htm)
+- [蔚来全新ET5T比SUV还能装](http://www.movie.hkepx.cn/xiju/9744003.htm)
+- [为什么王力宏这种六边形战士都会在婚恋上翻车？](http://www.play.hengshemaoyi.cn/kongbu/2167324.htm)
+- [青稚直播规定](http://www.movie.hkepx.cn/movie/0598458.htm)
+- [有考生被考研英语一难哭](http://www.movie.hkepx.cn/movie/1195486.htm)
+- [一张身份证竟有“两张脸”](http://www.movie.hkepx.cn/movie/1040288.htm)
+- [腾讯年度剧集给了兰香如故](http://www.movie.hkepx.cn/xiju/1529442.htm)
+- [正常咖啡杯到姚明手里秒变mini杯](http://www.daogukj.com/9990647)
+- [为什么现在很多90后，00后对领导缺乏敬畏之心？](http://www.daogukj.com/vuidxsxb/)
+- [又一位《中国好声音》歌手去世年仅40岁](http://www.movie.hkepx.cn/xiju/2812834.htm)
+- [为什么寄生生物普遍都很丑？](http://www.movie.hkepx.cn/movie/0453152.htm)
+- [为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？](http://www.play.hengshemaoyi.cn/xiju/3141529.htm)
+- [比起对手，我更想成为你的伙伴](http://www.play.hengshemaoyi.cn/kongbu/3227732.htm)
+- [多地鼓励一周休2.5天](http://www.daogukj.com/lttpjdfd/)
+- [日本发生8级或以上大地震概率提高](http://www.play.hengshemaoyi.cn/xiju/8191525.htm)
+- [小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？](http://www.daogukj.com/zjpmceko/)
+- [《伪面庄园》小心他们的伪装。。](http://www.play.hengshemaoyi.cn/xiju/6169098.htm)
+- [英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？](http://www.movie.hkepx.cn/xiju/0248646.htm)
+- [如何评价《复仇者联盟 5》中刘思慕饰演的尚气？](http://www.daogukj.com/8328518)
+- [白小纯下去吧不打了](http://www.play.hengshemaoyi.cn/xiju/8682512.htm)
+- [ET5T引领旅行车黄金时代](http://www.play.hengshemaoyi.cn/kongbu/6784091.htm)
+- [孩子偷拿12700元买手机家长退费遭拒](http://www.daogukj.com/kcmcfwfy/)
+- [日本约80人代表团明起访华](http://www.daogukj.com/pqcczpwj/)
+- [大家好，我是m0NESY，今天我终于入驻B站啦！](http://www.movie.hkepx.cn/xiju/5113891.htm)
+- [新聊斋陆判睁眼太聊斋了](http://www.play.hengshemaoyi.cn/kongbu/6074356.htm)
+- [“004型航母”会成为全球史上最大战舰吗？](http://www.play.hengshemaoyi.cn/xiju/7952053.htm)
+- [男子将烟气吹进瓶中11天瓶内挂满油垢](http://www.movie.hkepx.cn/movie/9150107.htm)
+- [高层住宅未来怎么办](http://www.movie.hkepx.cn/movie/7359364.htm)
+- [考研英语](http://www.movie.hkepx.cn/xiju/0518845.htm)
+- [付鹏：高利率持续比加息更可怕](http://www.play.hengshemaoyi.cn/kongbu/9268198.htm)
+- [李斌：蔚来明年目标新增1000座换电站](http://www.play.hengshemaoyi.cn/kongbu/3268208.htm)
+- [单挑王](http://www.play.hengshemaoyi.cn/kongbu/0525872.htm)
+- [东北姑娘在杭州被冷哭](http://www.play.hengshemaoyi.cn/kongbu/3907054.htm)
+- [宋亚轩刘耀文又去滑雪了](http://www.daogukj.com/immmcdpl/)
+- [网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？](http://www.daogukj.com/cudoryjd/)
+- [社保最低缴费年限已满就不用缴费了吗](http://www.movie.hkepx.cn/xiju/5435793.htm)
+- [刘德华披露结婚日期](http://www.daogukj.com/7199504)
 - [路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？](http://www.movie.hkepx.cn/xiju/2980488.htm)
-- [马斯克称中国是竞争最激烈的市场](http://www.daogukj.com/6407743)
-- [如何评价Gemini Helium(氦)？](http://www.daogukj.com/2117875)
-- [如何评价 Anthropic 公司发布的编程语言 Rattle？](http://www.play.hengshemaoyi.cn/xiju/5776596.htm)
-- [奶奶不敢打扰儿媳睡觉孩子却没了](http://www.movie.hkepx.cn/movie/1934338.htm)
+- [3元一条差评搞垮60万小店](http://www.daogukj.com/6407743)
+- [5个辐射谣言别信](http://www.daogukj.com/2117875)
+- [朝鲜俄罗斯韩国同一天谴责日本](http://www.play.hengshemaoyi.cn/xiju/5776596.htm)
+- [茶卡盐湖边捡的盐能炒菜？不实](http://www.movie.hkepx.cn/movie/1934338.htm)
 - [复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？](http://www.play.hengshemaoyi.cn/xiju/5489202.htm)
-- [大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？](http://www.movie.hkepx.cn/xiju/8773959.htm)
-- [3元一条的差评拖垮60万小店](http://www.movie.hkepx.cn/xiju/0337841.htm)
-- [3元的差评拖垮60万的小店](http://www.movie.hkepx.cn/movie/9024789.htm)
-- [清华90后陈滢芳追随蔡磊三年](http://www.play.hengshemaoyi.cn/xiju/0811131.htm)
-- [女大学生泼咖啡 高校通报为何难服众](http://www.daogukj.com/9668698)
-- [2026男明星商务新增排行榜](http://www.play.hengshemaoyi.cn/xiju/2169319.htm)
+- [正常城市通勤，一个月400-500的油费，有必要换电车吗？](http://www.movie.hkepx.cn/xiju/8773959.htm)
+- [mj宇宙灭建国在主宇宙开启了新冒险](http://www.movie.hkepx.cn/xiju/0337841.htm)
+- [青稚单挑王晋级](http://www.movie.hkepx.cn/movie/9024789.htm)
+- [不通关……就永远无法逃离这场噩梦……](http://www.play.hengshemaoyi.cn/xiju/0811131.htm)
+- [男子醉酒落水 仰面漂在河上打起呼噜](http://www.daogukj.com/9668698)
+- [日本扩军备武威胁世界](http://www.play.hengshemaoyi.cn/xiju/2169319.htm)
 - [【独家】《凡人修仙传之慕兰之战》第29集【总第205集】](http://www.daogukj.com/3876959)
 
 </details>
 
 ## 原始来源
 
-- [张萌说白小纯是第一个响应出去玩的](https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E8%AF%B4%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%98%AF%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%93%8D%E5%BA%94%E5%87%BA%E5%8E%BB%E7%8E%A9%E7%9A%84)
+- [男子花10余万闪婚 两晚后新娘跑了](https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%8A%B110%E4%BD%99%E4%B8%87%E9%97%AA%E5%A9%9A+%E4%B8%A4%E6%99%9A%E5%90%8E%E6%96%B0%E5%A8%98%E8%B7%91%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 193cf15ff1258d9783c4 -->
+<!-- content-fingerprint: e0daa69a03ed2f567f2f -->
