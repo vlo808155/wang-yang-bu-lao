@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？
+# 受够了远程软件的会员限制，我花了146亿Token自己做了一个！8K、240帧、全部免费！
 
-> 来源：知乎热榜 · 排名：第 14 位 · 热度：139 万热度 · 分类：问答 · 更新：2026-12-23T11:19:44+08:00
+> 来源：哔哩哔哩热门 · 排名：第 14 位 · 热度：204326 · 分类：计算机技术 · 更新：2026-12-23T18:30:20+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？”位列第 14 位，公开热度指标为 139 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“受够了远程软件的会员限制，我花了146亿Token自己做了一个！8K、240帧、全部免费！”位列第 14 位，公开热度指标为 204326，榜单分类为“计算机技术”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月20日，有网友发视频称在辽宁沈阳一影院观看电影时，影厅内出现一股明显的脚臭味，该视频引发网友关注。 12月21日，王先生告诉记者，事发于20日下午1时30分左右，该网友称异味从影片开场后就一直存在，期间有观众向工作人员求助，影院一度暂停放映，但最终没有找到异味来源。由于异味始终没有消散，还有观众多次起身喊话，直到散场仍未解决。 随后记者就此事致电该影院，影院方面回应称，确实有此事，异味源头没有找到，但已经做了彻底清洁。 沈阳一影院观影时飘出脚臭味，电影一度暂停，观众喊话“把鞋穿上”，全场寻找来源直到散场仍未解决，影院回应：确有其事，已做彻底清洁_澎
+来源公开摘要显示：远程办公、远程写代码、远程打游戏，远程软件几乎成了我每天都要用的工具。 但想要更高的分辨率？开会员。 想要更高的帧率？开会员。 想要更多的功能？还是开会员。 而且大多数商业远程软件都是闭源的，自己的数据究竟是怎么传输的，也无从得知。 于是我决定，干脆自己做一个。 一个人，146 亿 Token，做出了这款远程软件——开源远控（OpenRemote）。 目前已经实现的功能： 🖥️ 六端互通：Windows、macOS、Linux、iOS、Android、Web 🎮 超高规格：最高 8K 分辨率、
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `计算机技术`
 
 ## 相关热点
 
-- [【BLG】Diable，菠萝来啦！](wen-gu-zhi-xin.md)
-- [智力垄断](ju-yi-fan-san.md)
-- [央媒：中日关系不存在什么政经分离](rong-hui-guan-tong.md)
-- [可爱的兔子为什么没能成为阿猫和阿狗那样的大众宠物？](ji-si-guang-yi.md)
+- [美国人口开始入不敷出](wen-gu-zhi-xin.md)
+- [被送戒瘾机构女孩有研究生](ju-yi-fan-san.md)
+- [A股地量行情再现](rong-hui-guan-tong.md)
+- [美国国会通过《2026 年出口管制现代化法案》，意味着什么？](ji-si-guang-yi.md)
 
 ## 站内推荐
 
-- [京东集团宣布向追觅科技注资，双方能从这笔交易中得到什么？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
-- [一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
-- [一颗只有韩国大小的陨石以三十分之一c的速度撞击东京，会怎么样，人类该怎么拦，如果是半个印度大小的呢？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
-- [“我想守护他们，仅此而已！”](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
-- [刘强东决定注资后 追觅安全了吗](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
+- [“陕北版孙小果”郭二娃被执行死刑](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
+- [女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
+- [刘德华的《恭喜发财》每年都能流行，本质原因是什么？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
+- [在进入羊村之前，一定要知道的事...](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
+- [尚气：我刚加入复联没多久，我已经发现三个问题了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [微光原创寓言·古埃及系列｜替法老疼的人](http://www.play.hengshemaoyi.cn/xiju/1488370.htm)
-- [这组数据太提气](http://www.movie.hkepx.cn/xiju/8142802.htm)
-- [人类首次完整回收轨道级火箭](http://www.daogukj.com/aifavzjo/)
-- [“我想守护他们，仅此而已！”](http://www.daogukj.com/prhgrxkc/)
-- [马拉多纳死亡案宣判：6名医护人员获刑](http://www.daogukj.com/xljpgpar/)
-- [追觅年入400亿为何陷入困境](http://www.play.hengshemaoyi.cn/kongbu/8269810.htm)
-- [徐刘蔚被“双开” 曾“硬刚王健林”](http://www.daogukj.com/1042234)
-- [为啥小孩会被叫做"吞金巨兽"，"行走的碎钞机"?](http://www.movie.hkepx.cn/movie/2017762.htm)
-- [又一老牌房企面临退市风险](http://www.play.hengshemaoyi.cn/kongbu/7305402.htm)
-- [一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？](http://www.movie.hkepx.cn/xiju/5372175.htm)
-- [英国人最爱聊的不再是天气了](http://www.play.hengshemaoyi.cn/xiju/1521285.htm)
-- [特朗普：以色列今后不再需要美国援助](http://www.play.hengshemaoyi.cn/kongbu/1443383.htm)
-- [评论员：印度跟中国比越比越心酸](http://www.play.hengshemaoyi.cn/xiju/8078591.htm)
-- [如果异种病毒入侵世界，十二星座决定你的专属变身 第一期 （中）](http://www.movie.hkepx.cn/xiju/0484360.htm)
-- [詹姆斯退出未来联赛保耐克合约](http://www.play.hengshemaoyi.cn/xiju/1936896.htm)
-- [刘德华的《恭喜发财》每年都能流行，本质原因是什么？](http://www.play.hengshemaoyi.cn/xiju/6024898.htm)
-- [巴西就9名中国公民遭迫害正式道歉](http://www.movie.hkepx.cn/xiju/5916403.htm)
-- [好莱坞传奇克林特·伊斯特伍德去世](http://www.daogukj.com/0571201)
-- [孟晚舟夫妇现身刘德华演唱会](http://www.daogukj.com/7986451)
-- [如何评价莫言将其作品《檀香刑》更名为《甲乙丙丁》？](http://www.movie.hkepx.cn/xiju/1894043.htm)
-- [女孩表演时滑板不见了 临场反应获赞](http://www.movie.hkepx.cn/xiju/0055682.htm)
-- [老外月付2000美金请中国监工](http://www.daogukj.com/4550083)
-- [我妈结婚那天【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/3796624.htm)
-- [为什么水渍干了总会留个圈？水：我画地为牢啊毕导](http://www.daogukj.com/6834869)
-- [京东集团宣布向追觅科技注资，双方能从这笔交易中得到什么？](http://www.movie.hkepx.cn/movie/6739229.htm)
-- [根本没有这样的复联😭【复联5平行宇宙】](http://www.play.hengshemaoyi.cn/xiju/0523690.htm)
-- [外资集体出手上海“扫楼”](http://www.movie.hkepx.cn/movie/5273281.htm)
-- [刘强东决定注资后 追觅安全了吗](http://www.daogukj.com/ikgdahbt/)
-- [唐尼被曝回归钢铁侠4](http://www.movie.hkepx.cn/xiju/8832891.htm)
-- [智力垄断](http://www.movie.hkepx.cn/movie/3703446.htm)
-- [31岁女子做游戏陪玩被父亲送戒瘾机构](http://www.play.hengshemaoyi.cn/kongbu/6710418.htm)
-- [追不上风的男人](http://www.movie.hkepx.cn/movie/3132728.htm)
-- [台南安倍铜像放山上区 刺客也姓山上](http://www.play.hengshemaoyi.cn/xiju/6644085.htm)
-- [‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？](http://www.movie.hkepx.cn/xiju/1400285.htm)
-- [一颗只有韩国大小的陨石以三十分之一c的速度撞击东京，会怎么样，人类该怎么拦，如果是半个印度大小的呢？](http://www.daogukj.com/7263483)
-- [张萌自曝得了10年激素依赖性皮炎](http://www.movie.hkepx.cn/movie/6845097.htm)
-- [大雪封山 主家请4架无人机抬棺材](http://www.daogukj.com/9868095)
-- [美国国会通过《2026 年出口管制现代化法案》，意味着什么？](http://www.play.hengshemaoyi.cn/kongbu/0966236.htm)
-- [“硬刚王健林”的厅官徐刘蔚被双开](http://www.play.hengshemaoyi.cn/kongbu/3775616.htm)
-- [NBA扩军：第31支球队将落户拉斯维加斯](http://www.play.hengshemaoyi.cn/xiju/3733431.htm)
-- [奏星还没找到整合包吗，奏星其实已经燃尽了](http://www.daogukj.com/rlltnmdf/)
-- [马嘉祺张子枫领衔主演我们生活在南京](http://www.movie.hkepx.cn/xiju/8555771.htm)
-- [“霍尔果斯数万车辆滞留”不实](http://www.play.hengshemaoyi.cn/xiju/2504578.htm)
-- [尚气：我刚加入复联没多久，我已经发现三个问题了](http://www.movie.hkepx.cn/xiju/9944540.htm)
-- [有这4个表现可能是胃寒](http://www.play.hengshemaoyi.cn/xiju/8146045.htm)
-- [交警怒吼“快走开” 10秒后车祸发生](http://www.play.hengshemaoyi.cn/xiju/7037654.htm)
-- [数说2026年身边新变化](http://www.movie.hkepx.cn/xiju/6811064.htm)
-- [男子路遇百余斤大蟒蛇连人带车摔倒](http://www.movie.hkepx.cn/movie/4901752.htm)
-- [特朗普：以色列不再需要美国援助](http://www.daogukj.com/3022991)
-- [NBA第31支球队落户拉斯维加斯](http://www.play.hengshemaoyi.cn/xiju/3299032.htm)
+- [电影里的菜都是真的吗？国宴大厨点评美食电影](http://www.play.hengshemaoyi.cn/xiju/1488370.htm)
+- [追寻天空](http://www.movie.hkepx.cn/xiju/8142802.htm)
+- [潘石屹妻子或最高补税70亿](http://www.daogukj.com/aifavzjo/)
+- [在进入羊村之前，一定要知道的事...](http://www.daogukj.com/prhgrxkc/)
+- [中国半导体行业协会：不要再抱幻想](http://www.daogukj.com/xljpgpar/)
+- [花少2和一年级不可能有母带了](http://www.play.hengshemaoyi.cn/kongbu/8269810.htm)
+- [税务部门为何公开点名潘张欣](http://www.daogukj.com/1042234)
+- [初中生用AI两个月做了一款种田经营游戏上架Steam，玩的人很少，请教优化方向与后续学习路径？](http://www.movie.hkepx.cn/movie/2017762.htm)
+- [黄景瑜说现发团最近在互相考古](http://www.play.hengshemaoyi.cn/kongbu/7305402.htm)
+- [女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？](http://www.movie.hkepx.cn/xiju/5372175.htm)
+- [《望父成龙》【年度动画巡礼】](http://www.play.hengshemaoyi.cn/xiju/1521285.htm)
+- [吴克群跪迎老兵骨灰何谈“膝盖软”](http://www.play.hengshemaoyi.cn/kongbu/1443383.htm)
+- [SOHO张欣或需补税22.5亿元](http://www.play.hengshemaoyi.cn/xiju/8078591.htm)
+- [从开服到现在，《洛克王国:世界》还能打吗?](http://www.movie.hkepx.cn/xiju/0484360.htm)
+- [李宇春辛芷蕾高叶倪妮综艺官宣](http://www.play.hengshemaoyi.cn/xiju/1936896.htm)
+- [潘石屹妻子被点名申报离岸信托个税，税务部门为何公开点名潘张欣等人？离岸信托如何运作，涉及哪些纳税规则？](http://www.play.hengshemaoyi.cn/xiju/6024898.htm)
+- [【独家】《三体短篇集：平行之境》第1集 一天【12月国创】](http://www.movie.hkepx.cn/xiju/5916403.htm)
+- [黎家盈谈在太空掉泪：流不出 越擦越多](http://www.daogukj.com/0571201)
+- [特朗普或否决输华芯片法案？中方回应](http://www.daogukj.com/7986451)
+- [一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？](http://www.movie.hkepx.cn/xiju/1894043.htm)
+- [学生课堂吃馒头被停课1个月 官方通报](http://www.movie.hkepx.cn/xiju/0055682.htm)
+- [张萌求医多年慢慢恢复原生脸](http://www.daogukj.com/4550083)
+- [上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？](http://www.play.hengshemaoyi.cn/xiju/3796624.htm)
+- [《万家一巷》第二回｜狮子坐头排](http://www.daogukj.com/6834869)
+- [“陕北版孙小果”郭二娃被执行死刑](http://www.movie.hkepx.cn/movie/6739229.htm)
+- [英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？](http://www.play.hengshemaoyi.cn/xiju/0523690.htm)
+- [强降温暴击 广东冷到地砖都翘起](http://www.movie.hkepx.cn/movie/5273281.htm)
+- [尚气：我刚加入复联没多久，我已经发现三个问题了](http://www.daogukj.com/ikgdahbt/)
+- [肖战全网告黑](http://www.movie.hkepx.cn/xiju/8832891.htm)
+- [被送戒瘾机构女孩有研究生](http://www.movie.hkepx.cn/movie/3703446.htm)
+- [潘石屹妻子潘张欣等5人被提醒报税](http://www.play.hengshemaoyi.cn/kongbu/6710418.htm)
+- [如何评价莫言将其作品《檀香刑》更名为《甲乙丙丁》？](http://www.movie.hkepx.cn/movie/3132728.htm)
+- [香港航天员在轨189天意味着什么](http://www.play.hengshemaoyi.cn/xiju/6644085.htm)
+- [我想徒步去西藏，不带一分钱，一路靠帮人干点活换口饭吃就行，然后通过写作，记录些沿途的风景人文，可行吗？](http://www.movie.hkepx.cn/xiju/1400285.htm)
+- [刘德华的《恭喜发财》每年都能流行，本质原因是什么？](http://www.daogukj.com/7263483)
+- [曝虞书欣不告张昊玥的原因](http://www.movie.hkepx.cn/movie/6845097.htm)
+- [油车这是怎么了](http://www.daogukj.com/9868095)
+- [外国网友送修 96GB 内存电脑，折腾四个月却因内存涨价只能重新配到 32GB，这样的售后合理吗？](http://www.play.hengshemaoyi.cn/kongbu/0966236.htm)
+- [巴航天员回地球后公开亮相](http://www.play.hengshemaoyi.cn/kongbu/3775616.htm)
+- [景区给洗手台加罩 只留两个洞伸手](http://www.play.hengshemaoyi.cn/xiju/3733431.htm)
+- [根本没有这样的复联😭【复联5平行宇宙】](http://www.daogukj.com/rlltnmdf/)
+- [外面世界AI到底发展成什么样子了](http://www.movie.hkepx.cn/xiju/8555771.htm)
+- [“三亚最低气温0℃”不实](http://www.play.hengshemaoyi.cn/xiju/2504578.htm)
+- [计时器游戏之时间感知盲猜比赛！](http://www.movie.hkepx.cn/xiju/9944540.htm)
+- [再不努力就只能开保时捷了](http://www.play.hengshemaoyi.cn/xiju/8146045.htm)
+- [胡衡华被双开](http://www.play.hengshemaoyi.cn/xiju/7037654.htm)
+- [热雪新疆e起来](http://www.movie.hkepx.cn/xiju/6811064.htm)
+- [高伟光看到保洁大叔说太像了](http://www.movie.hkepx.cn/movie/4901752.htm)
+- [业主举报黑榜物业街道办说管不了](http://www.daogukj.com/3022991)
+- [微博时尚盛典红毯](http://www.play.hengshemaoyi.cn/xiju/3299032.htm)
 
 </details>
 
 ## 原始来源
 
-- [沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？](https://www.zhihu.com/question/2118725537506124944)
+- [受够了远程软件的会员限制，我花了146亿Token自己做了一个！8K、240帧、全部免费！](https://b23.tv/BV1Z3SFzBEe7)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: b56584f9a12c96ddeb95 -->
+<!-- content-fingerprint: 531915a074bf60fb19bd -->
