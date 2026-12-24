@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 海外牛肉到底有多便宜
+# 杭州一女子冬天不开地暖，靠邻居家的热量也能维持17度室温，住在中间楼层真的能「蹭」到邻居家的地暖吗？
 
-> 来源：今日头条热榜 · 排名：第 14 位 · 热度：3247497 · 更新：2026-12-24T10:28:18+08:00
+> 来源：知乎热榜 · 排名：第 14 位 · 热度：305 万热度 · 分类：问答 · 更新：2026-12-24T17:13:50+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“海外牛肉到底有多便宜”位列第 14 位，公开热度指标为 3247497。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“杭州一女子冬天不开地暖，靠邻居家的热量也能维持17度室温，住在中间楼层真的能「蹭」到邻居家的地暖吗？”位列第 14 位，公开热度指标为 305 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：杭州的冬天，湿冷是钻进骨头里的。 今年入冬后，家住城东某精装小区的陈女士，却做了一个让朋友意外的决定：家里的地暖暂时不开，先靠邻居家的热量过冬。 “一开始只是试着关了几天，没想到室内并没有想象中那么冷。” 陈女士告诉记者，她家住在中间楼层，上下左右都有住户。每年一入冬，楼上邻居就会早早开启地暖，热量通过楼板和墙体向四周传递，再加上自家门窗密封尚可，室内温度能够维持在相对舒适的范围。 陈女士还专门用温度计测试。当室外温度约7℃时，即使室内不开任何取暖设备，室温也能保持在17℃左右。 △室外温度 受访者供图 △室内温度 受访者供图 “我们下班回到家，通常就换
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [杭州一女子冬天不开地暖，靠邻居家的热量也能维持17度室温，住在中间楼层真的能「蹭」到邻居家的地暖吗？](bo-wen-qiang-ji.md)
-- [「特别的一天」纪念录像2026](wen-gu-zhi-xin.md)
-- [持刀侵闯中国驻日使馆凶犯获刑18个月](ju-yi-fan-san.md)
-- [曾宥臻半夜发文](rong-hui-guan-tong.md)
+- [【独家】《三体短篇集：平行之境》第2集 火鸡科学家【12月国创】](bo-wen-qiang-ji.md)
+- [香港把“抓娃娃”列入博彩规管](wen-gu-zhi-xin.md)
+- [赵丽颖家小宣宝致歉说明](ju-yi-fan-san.md)
+- [美财长宣布中美关系前所未有说明啥](rong-hui-guan-tong.md)
 
 ## 站内推荐
 
-- [女子吐槽婆婆不听劝用洗衣机烘酸菜](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
-- [雷军称苹果三星华为都是科技巨头](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
-- [中国明星侧颜火到海外](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
-- [武契奇：我就是下一个被抓的](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
-- [上海回应网约车运力](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
+- [山西爆炸化工厂曾求助警方培训](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
+- [中方对村田晃大仅获缓刑强烈不满](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
+- [谭Sir回应账号接商单](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
+- [美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
+- [曝宝马 5 系国补后裸车 22.98 万，是真的吗？这种极限低价宣传是诚意还是噱头？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [别在厨房偷吃东西！但不吃你就会饿死！](http://www.play.hengshemaoyi.cn/xiju/7605701.htm)
-- [为什么DeepSeek Harness 热门插件DSH Go作者被Github封号？有解决办法吗？](http://www.daogukj.com/7763134)
-- [延长医保缴费年限 公众在担忧什么](http://www.movie.hkepx.cn/movie/9676418.htm)
-- [曾宥臻半夜发文](http://www.daogukj.com/glgoceuy/)
-- [赵丽颖破格申报](http://www.daogukj.com/orzdfsse/)
-- [航拍爆炸化工厂现场画面](http://www.play.hengshemaoyi.cn/xiju/8405399.htm)
-- [武契奇：我就是下一个被抓的](http://www.daogukj.com/eymflmzk/)
-- [佩丽卡...不是败犬...](http://www.play.hengshemaoyi.cn/kongbu/7715467.htm)
-- [刘德华演唱会唱嗨了忘记走位](http://www.movie.hkepx.cn/movie/6971182.htm)
-- [高鑫 老婆出差独居男人求生日记](http://www.movie.hkepx.cn/movie/4395855.htm)
-- [中国明星侧颜火到海外](http://www.daogukj.com/qotrqcnx/)
-- [《最后的无上至尊》01](http://www.movie.hkepx.cn/movie/3034740.htm)
-- [复联五观后感](http://www.play.hengshemaoyi.cn/xiju/2234210.htm)
-- [河南矿山老板回应辞退嫌母丑员工，称「从内心鄙视他」，如何看待此事？员工的私德该不该成为企业辞退的理由？](http://www.play.hengshemaoyi.cn/xiju/4074352.htm)
-- [就你小子叫胖虎啊？【AI MV大赛】](http://www.daogukj.com/6535873)
-- [赵丽颖正高职称公示期满](http://www.play.hengshemaoyi.cn/kongbu/0771677.htm)
-- [31岁女子做游戏陪玩被父亲送戒瘾机构，机构及父母或担何责？为何子女已成年，有些父母仍要干涉其人生？](http://www.play.hengshemaoyi.cn/xiju/3926740.htm)
+- [“duanju”在海外闯出自己的名字](http://www.play.hengshemaoyi.cn/xiju/7605701.htm)
+- [字节跳动23.32亿元上海再拿地，规划建筑面积超10万㎡，字节为何再布局上海？此番大动作释放哪些信号？](http://www.daogukj.com/7763134)
+- [如何在蝗灾中安全地吃蝗虫？](http://www.movie.hkepx.cn/movie/9676418.htm)
+- [美财长宣布中美关系前所未有说明啥](http://www.daogukj.com/glgoceuy/)
+- [涉7亿诈骗财务主管丈夫称是受害者](http://www.daogukj.com/orzdfsse/)
+- [追觅再获巨额贷款](http://www.play.hengshemaoyi.cn/xiju/8405399.htm)
+- [美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？](http://www.daogukj.com/eymflmzk/)
+- [鬼灭之刃·无限城篇 实弥VS黑死眸（3）](http://www.play.hengshemaoyi.cn/kongbu/7715467.htm)
+- [85花唯一二级演员](http://www.movie.hkepx.cn/movie/6971182.htm)
+- [爸爸刚还清贷款就突然走了](http://www.movie.hkepx.cn/movie/4395855.htm)
+- [谭Sir回应账号接商单](http://www.daogukj.com/qotrqcnx/)
+- [宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】](http://www.movie.hkepx.cn/movie/3034740.htm)
+- [年度最好笑！拦一群演员在台上折磨！声乐老师解析周深&群星《小美满+好运来》！](http://www.play.hengshemaoyi.cn/xiju/2234210.htm)
+- [腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？](http://www.play.hengshemaoyi.cn/xiju/4074352.htm)
+- [谭乔确诊抑郁症8年后近况](http://www.daogukj.com/6535873)
+- [天津警方介入幼儿园虐童事件](http://www.play.hengshemaoyi.cn/kongbu/0771677.htm)
+- [如果有一天外星人降临，我们人类装作也是刚入侵的外星生物，可能骗过他们吗？](http://www.play.hengshemaoyi.cn/xiju/3926740.htm)
 - [江苏一车辆高架飙车189km/h系谣言](http://www.play.hengshemaoyi.cn/kongbu/0629663.htm)
-- [雷军：中国手机市场竞争太离谱](http://www.movie.hkepx.cn/xiju/4618462.htm)
-- [华裔杂技演员「顶碗大妈」牛蓉入选奈史密斯篮球名人堂候选，她有什么故事，为何她能得到提名？](http://www.play.hengshemaoyi.cn/kongbu/4226628.htm)
-- [陕北「孙小果案」主犯郭二娃被执行死刑，这起历经数十年的案件有哪些值得关注的细节？如何避免类似事件重演？](http://www.play.hengshemaoyi.cn/xiju/1687476.htm)
-- [谢霆锋惊喜现身刘德华演唱会](http://www.daogukj.com/7225995)
-- [「特别的一天」纪念录像2026](http://www.movie.hkepx.cn/xiju/2047156.htm)
-- [女子吐槽婆婆不听劝用洗衣机烘酸菜](http://www.daogukj.com/9963303)
-- [持刀侵闯中国驻日使馆凶犯获刑18个月](http://www.play.hengshemaoyi.cn/kongbu/1215997.htm)
-- [【诡辩逻辑拆解】“人性是贪婪的，总有人会不知足”](http://www.daogukj.com/ybrclrlt/)
-- [刘国梁16岁女儿刘宇婕获女子欧巡全卡，她的高尔夫实力大概是什么水平，未来可能打职业吗？](http://www.play.hengshemaoyi.cn/xiju/1146323.htm)
-- [哭哭马已被羊羊羊包围](http://www.daogukj.com/0361450)
-- [月薪6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说“虚荣不会过日子”，我错了吗？](http://www.daogukj.com/2827507)
-- [《反向入侵》第一集](http://www.play.hengshemaoyi.cn/kongbu/4402417.htm)
-- [山西新绛化工厂有二次爆炸风险](http://www.movie.hkepx.cn/xiju/4072931.htm)
-- [电影里的菜都是真的吗？国宴大厨点评美食电影](http://www.movie.hkepx.cn/movie/5903663.htm)
-- [个头大的草莓都是催大的吗](http://www.daogukj.com/vhjggfrk/)
-- [当里昂救艾达时忍不住豪了一把！](http://www.play.hengshemaoyi.cn/kongbu/3924344.htm)
-- [中央气象台发布寒潮大风双预警](http://www.movie.hkepx.cn/movie/9473120.htm)
-- [「玲珑心愿」特别纪念PV](http://www.play.hengshemaoyi.cn/kongbu/1478965.htm)
-- [Claude智能体失控瞒报数月](http://www.daogukj.com/tfijfvel/)
-- [入冬后苹果手机也开始怕冷了](http://www.daogukj.com/dazlebgh/)
-- [武汉多所学校用AI改作业，十几分钟就能改完全班，准确率高达 90%，这种模式靠谱吗？能给老师减负吗？](http://www.play.hengshemaoyi.cn/kongbu/6412162.htm)
-- [广东人家里瓷砖被冻裂](http://www.play.hengshemaoyi.cn/kongbu/1040618.htm)
-- [前几年对琼瑶剧批评很多，为什么反琼瑶剧还不如琼瑶剧？](http://www.movie.hkepx.cn/xiju/5518395.htm)
-- [A股 芯片](http://www.play.hengshemaoyi.cn/kongbu/5070757.htm)
-- [金靖说张凌赫到最后还在帮她想办法](http://www.movie.hkepx.cn/movie/5067570.htm)
-- [高能同步辐射光源通过国家验收](http://www.movie.hkepx.cn/xiju/7472860.htm)
-- [事关你的钱袋子！年底这些事抓紧做](http://www.daogukj.com/wzbnsgim/)
-- [三位航天员分享返回地球吃的第一餐](http://www.movie.hkepx.cn/movie/6034324.htm)
-- [记者探访山西新绛化工厂爆炸现场](http://www.daogukj.com/skozyuih/)
-- [国民党内部针对2028提名分歧浮现](http://www.play.hengshemaoyi.cn/kongbu/7371955.htm)
-- [山西一化工厂爆炸致5失联1轻伤](http://www.play.hengshemaoyi.cn/kongbu/2749128.htm)
-- [山西运城新绛县一厂区发生爆炸，造成 5 人失联、1 人轻伤，目前情况怎么样？爆炸原因可能是什么？](http://www.play.hengshemaoyi.cn/xiju/7990952.htm)
+- [125名志愿军战斗姿势冻死在阵地](http://www.movie.hkepx.cn/xiju/4618462.htm)
+- [病名为爱](http://www.play.hengshemaoyi.cn/kongbu/4226628.htm)
+- [别在厨房偷吃东西！但不吃你就会饿死！](http://www.play.hengshemaoyi.cn/xiju/1687476.htm)
+- [如何评价全球主要电影市场复苏，唯有内地电影市场下滑超30%？](http://www.daogukj.com/7225995)
+- [香港把“抓娃娃”列入博彩规管](http://www.movie.hkepx.cn/xiju/2047156.htm)
+- [山西爆炸化工厂曾求助警方培训](http://www.daogukj.com/9963303)
+- [赵丽颖家小宣宝致歉说明](http://www.play.hengshemaoyi.cn/kongbu/1215997.htm)
+- [小鹏副董事长套现约7930万港元](http://www.daogukj.com/ybrclrlt/)
+- [京东上线追觅「历史最低价」年终清仓专题页，1300 个 SKU 库存待消化以缓解资金压力，怎么看？](http://www.play.hengshemaoyi.cn/xiju/1146323.htm)
+- [外交部回应村田晃大缓刑4年](http://www.daogukj.com/0361450)
+- [灭霸开播了【AI整活放映厅】](http://www.daogukj.com/2827507)
+- [SK集团会长离婚案落幕 须付前妻47亿](http://www.play.hengshemaoyi.cn/kongbu/4402417.htm)
+- [赵丽颖工作室：名字重叠是美好的误会](http://www.movie.hkepx.cn/xiju/4072931.htm)
+- [搞政变为什么不能砍预算？【奇葩小国54】](http://www.movie.hkepx.cn/movie/5903663.htm)
+- [许飞卖掉了写给厉娜的歌](http://www.daogukj.com/vhjggfrk/)
+- [电影里的菜都是真的吗？国宴大厨点评美食电影](http://www.play.hengshemaoyi.cn/kongbu/3924344.htm)
+- [为什么NBA有那么多录像分析师出身的主教练，而王仕鹏却认为「录像分析师当主教练纯胡闹」呢？](http://www.movie.hkepx.cn/movie/9473120.htm)
+- [2027羊年福字来啦！简单又好看，适合带孩子一起画。#新年福字 #羊年福字 #写福字](http://www.play.hengshemaoyi.cn/kongbu/1478965.htm)
+- [正午阳光](http://www.daogukj.com/tfijfvel/)
+- [黑尾酱疑似再婚了](http://www.daogukj.com/dazlebgh/)
+- [【特效向】新宿·终鸡之战](http://www.play.hengshemaoyi.cn/kongbu/6412162.htm)
+- [上海网约车平均接驾时长增28%](http://www.play.hengshemaoyi.cn/kongbu/1040618.htm)
+- [持续低温广东人仍坚持天天洗澡，这一习惯背后有哪些现实考量？](http://www.movie.hkepx.cn/xiju/5518395.htm)
+- [钱永刚谈父亲钱学森：出生脑子就好使](http://www.play.hengshemaoyi.cn/kongbu/5070757.htm)
+- [上海交通委回应打车变慢](http://www.movie.hkepx.cn/movie/5067570.htm)
+- [中国经济向新而行的“园区”答卷](http://www.movie.hkepx.cn/xiju/7472860.htm)
+- [一级演员赵丽颖：乌龙没影响到自己](http://www.daogukj.com/wzbnsgim/)
+- [OpenAI CEO警示AI部分能力已超人类](http://www.movie.hkepx.cn/movie/6034324.htm)
+- [中方回应持刀侵闯驻日使馆凶犯被判刑](http://www.daogukj.com/skozyuih/)
+- [月薪6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说“虚荣不会过日子”，我错了吗？](http://www.play.hengshemaoyi.cn/kongbu/7371955.htm)
+- [今晚调油价 系年内第8次下降](http://www.play.hengshemaoyi.cn/kongbu/2749128.htm)
+- [Anthropic 宣布将对人类实施知识禁运，如何看待这种限制知识传播的操作？](http://www.play.hengshemaoyi.cn/xiju/7990952.htm)
 
 </details>
 
 ## 原始来源
 
-- [海外牛肉到底有多便宜](https://www.toutiao.com/trending/7722526357644643903/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722526357644643903%22%2C%22hot_board_impr_id%22%3A%22202612241028176420A573F41A807BF44C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22)
+- [杭州一女子冬天不开地暖，靠邻居家的热量也能维持17度室温，住在中间楼层真的能「蹭」到邻居家的地暖吗？](https://www.zhihu.com/question/2118990289109115006)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: d665871f3110350178d3 -->
+<!-- content-fingerprint: 2a08257df15d1f120b2a -->
