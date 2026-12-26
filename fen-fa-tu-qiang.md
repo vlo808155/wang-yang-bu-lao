@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 李雪琴和刘浩存同框被网友形容一样瘦
+# 金晨 王楚然
 
-> 来源：今日头条热榜 · 排名：第 17 位 · 热度：1753354 · 分类：新事件上榜 · 更新：2026-12-26T08:41:07+08:00
+> 来源：微博热搜 · 排名：第 17 位 · 热度：249804 · 分类：艺人 · 更新：2026-12-26T14:41:07+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“李雪琴和刘浩存同框被网友形容一样瘦”位列第 17 位，公开热度指标为 1753354，榜单分类为“新事件上榜”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“金晨 王楚然”位列第 17 位，公开热度指标为 249804，榜单分类为“艺人”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯` `新事件上榜`
+`微博热搜` `实时热搜` `热点资讯` `艺人`
 
 ## 相关热点
 
-- [我国有没有希望将塔克拉玛干沙漠也完全消灭？](wang-yang-bu-lao.md)
-- [和Links徒步三天，拍出了影视飓风最长的一期](xuan-liang-ci-gu.md)
-- [北京移动将关闭境外来电短信接收功能](zao-bi-tou-guang.md)
-- [认不出张佳宁了](nang-ying-ying-xue.md)
+- [山东重回全国高铁第一省](wang-yang-bu-lao.md)
+- [目前你看过最夯的红果短剧是哪一部？](xuan-liang-ci-gu.md)
+- [【亚某爆料时间】【王昭君-梦江南】无双皮肤爆料来袭！霜雪风沙尽，一梦到江南](zao-bi-tou-guang.md)
+- [黄多多在妈妈的镜头下更漂亮了](nang-ying-ying-xue.md)
 
 ## 站内推荐
 
 - [3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/shi-quan-shi-mei.md)
-- [毛主席诞辰133周年 缅怀一代伟人](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
-- [下载养老APP可领高额养老金是谣言](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
-- [奥迪A3跌破10万](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
-- [新党副主席：统一进程正在进行时](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
+- [总在凌晨2-4点醒可能是身体在求救](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/fu-jing-qing-zui.md)
+- [2027是无春年不宜婚嫁？专家辟谣](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/hu-jia-hu-wei.md)
+- [只有辛芷蕾没有李宇春的微信](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/ju-yi-fan-san.md)
+- [安徽铜陵一企业发生火灾致4人死亡](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/bie-ju-jiang-xin.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [人类简史作者预言AI两种结局](http://www.movie.hkepx.cn/xiju/4248389.htm)
-- [刘德华演唱会第七场嘉宾是钟镇涛](http://www.daogukj.com/8479586)
-- [金晨曾回应庆余年2叶灵儿换角事件](http://www.movie.hkepx.cn/xiju/6912788.htm)
-- [女子体检发现肺结节未在意，两年后确诊肺癌且已失去手术机会，发现肺结节要注意什么？怎样避免转移扩散？](http://www.movie.hkepx.cn/movie/7872338.htm)
-- [周围是浓雾，两边是悬崖，中间是大众](http://www.play.hengshemaoyi.cn/xiju/9839884.htm)
-- [罗文姬女士85岁仍是韩剧一线](http://www.play.hengshemaoyi.cn/xiju/1600527.htm)
-- [中际旭创A股股价创年内新低](http://www.movie.hkepx.cn/movie/5531579.htm)
-- [寒潮最强时段来袭 多地气温创新低](http://www.daogukj.com/3390513)
+- [中国人均每年吃巧克力不到100克](http://www.movie.hkepx.cn/xiju/4248389.htm)
+- [22岁乡镇女教师厕所烧炭中毒身亡](http://www.daogukj.com/8479586)
+- [假如你的爸爸是观察者，你的妈妈是静听者](http://www.movie.hkepx.cn/xiju/6912788.htm)
+- [假如能带着无限额度的 GPT 6.3 Astra穿越回 2013 年，普通人能实现财富自由吗？](http://www.movie.hkepx.cn/movie/7872338.htm)
+- [演员周连生去世](http://www.play.hengshemaoyi.cn/xiju/9839884.htm)
+- [零下25℃停暖普京质问官员钱去哪了](http://www.play.hengshemaoyi.cn/xiju/1600527.htm)
+- [老伯去世后同居阿婆起诉分遗产被驳](http://www.movie.hkepx.cn/movie/5531579.htm)
+- [NBA首次父子对决](http://www.daogukj.com/3390513)
 - [3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】](http://www.daogukj.com/6886049)
-- [如何评价剧版《哈利·波特与魔法石》第一集《大难不死的男孩》？](http://www.movie.hkepx.cn/xiju/1482774.htm)
-- [误扔女友陪了20年的兔子](http://www.daogukj.com/9420831)
-- [唐斯降薪5600万提前与尼克斯续约，总合同为4年2.2亿，如何评价这笔续约？](http://www.play.hengshemaoyi.cn/kongbu/5724095.htm)
-- [NAND闪存价格暴跌](http://www.play.hengshemaoyi.cn/kongbu/1788236.htm)
-- [人民日报评上海打车新规](http://www.daogukj.com/5545756)
-- [新加坡一印度籍司机说想见外星人，驾驶大巴车横冲直撞，致 45 辆车受损，如何评价此事？](http://www.movie.hkepx.cn/movie/5270539.htm)
-- [“下载APP可领高额养老金”不实](http://www.daogukj.com/3116329)
-- [【原神】女皇变成两个了？！](http://www.play.hengshemaoyi.cn/xiju/9707342.htm)
-- [鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】](http://www.movie.hkepx.cn/xiju/0541259.htm)
-- [马天宇张萌居然没和好](http://www.movie.hkepx.cn/xiju/2275697.htm)
-- [下载养老APP可领高额养老金是谣言](http://www.play.hengshemaoyi.cn/xiju/6577034.htm)
-- [奥迪A3跌破10万](http://www.movie.hkepx.cn/xiju/4577281.htm)
-- [高铁半小时都市圈 要变了](http://www.movie.hkepx.cn/xiju/2665258.htm)
-- [SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？](http://www.daogukj.com/5555418)
-- [金价今年跌超16% 明年怎么走](http://www.play.hengshemaoyi.cn/xiju/3747188.htm)
-- [贴身衣物手洗干净还是机洗干净](http://www.daogukj.com/6942144)
-- [全国高中学龄人口2029年达峰](http://www.movie.hkepx.cn/movie/5277782.htm)
-- [这里是天堂吗](http://www.movie.hkepx.cn/movie/8593003.htm)
-- [女生担心被哥嫂吃绝户提前立遗嘱](http://www.daogukj.com/8549389)
-- [马斯克再度警告日本人口危机，「日本可能成地球上首个自然消失国家」会应验吗？](http://www.play.hengshemaoyi.cn/xiju/9116388.htm)
-- [麦当劳回应河南餐厅暂停营业](http://www.movie.hkepx.cn/movie/3709798.htm)
-- [王楚然直播氛围和金晨完全不一样](http://www.daogukj.com/bybxufrl/)
-- [文班圣诞夜爆砍41分 马刺力擒尼克斯](http://www.play.hengshemaoyi.cn/kongbu/3402530.htm)
-- [当搜打撤遇上无畏契约手游，会发生什么？](http://www.play.hengshemaoyi.cn/kongbu/9522548.htm)
-- [如何评价 GPT-Ada 协助构造出亚稳德西特真空？这是否挑战了沼泽地猜想？](http://www.daogukj.com/8485976)
-- [299元和2999元的羽绒服差在哪](http://www.movie.hkepx.cn/movie/7956729.htm)
-- [《旋转の餐厅》](http://www.daogukj.com/ipvwmaiv/)
-- [薛记红薯因韩国游客追捧突然走红，但国内消费者仍吐槽其价格偏高，为啥同一款产品在中韩消费者眼中评价不同？](http://www.play.hengshemaoyi.cn/kongbu/7538769.htm)
-- [中国不得不防！韩国已发出警报](http://www.movie.hkepx.cn/xiju/3982276.htm)
-- [Anthropic被曝「焚书」训练AI，在东亚收书超850吨，扫后即焚式训练会对人类文明造成什么伤害？](http://www.movie.hkepx.cn/xiju/0351825.htm)
-- [假如你的爸爸是观察者，你的妈妈是静听者](http://www.movie.hkepx.cn/movie/9051024.htm)
-- [中国乡村何以成为旅游范本](http://www.movie.hkepx.cn/movie/1479042.htm)
-- [黄健翔12月多次暗讽董路，董路直播回复「跟我多大仇」，如何看待此事？](http://www.movie.hkepx.cn/xiju/7703550.htm)
-- [重温伟人诗词感悟人民情怀](http://www.play.hengshemaoyi.cn/xiju/4193543.htm)
-- [广东游客在漠河露营过夜 警方劝阻](http://www.play.hengshemaoyi.cn/kongbu/0847996.htm)
-- [明年 国家的钱这样花](http://www.daogukj.com/jzemyffu/)
-- [和Links徒步三天，拍出了影视飓风最长的一期](http://www.movie.hkepx.cn/movie/7933914.htm)
-- [唐斯垫脚文班亚马](http://www.play.hengshemaoyi.cn/xiju/3481756.htm)
-- [【Spirit CS】谢谢你，zont1x](http://www.daogukj.com/0746616)
-- [北京移动将关闭境外来电短信接收功能](http://www.play.hengshemaoyi.cn/kongbu/7714631.htm)
-- [《复仇者联盟 5 毁灭之日》猎鹰看似送人头实则抢极品 ID，这一设计有哪些巧思？](http://www.movie.hkepx.cn/movie/4117269.htm)
+- [华谊要拍 AI电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI电影能救华谊吗？](http://www.movie.hkepx.cn/xiju/1482774.htm)
+- [女生担心被哥嫂吃绝户提前立遗嘱](http://www.daogukj.com/9420831)
+- [金饰价逼近1100元](http://www.play.hengshemaoyi.cn/kongbu/5724095.htm)
+- [郑合惠子任宥纶官宣恋情](http://www.play.hengshemaoyi.cn/kongbu/1788236.htm)
+- [怎么看华为论文用 GPT-6.3 从零开发 EDA 工具，14 组测试全部超越商业软件？](http://www.daogukj.com/5545756)
+- [PEL](http://www.movie.hkepx.cn/movie/5270539.htm)
+- [2627赛季NBA常规赛马刺 93:91 尼克斯，如何评价这场比赛？](http://www.daogukj.com/3116329)
+- [历史上美联储每轮加息周期，都是怎么结束的？](http://www.play.hengshemaoyi.cn/xiju/9707342.htm)
+- [【独家】《凡人修仙传之慕兰之战》第30集【总第206集】](http://www.movie.hkepx.cn/xiju/0541259.htm)
+- [俄乌圣诞节停火 前线乌军吐心声](http://www.movie.hkepx.cn/xiju/2275697.htm)
+- [2027是无春年不宜婚嫁？专家辟谣](http://www.play.hengshemaoyi.cn/xiju/6577034.htm)
+- [只有辛芷蕾没有李宇春的微信](http://www.movie.hkepx.cn/xiju/4577281.htm)
+- [乒超空座率近九成](http://www.movie.hkepx.cn/xiju/2665258.htm)
+- [《旋转の餐厅》](http://www.daogukj.com/5555418)
+- [被仅退款商家：平台问题最大](http://www.play.hengshemaoyi.cn/xiju/3747188.htm)
+- [当搜打撤遇上无畏契约手游，会发生什么？](http://www.daogukj.com/6942144)
+- [库洛竟想让二游玩家把战斗力用在游戏里！？｜《不完全燃烧》体验](http://www.movie.hkepx.cn/movie/5277782.htm)
+- [什么叫你拉着法国大使拍了个《大东北》？](http://www.movie.hkepx.cn/movie/8593003.htm)
+- [金主爱从雪坡滑下 金正恩笑容灿烂](http://www.daogukj.com/8549389)
+- [李雪琴和刘浩存同框被网友形容一样瘦](http://www.play.hengshemaoyi.cn/xiju/9116388.htm)
+- [史诗级农村大片！化形大妖大战农民！](http://www.movie.hkepx.cn/movie/3709798.htm)
+- [“祖国会记得我们，亲人会感激我们！"](http://www.daogukj.com/bybxufrl/)
+- [TES官宣369离队](http://www.play.hengshemaoyi.cn/kongbu/3402530.htm)
+- [中国最大补给舰开始海试有何意义](http://www.play.hengshemaoyi.cn/kongbu/9522548.htm)
+- [海底捞 金晨](http://www.daogukj.com/8485976)
+- [花3万多相亲被介绍负债4千万男子](http://www.movie.hkepx.cn/movie/7956729.htm)
+- [《蓝色星原：旅谣》剧情动画 | 予你星光](http://www.daogukj.com/ipvwmaiv/)
+- [侠客行](http://www.play.hengshemaoyi.cn/kongbu/7538769.htm)
+- [15 岁少年做 CT 后摔落身亡疑似造影剂过敏，涉事各方该承担哪些责任？](http://www.movie.hkepx.cn/xiju/3982276.htm)
+- [SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/0351825.htm)
+- [换个后视镜花了近6000元，为什么新能源车买得起修不起？](http://www.movie.hkepx.cn/movie/9051024.htm)
+- [麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？](http://www.movie.hkepx.cn/movie/1479042.htm)
+- [央视揭网络伪史论乱象](http://www.movie.hkepx.cn/xiju/7703550.htm)
+- [七旬夫妇4年投保889万元无力续缴](http://www.play.hengshemaoyi.cn/xiju/4193543.htm)
+- [特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？](http://www.play.hengshemaoyi.cn/kongbu/0847996.htm)
+- [2026这些突破振奋人心](http://www.daogukj.com/jzemyffu/)
+- [目前你看过最夯的红果短剧是哪一部？](http://www.movie.hkepx.cn/movie/7933914.htm)
+- [重温毛主席留下的传世名句](http://www.play.hengshemaoyi.cn/xiju/3481756.htm)
+- [22岁乡镇女教师厕所烧炭身亡](http://www.daogukj.com/0746616)
+- [【亚某爆料时间】【王昭君-梦江南】无双皮肤爆料来袭！霜雪风沙尽，一梦到江南](http://www.play.hengshemaoyi.cn/kongbu/7714631.htm)
+- [假如你和十万人一起剪头发【AI全民制作人】](http://www.movie.hkepx.cn/movie/4117269.htm)
 
 </details>
 
 ## 原始来源
 
-- [李雪琴和刘浩存同框被网友形容一样瘦](https://www.toutiao.com/trending/7723199711615713818/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723199711615713818%22%2C%22hot_board_impr_id%22%3A%22202612260841062B7FA884A7D747B70D00%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
+- [金晨 王楚然](https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%20%E7%8E%8B%E6%A5%9A%E7%84%B6)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: f7baa88b70342ce2aca3 -->
+<!-- content-fingerprint: b776475a34466b89be88 -->
