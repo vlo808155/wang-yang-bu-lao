@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# C罗呼吁各国领袖停止战争
+# 爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？
 
-> 来源：百度热搜 · 排名：第 14 位 · 热度：6476328 · 更新：2026-12-29T11:15:28+08:00
+> 来源：哔哩哔哩热门 · 排名：第 14 位 · 热度：509071 · 分类：财经商业 · 更新：2026-12-29T19:06:44+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“C罗呼吁各国领袖停止战争”位列第 14 位，公开热度指标为 6476328。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？”位列第 14 位，公开热度指标为 509071，榜单分类为“财经商业”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月28日，C罗在环球足球奖颁奖典礼上获颁“最伟大奖”，并呼吁各国领导人停止战争，希望2027年迎来和平。他表示，世界需要和平与有尊严的生活，并透露目前职业生涯已打进992球，距离千球纪录仅差8球。
+哔哩哔哩热门本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `财经商业`
 
 ## 相关热点
 
-- [内娱明星没工作真相](ju-yi-fan-san.md)
-- [邵永灵：内塔尼亚胡吃相难看](rong-hui-guan-tong.md)
-- [我一直很好奇，征服者康演员因官司问题被切割，那为什么漫威不招一个相似的演员继续拍康之王朝？](ji-si-guang-yi.md)
-- [‘人 类 统 一 不 爽 行 为’](qu-chang-bu-duan.md)
+- [美国袭击古巴后的24小时](ju-yi-fan-san.md)
+- [现在就出发](rong-hui-guan-tong.md)
+- [总台羊年春晚分会场发布](ji-si-guang-yi.md)
+- [专家们怎么知道断臂维纳斯雕像是维纳斯而不是其他女神，甚至连创作者都知道？](qu-chang-bu-duan.md)
 
 ## 站内推荐
 
-- [华山旅游集团为何负债 80 多亿？为什么华山索道净利率高达 43.4%，景区经营方却深陷债务压力？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
-- [番外篇：Lucius](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [老人收到写着自己名字的500万元存折](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [中央军委：坚决防止“带病当选”](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [蒙古国白灾为何逼得黄羊跨国逃命](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [怎么看待 AI 公司创始人黄斌香港酒店坠楼身亡，生前疑投资亏损 1 亿港元?](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
+- [老公没和我商量就给他爸买个新手机，还跟他爸说是我让买的，让我博个好名声，我该怎么看待和处理这件事？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
+- [米村拌饭员工疑似深夜被罚站，品牌最初称系店长沟通工作，后致歉并安排员工带薪休息一周，如何看待这一处理？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [快住手，武侠根本不是这样的……](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [宁波地铁发生爆炸？官方辟谣](http://www.movie.hkepx.cn/movie/2076571.htm)
-- [如何评价德国数字化和国家现代化部长称，AI冲击下年轻人可从事手工业？](http://www.play.hengshemaoyi.cn/xiju/0493031.htm)
-- [老人卖牛分别前红了眼眶](http://www.movie.hkepx.cn/xiju/6447727.htm)
-- [油车降多少你才会弃电选油](http://www.play.hengshemaoyi.cn/kongbu/0765888.htm)
-- [120秒听见中国向上的力量](http://www.daogukj.com/ujykjkqc/)
-- [伞兵 罚款](http://www.play.hengshemaoyi.cn/xiju/7125638.htm)
-- [利维坦：一场跨越十四年的深海重逢](http://www.daogukj.com/ddnluzup/)
-- [米切尔穿裆过人突破上篮](http://www.daogukj.com/drzpzlze/)
-- [人民日报评某些演员不对词不走戏](http://www.daogukj.com/eoyvlftc/)
-- [老公没和我商量就给他爸买个新手机，还跟他爸说是我让买的，让我博个好名声，我该怎么看待和处理这件事？](http://www.movie.hkepx.cn/movie/2817254.htm)
-- [一组数据感知中国经济发展活力](http://www.play.hengshemaoyi.cn/xiju/8069943.htm)
-- [《医闹失败》](http://www.daogukj.com/czfcxwdu/)
-- [首个年销量过百万新势力车企诞生](http://www.movie.hkepx.cn/movie/0850868.htm)
-- [高鑫家庭条件真的尔豪本豪](http://www.play.hengshemaoyi.cn/kongbu/9561535.htm)
-- [中方强烈谴责美对古巴动武](http://www.daogukj.com/1729617)
-- [C罗呼吁世界各国停止战争](http://www.daogukj.com/3324715)
-- [22 岁女生将自己患糖尿病、痛风等归咎于「碎片化信息」，她的复盘中有哪些医学误区？](http://www.daogukj.com/ikrqrqaw/)
-- [国力上升期的中国，为什么反而更“不用”武力？](http://www.movie.hkepx.cn/xiju/0635899.htm)
-- [小球以任意角度抛出，均会垂直碰到下方容器，容器的形状应该是什么样?](http://www.play.hengshemaoyi.cn/kongbu/8841363.htm)
-- [我一直很好奇，征服者康演员因官司问题被切割，那为什么漫威不招一个相似的演员继续拍康之王朝？](http://www.daogukj.com/7019911)
-- [王楚钦魏桥年会大合照](http://www.movie.hkepx.cn/xiju/1596108.htm)
-- [守牢安全底线 激发市场活力](http://www.play.hengshemaoyi.cn/kongbu/5912571.htm)
-- [中国公民遭枪击身亡 中使馆回应](http://www.movie.hkepx.cn/xiju/0929704.htm)
-- [现代版西游记师徒职场取经路](http://www.play.hengshemaoyi.cn/kongbu/0586092.htm)
-- [换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026](http://www.movie.hkepx.cn/movie/7064741.htm)
-- [日本一女议员穿内衣拍照引争议](http://www.daogukj.com/svpdmhti/)
-- [《万家一巷》第四回 ｜就送到门口](http://www.daogukj.com/dzqrudro/)
-- [如何评价比亚迪在闪充速度排行榜中排名垫底？](http://www.movie.hkepx.cn/movie/0598553.htm)
-- [古巴国家主席身着军装走上街头抗议](http://www.play.hengshemaoyi.cn/xiju/0980026.htm)
-- [又有人押中了美军空袭古巴](http://www.movie.hkepx.cn/movie/5524311.htm)
-- [古特雷斯谴责美国对古巴动武](http://www.movie.hkepx.cn/movie/8815129.htm)
-- [孙浩自曝被他人降价截胡角色](http://www.movie.hkepx.cn/movie/4122960.htm)
-- [我把千问大小姐做到了MC里](http://www.play.hengshemaoyi.cn/xiju/4897818.htm)
-- [李飞 马东](http://www.movie.hkepx.cn/movie/7903800.htm)
-- [灭霸，你无法回去，也没人会再叫你扎啤](http://www.movie.hkepx.cn/xiju/7617687.htm)
-- [普京确认俄导弹误入芬兰](http://www.movie.hkepx.cn/movie/6382391.htm)
-- [杨超越董思成跨年彩排好甜](http://www.daogukj.com/4658626)
-- [宁波地铁发生爆炸？谣言](http://www.play.hengshemaoyi.cn/kongbu/9068031.htm)
-- [美国为何要打击古巴？](http://www.movie.hkepx.cn/movie/5184280.htm)
-- [A股地量见地价](http://www.daogukj.com/hvftglso/)
-- [多地宣布结婚发钱了](http://www.daogukj.com/tzodbjjw/)
-- [飞马事变](http://www.daogukj.com/9005314)
-- [数千古巴民众在美国大使馆附近游行](http://www.movie.hkepx.cn/movie/6639660.htm)
-- [古巴否认与美国进行任何谈判，宣布与美方断交，本场记者会还有哪些信息值得关注？](http://www.play.hengshemaoyi.cn/xiju/5390600.htm)
-- [演员袁某某偷税致新剧无法上映](http://www.daogukj.com/5710918)
-- [中央军委：坚决防止“带病当选”](http://www.play.hengshemaoyi.cn/kongbu/9804131.htm)
-- [‘人 类 统 一 不 爽 行 为’](http://www.play.hengshemaoyi.cn/kongbu/9936636.htm)
-- [特朗普这条短信令美国反华分子破防](http://www.movie.hkepx.cn/movie/1112201.htm)
-- [既然宇宙在膨胀，那么是不是所有东西（包括人的高度）都在膨胀？只是我们的“尺子”也随着宇宙膨胀而变大？](http://www.daogukj.com/4063728)
-- [内娱明星没工作真相](http://www.movie.hkepx.cn/movie/3217282.htm)
+- [【苏星河】一个国产软件里，究竟塞了多少功能？](http://www.movie.hkepx.cn/movie/2076571.htm)
+- [张馨予自曝患松子口综合症](http://www.play.hengshemaoyi.cn/xiju/0493031.htm)
+- [东方卫视调侃肖战](http://www.movie.hkepx.cn/xiju/6447727.htm)
+- [千元手机近乎消失](http://www.play.hengshemaoyi.cn/kongbu/0765888.htm)
+- [一张防贫网兜住千家万户的好日子](http://www.daogukj.com/ujykjkqc/)
+- [一次换证发现“世界上另一个自己”](http://www.play.hengshemaoyi.cn/xiju/7125638.htm)
+- [Молчание](http://www.daogukj.com/ddnluzup/)
+- [青稚上场白小纯换下](http://www.daogukj.com/drzpzlze/)
+- [假如耄耋每次哈气智力翻倍](http://www.daogukj.com/eoyvlftc/)
+- [美国打古巴的代价是什么](http://www.movie.hkepx.cn/movie/2817254.htm)
+- [今年这些民生政策直达家门口](http://www.play.hengshemaoyi.cn/xiju/8069943.htm)
+- [J·K·罗琳大赞剧版斯内普，称其会和电影版一样成为经典角色，你认同吗？帕帕·厄希度在剧中表现如何？](http://www.daogukj.com/czfcxwdu/)
+- [《医闹失败》](http://www.movie.hkepx.cn/movie/0850868.htm)
+- [辟谣宣传“笃学求实”点亮学子慧眼](http://www.play.hengshemaoyi.cn/kongbu/9561535.htm)
+- [DeepSeek崩了](http://www.daogukj.com/1729617)
+- [2027春晚分会场发布](http://www.daogukj.com/3324715)
+- [美国为什么要这个时间打击古巴？能从古巴获得什么收益？](http://www.daogukj.com/ikrqrqaw/)
+- [孙楠早年走穴为省钱睡大街](http://www.movie.hkepx.cn/xiju/0635899.htm)
+- [双腿出现这4个症状可能是心梗找上门](http://www.play.hengshemaoyi.cn/kongbu/8841363.htm)
+- [总台羊年春晚分会场发布](http://www.daogukj.com/7019911)
+- [郑渊洁自责让许飞蒙受长达15年冤屈](http://www.movie.hkepx.cn/xiju/1596108.htm)
+- [这一年那些令人感动的“重逢”](http://www.play.hengshemaoyi.cn/kongbu/5912571.htm)
+- [华山旅游集团为何负债 80 多亿？为什么华山索道净利率高达 43.4%，景区经营方却深陷债务压力？](http://www.movie.hkepx.cn/xiju/0929704.htm)
+- [致 成 为 神 人 的 你](http://www.play.hengshemaoyi.cn/kongbu/0586092.htm)
+- [如何评价黄轩、刘浩存主演的电视剧《美顺与长生》？](http://www.movie.hkepx.cn/movie/7064741.htm)
+- [‘人 类 统 一 不 爽 行 为’](http://www.daogukj.com/svpdmhti/)
+- [摩尔线程创始人称中美AI算力1:7](http://www.daogukj.com/dzqrudro/)
+- [王毅：让南海成为和平之海友谊之海](http://www.movie.hkepx.cn/movie/0598553.htm)
+- [古巴驻华大使：由衷感谢中国](http://www.play.hengshemaoyi.cn/xiju/0980026.htm)
+- ["什么工作，八岁就退休？！"😭🙏 明日方舟沟女地](http://www.movie.hkepx.cn/movie/5524311.htm)
+- [“南大碎尸案”被害人亲属发声](http://www.movie.hkepx.cn/movie/8815129.htm)
+- [北面3398元露脐羽绒服卖断货](http://www.movie.hkepx.cn/movie/4122960.htm)
+- [7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？](http://www.play.hengshemaoyi.cn/xiju/4897818.htm)
+- [童年国漫大乱斗【年度动画巡礼】](http://www.movie.hkepx.cn/movie/7903800.htm)
+- [为什么很少有人考虑台式电脑费不费电？](http://www.movie.hkepx.cn/xiju/7617687.htm)
+- [中方：美方应立即停止对古巴军事行动](http://www.movie.hkepx.cn/movie/6382391.htm)
+- [长短剧、AI漫剧集体瞄上聊斋](http://www.daogukj.com/4658626)
+- [天霸](http://www.play.hengshemaoyi.cn/kongbu/9068031.htm)
+- [人民日报评李乃文批一些演员不如AI](http://www.movie.hkepx.cn/movie/5184280.htm)
+- [冯远征回应卸任北京人艺院长](http://www.daogukj.com/hvftglso/)
+- [白小纯听到青稚名字巨反应](http://www.daogukj.com/tzodbjjw/)
+- [谭秦东被取保候审后鸿茅药酒曾致歉](http://www.daogukj.com/9005314)
+- [央视披露陈楚生被“开盒”案细节](http://www.movie.hkepx.cn/movie/6639660.htm)
+- [中戏演员王大卫转行送外卖](http://www.play.hengshemaoyi.cn/xiju/5390600.htm)
+- [【模组预告】什么叫万丈高楼平地起？！！](http://www.daogukj.com/5710918)
+- [这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO](http://www.play.hengshemaoyi.cn/kongbu/9804131.htm)
+- [专家们怎么知道断臂维纳斯雕像是维纳斯而不是其他女神，甚至连创作者都知道？](http://www.play.hengshemaoyi.cn/kongbu/9936636.htm)
+- [受贿1.96亿余元 倪强被判死缓](http://www.movie.hkepx.cn/movie/1112201.htm)
+- [黄金或成最令人失望的投资产品](http://www.daogukj.com/4063728)
+- [美国袭击古巴后的24小时](http://www.movie.hkepx.cn/movie/3217282.htm)
 
 </details>
 
 ## 原始来源
 
-- [C罗呼吁各国领袖停止战争](https://www.baidu.com/s?wd=C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89&sa=fyb_news&rsv_dl=fyb_news)
+- [爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？](https://b23.tv/BV1qb1fz4EvQ)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 6b728a6a4558a622d0aa -->
+<!-- content-fingerprint: ce62729f80cd0b8492af -->
