@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 3c
+# 咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】
 
-> 来源：微博热搜 · 排名：第 16 位 · 热度：47737 · 分类：数码 · 更新：2027-01-02T06:53:45+08:00
+> 来源：哔哩哔哩热门 · 排名：第 16 位 · 热度：2582517 · 分类：搞笑 · 更新：2027-01-02T10:58:14+08:00
 
 ## 热点正文
 
-根据微博热搜当前公开榜单，“3c”位列第 16 位，公开热度指标为 47737，榜单分类为“数码”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】”位列第 16 位，公开热度指标为 2582517，榜单分类为“搞笑”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：毕竟灰太狼二十多年没吃着过羊了，这假请长了显得不尊重人家的历史战绩。 祝大家新年快乐！羊年大吉！！
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`微博热搜` `实时热搜` `热点资讯` `数码`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `搞笑`
 
 ## 相关热点
 
-- [专家：美方“弃台”路线越来越清晰](chi-zhi-yi-heng.md)
-- [怎么看待OpenAI宣称证伪了宇宙监督猜想？](jian-ren-bu-ba.md)
-- [《真正の信息位》](zi-qiang-bu-xi.md)
-- [两名中国游客在尼泊尔落水 1人溺亡](fen-fa-tu-qiang.md)
+- [以色列正评估伊朗最高领袖是否死亡](chi-zhi-yi-heng.md)
+- [张凌赫选择吴昕没选金靖一整个崩溃](jian-ren-bu-ba.md)
+- [为什么草原只长草不长树呢？为什么会出现这种情况？](zi-qiang-bu-xi.md)
+- [【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】](fen-fa-tu-qiang.md)
 
 ## 站内推荐
 
-- [漠河-44.2℃极寒天气现云海奇观](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
-- [中方：深切哀悼 将向秘鲁提供紧急援助](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
-- [2027首个生娃红包：无痛分娩全国报销](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
-- [肖战听labubu唱歌笑了](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
-- [关晓彤晒王牌家族合照](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
+- [国补退出后部分手机降价千元](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
+- [美军对伊朗使用炸弹之母](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
+- [睡觉并非越早越好](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
+- [如何评价追光最新水浒题材动画电影《林冲：风雪山神庙》？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
+- [沈腾贾玲一出现瞬间破防](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [贾玲隔两三天才回刘德华微信](http://www.movie.hkepx.cn/xiju/7278435.htm)
-- [2027年看病报销有这些新变化](http://www.daogukj.com/eaozjceu/)
-- [异世界食鉴【海獭篇】](http://www.daogukj.com/xtfvegvn/)
-- [3.5亿台iPhone或面临威胁](http://www.play.hengshemaoyi.cn/xiju/5430767.htm)
-- [大学生对着楼下开强光手电 全网点赞](http://www.daogukj.com/fkuewdzb/)
-- [老师是如何一眼看出学生的作业是在抄答案？](http://www.movie.hkepx.cn/xiju/4307844.htm)
-- [【完整版】2027年天安门广场第一场升国旗仪式](http://www.daogukj.com/8791893)
-- [【4K 60帧】怪盗团发来预告信！希林娜依·高唱响《女神异闻录5》经典战歌《Life Will Change》【2026B站跨年晚会单品】](http://www.play.hengshemaoyi.cn/kongbu/6714538.htm)
-- [邓超拄拐现身上海](http://www.play.hengshemaoyi.cn/kongbu/1137755.htm)
-- [怎么看待OpenAI宣称证伪了宇宙监督猜想？](http://www.daogukj.com/2165140)
-- [《芳名三九》女主靠双手挣出30年人生](http://www.play.hengshemaoyi.cn/xiju/2994585.htm)
-- [替法老疼的人，是怎么做出来的？设计思路分享](http://www.movie.hkepx.cn/xiju/1440611.htm)
-- [漠河-44.2℃极寒天气现云海奇观](http://www.play.hengshemaoyi.cn/xiju/4671431.htm)
-- [千夏与哲的雪天奔现？？？](http://www.play.hengshemaoyi.cn/kongbu/5974346.htm)
-- [每一步都凝结着大家辛勤的付出](http://www.daogukj.com/9837121)
-- [庞统不死，刘备能否恢复汉室?](http://www.movie.hkepx.cn/movie/5334415.htm)
-- [多个景区宣布对这些游客免费开放](http://www.play.hengshemaoyi.cn/xiju/0582714.htm)
-- [日本东京一金店新年首日被抢](http://www.movie.hkepx.cn/movie/2391374.htm)
-- [肖战听labubu唱歌笑了](http://www.movie.hkepx.cn/movie/4276791.htm)
-- [邓超瘸了](http://www.play.hengshemaoyi.cn/xiju/5088078.htm)
-- [中方：深切哀悼 将向秘鲁提供紧急援助](http://www.daogukj.com/6612016)
-- [曝张元英晒荞麦面照在金泰亨家里](http://www.movie.hkepx.cn/movie/4045624.htm)
-- [青岛保时捷女销售连夺4年全国销冠](http://www.daogukj.com/9217972)
-- [满怀热爱期许 追逐荣光梦想](http://www.daogukj.com/eecjrkxr/)
-- [睡觉并非越早越好](http://www.movie.hkepx.cn/xiju/0864553.htm)
-- [为什么很多真品瓷器上印有“大明康熙年制“？](http://www.play.hengshemaoyi.cn/xiju/2640348.htm)
-- [羊蹄美甲爆火 但指甲可能“吃不消”](http://www.play.hengshemaoyi.cn/xiju/0647718.htm)
-- [原主人否认虐待「宫百万」，称「保护组织负责人经常撒谎」，双方各执一词，真相究竟如何？你相信哪一方说辞？](http://www.daogukj.com/chnejvmg/)
-- [赵丽颖带儿子去香港迪士尼游玩](http://www.play.hengshemaoyi.cn/xiju/7334622.htm)
-- [《主播给我剪个3小时的CF过年看》](http://www.daogukj.com/dmyshqkp/)
-- [什刹海爆火 游客安心把行李放过道](http://www.daogukj.com/hxjdxwxy/)
-- [高铁G改T对限高人员有何影响](http://www.play.hengshemaoyi.cn/xiju/7976211.htm)
-- [周深演唱会获得吉尼斯世界纪录](http://www.movie.hkepx.cn/movie/5093289.htm)
-- [女子怀孕36周做一大桌菜老公夸厉害](http://www.play.hengshemaoyi.cn/kongbu/0494276.htm)
-- [【石流龙无伤宿傩】你这家伙……也太过甜美了吧！！！【B站AI创造公开赛】](http://www.movie.hkepx.cn/movie/7746903.htm)
-- [中国最高薪本科专业已易主](http://www.play.hengshemaoyi.cn/xiju/4517537.htm)
-- [“不倒翁小姐姐”正式演出 年薪50万](http://www.play.hengshemaoyi.cn/xiju/9284223.htm)
-- [关晓彤晒王牌家族合照](http://www.daogukj.com/2551047)
-- [国际乒联主席两次点名孙颖莎](http://www.daogukj.com/7700423)
-- [新年启新程 开篇先清朗](http://www.daogukj.com/0062100)
-- [国足终于不是养老院了](http://www.play.hengshemaoyi.cn/kongbu/6497349.htm)
-- [特朗普称不排除向古巴派遣地面部队](http://www.play.hengshemaoyi.cn/kongbu/6978530.htm)
-- [安徽卫视跨年主持人演员观众都是AI](http://www.daogukj.com/qzcflnda/)
-- [《芳名三九》口碑井喷](http://www.movie.hkepx.cn/movie/1098440.htm)
-- [两名中国游客在尼泊尔落水 1人溺亡](http://www.play.hengshemaoyi.cn/kongbu/7791055.htm)
-- [活明白的人开始松弛过年了](http://www.daogukj.com/2428628)
-- [羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？](http://www.daogukj.com/uftxwefl/)
-- [造车新势力晒2026年成绩单](http://www.movie.hkepx.cn/movie/6056833.htm)
-- [车厘子价格走低口感却被吐槽](http://www.play.hengshemaoyi.cn/xiju/9713596.htm)
-- [贺兰山“睡佛”现日照金山](http://www.play.hengshemaoyi.cn/xiju/1071411.htm)
+- [伊朗向以色列发射超30枚弹道导弹](http://www.movie.hkepx.cn/xiju/7278435.htm)
+- [本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？](http://www.daogukj.com/eaozjceu/)
+- [中国将继续加大对古巴帮扶](http://www.daogukj.com/xtfvegvn/)
+- [一夜之间伊朗发生了什么](http://www.play.hengshemaoyi.cn/xiju/5430767.htm)
+- [美国对伊朗发动大规模空袭](http://www.daogukj.com/fkuewdzb/)
+- [不倒翁小姐姐50万年薪入职新景区](http://www.movie.hkepx.cn/xiju/4307844.htm)
+- [特朗普下令对伊朗发动大规模空袭](http://www.daogukj.com/8791893)
+- [贝儿 张家齐](http://www.play.hengshemaoyi.cn/kongbu/6714538.htm)
+- [怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？](http://www.play.hengshemaoyi.cn/kongbu/1137755.htm)
+- [张凌赫选择吴昕没选金靖一整个崩溃](http://www.daogukj.com/2165140)
+- [美以袭击目标包括多名伊朗高官住宅](http://www.play.hengshemaoyi.cn/xiju/2994585.htm)
+- [贾玲自曝忘回刘德华微信](http://www.movie.hkepx.cn/xiju/1440611.htm)
+- [国补退出后部分手机降价千元](http://www.play.hengshemaoyi.cn/xiju/4671431.htm)
+- [D社曝朴宝英孔明恋爱](http://www.play.hengshemaoyi.cn/kongbu/5974346.htm)
+- [迎新文旅热力全开](http://www.daogukj.com/9837121)
+- [以色列试图刺杀伊朗最高领袖](http://www.movie.hkepx.cn/movie/5334415.htm)
+- [美军打击伊朗镐山](http://www.play.hengshemaoyi.cn/xiju/0582714.htm)
+- [鉴于ChatGPT频繁重置，这是否意味着算力成本已大幅降低？](http://www.movie.hkepx.cn/movie/2391374.htm)
+- [如何评价追光最新水浒题材动画电影《林冲：风雪山神庙》？](http://www.movie.hkepx.cn/movie/4276791.htm)
+- [古驰母公司开云集团 2025 年销毁 15.7 万件奢侈品，为何宁愿销毁也不打折售卖？](http://www.play.hengshemaoyi.cn/xiju/5088078.htm)
+- [美军对伊朗使用炸弹之母](http://www.daogukj.com/6612016)
+- [伊朗最高领袖位于马什哈德的地堡遭袭](http://www.movie.hkepx.cn/movie/4045624.htm)
+- [你能在最后一刀前猜出来吗？](http://www.daogukj.com/9217972)
+- [美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？](http://www.daogukj.com/eecjrkxr/)
+- [国足终于不是养老院了](http://www.movie.hkepx.cn/xiju/0864553.htm)
+- [替法老疼的人，是怎么做出来的？设计思路分享](http://www.play.hengshemaoyi.cn/xiju/2640348.htm)
+- [特朗普称尚无法确认伊朗最高领袖生死](http://www.play.hengshemaoyi.cn/xiju/0647718.htm)
+- [替奶蛙唐的人【鬼畜星探】](http://www.daogukj.com/chnejvmg/)
+- [普通人生活存档指南](http://www.play.hengshemaoyi.cn/xiju/7334622.htm)
+- [国产大飞机C929有新消息](http://www.daogukj.com/dmyshqkp/)
+- [沈腾贾玲把岳云鹏的发际线泼出黑汤](http://www.daogukj.com/hxjdxwxy/)
+- [羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？](http://www.play.hengshemaoyi.cn/xiju/7976211.htm)
+- [黄轩演“傻子”一秒入傻](http://www.movie.hkepx.cn/movie/5093289.htm)
+- [原主人否认虐待「宫百万」，称「保护组织负责人经常撒谎」，双方各执一词，真相究竟如何？你相信哪一方说辞？](http://www.play.hengshemaoyi.cn/kongbu/0494276.htm)
+- [美民主党领袖称将全力制约特朗普](http://www.movie.hkepx.cn/movie/7746903.htm)
+- [消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？](http://www.play.hengshemaoyi.cn/xiju/4517537.htm)
+- [马天宇提着张萌的裙子入场这段好绝](http://www.play.hengshemaoyi.cn/xiju/9284223.htm)
+- [沈腾贾玲一出现瞬间破防](http://www.daogukj.com/2551047)
+- [羿气风发啊，溪](http://www.daogukj.com/7700423)
+- [迪拜传出巨大爆炸声](http://www.daogukj.com/0062100)
+- [为什么很多真品瓷器上印有“大明康熙年制“？](http://www.play.hengshemaoyi.cn/kongbu/6497349.htm)
+- [爸爸去哪儿杨阳洋官宣恋情](http://www.play.hengshemaoyi.cn/kongbu/6978530.htm)
+- [以正在评估穆杰塔巴是否死亡](http://www.daogukj.com/qzcflnda/)
+- [心疼陈都灵](http://www.movie.hkepx.cn/movie/1098440.htm)
+- [【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】](http://www.play.hengshemaoyi.cn/kongbu/7791055.htm)
+- [伊朗伊玛目霍梅尼国际机场全面停飞](http://www.daogukj.com/2428628)
+- [美军战机从航母上起飞 空袭伊朗](http://www.daogukj.com/uftxwefl/)
+- [邓超回应“舞台疯了”](http://www.movie.hkepx.cn/movie/6056833.htm)
+- [特朗普证实袭击伊朗：规模实属罕见](http://www.play.hengshemaoyi.cn/xiju/9713596.htm)
+- [沈腾贾玲疯了](http://www.play.hengshemaoyi.cn/xiju/1071411.htm)
 
 </details>
 
 ## 原始来源
 
-- [3c](https://s.weibo.com/weibo?q=3c)
+- [咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】](https://b23.tv/BV1GM2tzeECa)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: d8cb51438b8748b26912 -->
+<!-- content-fingerprint: fcadb18390983a23c4d0 -->
